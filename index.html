@@ -2188,6 +2188,76 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
 
 @media(max-width:600px){.ar-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ar-tabs button{flex-direction:column;gap:2px;font-size:13px;padding:10px 4px;text-align:center}}
 .at-tags{display:flex;gap:6px;flex-wrap:wrap}.at-tags span{font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--soft)}
+/* v22: #TOCMD */
+.langbtn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line2);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none;font:700 15px Mukta,Inter,sans-serif;margin-left:10px}
+.langbtn:hover{border-color:var(--gold)}
+@media(max-width:860px){.langbtn{margin-left:auto;width:40px;height:40px}}@media(max-width:600px){.langbtn{display:none}}.dlang{display:block;width:100%;text-align:left;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--gold);font:600 16px Mukta,Inter,sans-serif;cursor:pointer}@media(min-width:601px){.dlang{display:none}}
+.aud{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.aud span{font:600 13px Inter,sans-serif;color:var(--slate);letter-spacing:.04em;text-transform:uppercase;margin-right:4px}
+.aud button{display:flex;gap:8px;align-items:center;padding:10px 16px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.aud button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.aud-ad{text-decoration:none;color:inherit;margin-top:16px;display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:20px 22px;border-radius:24px;background:radial-gradient(80% 140% at 100% 0,color-mix(in srgb,var(--ac,#d6ab57) 22%,transparent),transparent 60%),var(--card);border:1px solid var(--line)}
+.aud-ad i{font-style:normal;font-size:38px}.aud-ad small{display:block;color:var(--gold);font:700 11.5px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.aud-ad b{display:block;font:800 clamp(19px,2vw,24px)/1.15 "Bricolage Grotesque",Inter,sans-serif;color:var(--ink);margin:4px 0}.aud-ad p{margin:0;color:var(--soft);font-size:14.5px}
+@media(max-width:700px){.aud-ad{grid-template-columns:1fr}.aud-ad i{display:none}}
+/* tech geek mode */
+[data-geek] .eyebrow,[data-geek] .aud span,[data-geek] .crumbs{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;letter-spacing:.02em}
+[data-geek] .eyebrow::before{content:"> ";color:var(--gold)}
+[data-geek] body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed}
+[data-geek] h2 em,[data-geek] h1 em{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-style:normal;font-size:.86em;color:var(--gold)}
+[data-geek]:not([data-vibe]){--gold:#22c55e;--gold2:#4ade80}
+[data-geek][data-theme=light]:not([data-vibe]){--gold:#15803d;--gold2:#166534}
+/* new vibes (point 6) */
+[data-vibe=market]{--red:#ea580c;--red2:#f97316;--gold:#14b8a6;--gold2:#2dd4bf}
+[data-vibe=market]:not([data-theme=light]){--bg:#0b0805;--card:#16100a;--card2:#1d150d;--line:#2a1f14;--line2:#3a2b1c}
+[data-vibe=patro]{--red:#9f1239;--red2:#be123c;--gold:#d6ab57;--gold2:#efcf8b}
+[data-vibe=boost]{--red:#7c3aed;--red2:#8b5cf6;--gold:#84cc16;--gold2:#a3e635}
+[data-vibe=boost]:not([data-theme=light]){--bg:#07050f;--card:#110d1d;--card2:#171127;--line:#221a37;--line2:#32274f}
+[data-theme=light][data-vibe=market]{--gold:#0f766e;--gold2:#115e59}
+[data-theme=light][data-vibe=boost]{--gold:#4d7c0f;--gold2:#3f6212}
+/* boost packages */
+.bs-pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.bs-pk>div{position:relative;display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:26px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.bs-pk>div.hot{border-color:var(--gold);background:radial-gradient(80% 80% at 100% 0,color-mix(in srgb,var(--gold) 16%,transparent),transparent 60%),var(--card)}
+.bs-pk h3{margin:0;font-size:22px}.bs-pk .who{color:var(--slate);font-size:14px;margin:0}
+.bs-pk ul{margin:4px 0 8px;padding-left:18px;color:var(--soft);font-size:14.5px;line-height:1.6}
+.bs-pk .pr{font:800 20px "Bricolage Grotesque",Inter,sans-serif;color:var(--ink)}.bs-pk .pr small{font:500 13px Inter,sans-serif;color:var(--slate)}
+.bs-pk .tag{position:absolute;right:16px;top:16px;font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:99px;background:var(--gold);color:#111}
+@media(max-width:900px){.bs-pk{grid-template-columns:1fr}}
+/* growth math */
+.gc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start;--s1:#338ced;--s2:#e76624;--s3:#00a888}
+[data-theme=light] .gc{--s1:#257de0;--s2:#f47230;--s3:#00b894}
+.gc-in{display:grid;gap:12px;padding:20px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.gc-in label{display:grid;grid-template-columns:1fr 110px;gap:10px;align-items:center;font-size:14px;color:var(--soft)}
+.gc-in input{height:40px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);padding:0 10px;font:600 15px ui-monospace,Menlo,Consolas,monospace;text-align:right;width:100%}
+.gc-out{display:flex;flex-direction:column;gap:14px}
+.gc-k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gc-k div{padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.gc-k small{display:block;color:var(--slate);font-size:12.5px}.gc-k b{display:block;font:700 20px ui-monospace,Menlo,Consolas,monospace;color:var(--ink);margin-top:4px;white-space:nowrap}
+.gc-k b.neg{color:var(--red2)}
+.gc-ch{position:relative;padding:16px 16px 8px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.gc-ch h3{margin:0 0 2px;font-size:16px}.gc-ch p.s{margin:0 0 8px;color:var(--slate);font-size:13px}
+.gc-ch svg{display:block;width:100%;height:auto;overflow:visible}
+.gc-ch .gl{stroke:var(--line);stroke-width:1}.gc-ch .zero{stroke:var(--slate);stroke-width:1}
+.gc-ch text{fill:var(--slate);font:500 11px Inter,sans-serif}.gc-ch text.lb{font-weight:700;font-size:12px}
+.gc-ch .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.gc-ch .hv{stroke:var(--slate);stroke-dasharray:3 3}
+.gc-tip{position:absolute;pointer-events:none;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--line2);font:500 12.5px Inter,sans-serif;color:var(--ink);box-shadow:0 8px 24px #0005;white-space:nowrap}
+.gc-tip i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.gc-leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:6px}.gc-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.gc-tbl{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}.gc-tbl th,.gc-tbl td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;color:var(--soft)}.gc-tbl th:first-child,.gc-tbl td:first-child{text-align:left}
+@media(max-width:900px){.gc{grid-template-columns:1fr}.gc-k{grid-template-columns:1fr 1fr}}
+/* sectors */
+.sx-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sx{position:relative;display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:28px;color:#f6f2ee;background:var(--sxbg);overflow:hidden;min-height:300px;text-decoration:none;isolation:isolate}
+.sx::after{content:attr(data-n);position:absolute;right:-6px;bottom:-34px;font:800 150px/1 "Bricolage Grotesque",sans-serif;opacity:.08;z-index:-1}
+.sx small{font:700 11.5px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.sx h3{margin:0;font:800 clamp(24px,2.6vw,32px)/1.05 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em;color:#fff}
+.sx dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:4px 0 0;font-size:14px}.sx dt{opacity:.7}.sx dd{margin:0}
+.sx .bold{margin-top:auto;padding:12px 14px;border-radius:14px;background:#ffffff1a;border:1px solid #ffffff2a;font-size:14px}
+.sx .st{position:absolute;right:18px;top:18px;font:700 11px Inter,sans-serif;padding:5px 9px;border-radius:99px;background:#fff;color:#111}
+.sx .go{font:700 14px Inter,sans-serif;color:#fff}
+@media(max-width:860px){.sx-g{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -2229,7 +2299,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <a href="#work" data-nav="work">Work</a>
       <a href="#market" data-nav="market">Market</a>
     </nav>
-    <div class="thwrap"><button class="thbtn" type="button" id="thBtn" aria-haspopup="true" aria-expanded="false" aria-controls="thMenu" aria-label="Change theme"></button><div class="thmenu" id="thMenu" role="menu" aria-label="Theme"><button type="button" role="menuitemradio" data-th="auto" aria-checked="false"><span><b style="font-weight:600">Auto</b><small>Match my device</small></span></button><button type="button" role="menuitemradio" data-th="light" aria-checked="false"><span><b style="font-weight:600">Light</b><small>Bright and clean</small></span></button><button type="button" role="menuitemradio" data-th="dark" aria-checked="false"><span><b style="font-weight:600">Dark</b><small>Black, red and gold</small></span></button></div></div>
+    <button class="langbtn" type="button" id="langBtn" aria-label="Switch language">ने</button><div class="thwrap"><button class="thbtn" type="button" id="thBtn" aria-haspopup="true" aria-expanded="false" aria-controls="thMenu" aria-label="Change theme"></button><div class="thmenu" id="thMenu" role="menu" aria-label="Theme"><button type="button" role="menuitemradio" data-th="auto" aria-checked="false"><span><b style="font-weight:600">Auto</b><small>Match my device</small></span></button><button type="button" role="menuitemradio" data-th="light" aria-checked="false"><span><b style="font-weight:600">Light</b><small>Bright and clean</small></span></button><button type="button" role="menuitemradio" data-th="dark" aria-checked="false"><span><b style="font-weight:600">Dark</b><small>Black, red and gold</small></span></button></div></div>
     <button class="acctbtn" type="button" id="acctBtn" aria-label="Sign in or register"><svg width="22" height="22" aria-hidden="true"><use href="#user"/></svg></button>
     <button class="cartbtn" type="button" id="cartBtn" aria-label="Open cart"><svg width="22" height="22" aria-hidden="true"><use href="#cart"/></svg><span class="n" id="cartN"></span></button>
     <a class="btn wa sm" data-wa href="#"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
@@ -2237,8 +2307,8 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
   </div>
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
-<div class="drawer" id="drawer"><nav aria-label="Menu">
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+<div class="drawer" id="drawer"><nav aria-label="Menu"><button type="button" class="dlang" data-langtg>🌐 नेपाली / English</button>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -2249,7 +2319,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     <div class="wrap hero">
       <div class="copy">
         <h1>Nepal's digital home. <em class="shine">Shop, learn, build, earn.</em></h1>
-        <p class="lead">Subscriptions and game top-ups paid in rupees, live courses, websites and automation, creator work and coins for every visit. One trusted brand, open 24 hours.</p>
+        <p class="lead">Apps, top-ups, courses and websites, paid in rupees. Open 24 hours.</p>
         <p class="np" lang="ne">किन्नुस्, सिक्नुस्, बनाउनुस्, कमाउनुस्। eSewa र Khalti बाट भुक्तानी।</p>
         <nav class="eco-pills" aria-label="Explore DIGITAL NEPAL"><a href="#shop" style="--k:#d0142f"><i></i>Shop</a><a href="#courses" style="--k:#3b82f6"><i></i>Learn</a><a href="#studio" style="--k:#a855f7"><i></i>Build</a><a href="#consult" style="--k:#06b6d4"><i></i>e-Consult</a><a href="#earn" style="--k:#d6ab57"><i></i>Watch &amp; earn</a><a href="#work" style="--k:#10b981"><i></i>Work</a><a href="#rider" style="--k:#f97316"><i></i>Rider <small>Soon</small></a></nav>
         <div class="searchwrap">
@@ -2286,13 +2356,17 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <p class="muted small" style="margin-top:12px">Pilot: coins have no cash value yet. Spending opens with member accounts.</p></div>
     <div class="hwv" id="hwvg" aria-label="Videos that earn coins"></div>
   </div></div>
+  <div class="band" id="audience" style="padding-block:clamp(20px,3vw,36px) 0"><div class="wrap">
+    <div class="aud" role="group" aria-label="Show me offers for"><span>I'm here as</span><button type="button" data-aud="customer" aria-pressed="false">🛍️ Customer</button><button type="button" data-aud="business" aria-pressed="false">🏢 Business</button><button type="button" data-aud="geek" aria-pressed="false">💻 Tech geek</button></div>
+    <a class="aud-ad" id="audAd" href="#shop"></a>
+  </div></div>
   <div class="band" id="foryou"><div class="wrap">
     <div class="head"><div><p class="eyebrow">For you</p><h2 id="fyH">Picked <em>for you.</em></h2><p class="lead" style="margin:0" id="fyLead">The more you explore, the better these picks get. They learn from what you open on this device only.</p></div></div>
     <div class="fy-row" id="fyRow"></div>
     <div class="fy-tools"><span>🔒 Your interests stay in this browser.</span><button type="button" id="fyClear">Reset my picks</button></div>
   </div></div>
   <div class="band eco" id="eco"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Eight ways to grow.</em></h2><p class="lead" style="margin:0">Shop the world's digital services in rupees, learn a new skill, get your business online, hand us the busywork, work with us and earn coins along the way.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
+    <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Eight ways to grow.</em></h2><p style="margin:6px 0 0"><a class="link" href="#sectors">See the sector map →</a></p><p class="lead" style="margin:0">Shop, learn, go online, automate and earn. All in rupees.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
     <div class="ecog" id="ecog">
       <a class="ecot big e-shop" href="#shop"><span class="eno">01 · SHOP</span>
         <div class="art" aria-hidden="true"><div class="eorb"><b style="left:50%;top:-27px;background:#e50914">N</b><b style="left:-27px;top:50%;background:#10a37f">✦</b><b style="right:-27px;top:50%;background:#1db954">S</b><b style="left:50%;bottom:-27px;background:#7d2ae8">C</b></div><div class="eorb o2"><b style="left:20px;top:20px;background:#d97757">✳</b><b style="right:20px;bottom:20px;background:#f2a900">UC</b></div></div>
@@ -2391,7 +2465,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <div>
         <p class="eyebrow">New · DIGITAL NEPAL Studio</p>
         <h2>Websites and apps, <em>built to your idea.</em></h2>
-        <p class="lead" style="margin:0">Websites from <b>Rs 15,000</b>, priced at Nepal market rates. Choose a ready design or start fresh, for you, your studies or your company.</p>
+        <p class="lead" style="margin:0">Websites from <b>Rs 15,000</b>. Ready designs or fully custom.</p>
         <div class="sbpills"><span>Business websites</span><span>Online stores</span><span>Portfolios</span><span>Personal apps</span><span>Student apps</span><span>Corporate apps</span></div>
         <span class="btn">See designs and prices <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span>
       </div>
@@ -2401,18 +2475,18 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <div>
         <p class="eyebrow">New · Dashboards and automation</p>
         <h2>Run your business <em>from one screen.</em></h2>
-        <p class="lead" style="margin:0">Custom dashboards and automated workflows for shops, offices and schools. Orders, stock and sales update themselves, so you stop copying by hand. Dashboards from <b>Rs 20,000</b>.</p>
+        <p class="lead" style="margin:0">Dashboards and workflows that update themselves. From <b>Rs 20,000</b>.</p>
         <div class="sbpills"><span>Sales dashboards</span><span>Google Sheets automation</span><span>Order and stock alerts</span><span>Staff reports</span><span>Email summaries</span></div>
         <span class="btn">See dashboards and workflows <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span>
       </div>
       <div class="dmock" data-dmock aria-hidden="true"></div>
     </a>
     <a class="crsban" href="#courses">
-      <div><p class="eyebrow">New · DIGITAL NEPAL Courses</p><h2>Pass the test. <em>Start your next chapter.</em></h2><p class="lead" style="margin:0">Live online classes for IELTS, PTE, languages, cadet entrance, and new programmes in entrepreneurship, communication and behavioural psychology. Small batches, weekly practice tests, paid in rupees.</p><span class="btn">See all courses <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
+      <div><p class="eyebrow">New · DIGITAL NEPAL Courses</p><h2>Pass the test. <em>Start your next chapter.</em></h2><p class="lead" style="margin:0">Live IELTS, PTE, language and career classes. Small batches, weekly tests, rupee fees.</p><span class="btn">See all courses <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
       <div class="hcrsg" id="homeCrs"></div>
     </a>
     <a class="crban" href="#creators">
-      <div><p class="eyebrow">New · Video ads</p><h2>Ready-to-post videos. <em>You just press post.</em></h2><p class="lead" style="margin:0">5, 10 or 25 short videos for TikTok, Reels and Shorts. We script, voice, edit and caption every one, so your page keeps growing. From <b data-crfrom>Rs 12,500</b>.</p><span class="btn">See video packages <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
+      <div><p class="eyebrow">New · Video ads</p><h2>Ready-to-post videos. <em>You just press post.</em></h2><p class="lead" style="margin:0">5, 10 or 25 short videos, scripted, voiced and edited for you. From <b data-crfrom>Rs 12,500</b>.</p><span class="btn">See video packages <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
       <div class="crbanv" aria-hidden="true"><div><img src="videos/04-AITools.jpg" alt="" loading="lazy"></div><div><img src="videos/01-BrandIntro.jpg" alt="" loading="lazy"></div><div><img src="videos/05-Streaming.jpg" alt="" loading="lazy"></div></div>
     </a>
   </div></div>
@@ -2965,7 +3039,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Global</span></div>
     <p class="eyebrow">DN Global · International vendors and collabs</p>
     <h1 class="ptitle" style="max-width:18ch">Bring your idea to Nepal. <em>We open the door.</em></h1>
-    <p class="lead" style="max-width:62ch">For software companies, creators, hosting providers and brands outside Nepal: sell to Nepali customers in rupees, get business websites hosted and run, and launch collaborations with a local team that knows the market.</p>
+    <p class="lead" style="max-width:62ch">For brands, creators and hosting firms abroad: sell in rupees, host business sites and launch collabs with a local team.</p>
     <div class="gx-flags" aria-hidden="true">🇳🇵 🇮🇳 🇺🇸 🇬🇧 🇦🇺 🇦🇪 🇯🇵 🇰🇷 🇩🇪</div>
     <div class="cta" style="margin-top:20px"><a class="btn" href="#global" data-tgo="gx-apply">Start a conversation <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#global" data-tgo="gx-ways">Ways to work with us</a></div>
     <p class="xnote"><span><b>Official routes only.</b> We resell only through authorised reseller, affiliate or partner programmes, with written terms. Foreign payments follow Nepal Rastra Bank rules, so some products need a local agreement first.</span></p>
@@ -2998,7 +3072,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Artists</span></div>
     <p class="eyebrow">DN Artists · Opening soon</p>
     <h1 class="ptitle" style="max-width:17ch">Your talent, <em>seen by Nepal.</em></h1>
-    <p class="lead" style="max-width:62ch">A stage for Nepali singers, painters, dancers, photographers, writers and comedians. We feature artists on our TikTok, Instagram and Facebook, help them build a profile and connect them with paid gigs and brand collabs.</p>
+    <p class="lead" style="max-width:62ch">A stage for Nepali singers, painters, dancers, photographers, writers and comedians. Get featured, build a profile, land paid gigs.</p>
     <div class="cta" style="margin-top:20px"><a class="btn" href="#artists" data-tgo="at-apply">Join as an artist <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#artists" data-tgo="at-show">See sample profiles</a></div>
     <p class="xnote"><span><b>Free to join.</b> We never charge artists to be featured, and we never buy views or followers. Growth comes from real content.</span></p>
   </div></div></div>
@@ -3031,7 +3105,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Tech Club</span></div>
     <p class="eyebrow">DN Tech Club · For readers and builders</p>
     <h1 class="ptitle" style="max-width:18ch">Read it. Discuss it. <em>Build it.</em></h1>
-    <p class="lead" style="max-width:62ch">Short, honest guides on apps, AI, money safety and building things in Nepal, plus a place for our customers and subscribers to share inventions and ideas.</p>
+    <p class="lead" style="max-width:62ch">Short guides on apps, AI and money safety. Share your inventions with our community.</p>
     <div class="cta" style="margin-top:20px"><a class="btn" href="#club" data-tgo="tc-read-sec">Start reading</a><a class="btn ghost" href="#club" data-tgo="tc-ideas">Share an invention</a><a class="btn wa" id="tcJoin" href="#" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Join the discussion</a></div>
   </div></div></div>
   <div class="band" id="tc-read-sec"><div class="wrap">
@@ -3072,6 +3146,55 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     <div class="hz-read" id="hzRead" aria-live="polite"></div>
     <p class="muted small" style="margin-top:12px">For fun only. Readings are written by DIGITAL NEPAL, not by an astrologer, and change every day. For important decisions, talk to people you trust. Calendar conversion uses the open-source nepali-date-converter data (MIT licence).</p>
   </div></div>
+</section>
+
+<section class="page" data-page="boost">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#sectors">Sectors</a><span>/</span><span>Business Boost</span></div>
+    <p class="eyebrow">Business Boost · For owners who count</p>
+    <h1 class="ptitle" style="max-width:16ch">Be found. Be trusted. <em>Grow by the numbers.</em></h1>
+    <p class="lead" style="max-width:56ch">Online presence for your business and for you, the owner. Priced per package, measured every month.</p>
+    <div class="cta" style="margin-top:20px"><a class="btn" href="#boost" data-tgo="bs-math">Run my numbers <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#boost" data-tgo="bs-pk">See packages</a></div>
+    <p class="xnote"><span><b>No fake growth.</b> No bought followers, views or reviews. Ever.</span></p>
+  </div></div></div>
+  <div class="band" id="bs-pk"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Packages</p><h2>Pick a level. <em>Scale up later.</em></h2></div></div>
+    <div class="bs-pk" id="bsPk"></div>
+    <p class="muted small" style="margin-top:12px">Fixed quote within one working day. Ad spend is separate and paid by you, straight to the platform.</p>
+  </div></div>
+  <div class="band alt" id="bs-math"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Growth math</p><h2>Know your numbers <em>before you spend.</em></h2><p class="lead" style="margin:0">Change any input. Everything updates.</p></div></div>
+    <div class="gc">
+      <div class="gc-in" id="gcIn"></div>
+      <div class="gc-out"><div class="gc-k" id="gcK"></div>
+        <div class="gc-ch" id="gcCh"><h3>Cumulative profit after ads, 12 months</h3><p class="s">Three scenarios from your inputs. Estimates, not a promise.</p><div id="gcSvg"></div><div class="gc-leg" id="gcLeg"></div><div class="gc-tip" id="gcTip" hidden></div>
+          <details style="margin-top:8px"><summary class="muted small" style="cursor:pointer">Show as a table</summary><div id="gcTbl"></div></details></div>
+        <p class="muted small" style="margin:0" id="gcNote"></p></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Get a quote</p><h2>Tell us <em>where you are.</em></h2></div></div>
+    <form class="formcard xform" id="bsForm" novalidate>
+      <div class="xrow"><div class="field"><input id="bsBiz" placeholder=" " maxlength="60" autocomplete="organization"><label for="bsBiz">Business name</label></div><div class="field"><select id="bsPkg"></select><label for="bsPkg">Package</label></div></div>
+      <div class="xrow"><div class="field"><input id="bsName" placeholder=" " maxlength="60" autocomplete="name"><label for="bsName">Your name</label></div><div class="field"><input id="bsPhone" placeholder=" " inputmode="tel" maxlength="16" autocomplete="tel"><label for="bsPhone">WhatsApp number</label></div></div>
+      <div class="xrow"><div class="field"><input id="bsCity" placeholder=" " maxlength="40"><label for="bsCity">City</label></div><div class="field"><input id="bsLink" type="url" placeholder=" " maxlength="200"><label for="bsLink">Facebook page or website (optional)</label></div></div>
+      <div class="field"><textarea id="bsNote" placeholder=" " maxlength="400" style="min-height:80px"></textarea><label for="bsNote">Your goal for the next 3 months</label></div>
+      <input type="text" id="bsHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <label class="check"><input type="checkbox" id="bsMath" checked><span>Attach my growth-math numbers</span></label>
+      <div class="cta" style="margin-top:14px"><button class="btn wa" type="submit"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Get my quote</button></div>
+      <p class="xmsg" id="bsMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="sectors">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Sectors</span></div>
+    <p class="eyebrow">DIGITAL NEPAL · Sector map</p>
+    <h1 class="ptitle" style="max-width:15ch">Eight portals. <em>One bold brand.</em></h1>
+    <p class="lead" style="max-width:56ch">Each sector, who it serves, how it earns and the number we track. Honest status on every one.</p>
+  </div></div></div>
+  <div class="band"><div class="wrap"><div class="sx-g" id="sxG"></div></div></div>
 </section>
 
 <section class="page" data-page="arena">
@@ -3498,7 +3621,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
   <div class="wrap">
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
-      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a></div>
+      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a></div>
       <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
@@ -5083,7 +5206,8 @@ $$("[data-follow]").forEach(e=>e.innerHTML=followHtml());
 renderDeals();renderAnn();
 /* ---------- v14: service vibes, 3D photo orbit, brief builder, courses ---------- */
 const VIBE_CAT={gaming:"gaming",ai:"ai",design:"creative",edu:"academy"};
-function setVibe(page,arg){let v="";if(page==="studio")v="dev";else if(page==="courses")v="academy";else if(page==="hub")v=arg==="ielts"?"ielts":arg==="pte"?"pte":"academy";else if(page==="creators")v="creative";
+const VX={market:"market",sell:"market",insights:"market",rider:"market",artists:"creative",global:"dev",club:"ai",horoscope:"patro",boost:"boost",arena:"gaming",interview:"academy"};
+function setVibe(page,arg){let v="";if(VX[page])v=VX[page];else if(page==="studio")v="dev";else if(page==="courses")v="academy";else if(page==="hub")v=arg==="ielts"?"ielts":arg==="pte"?"pte":"academy";else if(page==="creators")v="creative";
   else if(page==="shop")v=VIBE_CAT[arg]||"";else if(page==="product"){const p=PRODUCTS.find(x=>x.id===arg);v=p?VIBE_CAT[p.cat]||"":""}
   if(v)document.documentElement.dataset.vibe=v;else delete document.documentElement.dataset.vibe}
 
@@ -6026,7 +6150,7 @@ function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store
   const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[^\w\sऀ-ॿ+]/g," ").replace(/\s+/g," ").trim();
   const STOP=new Set("i a an the is are do does can you me my to for of in on and or with what how much price cost please want need buy get kati ho cha chha ko lai garna gareko".split(" "));
   const toks=s=>norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w));
-  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["market","Marketplace","marketplace market vendor seller shop store pasal local buy sample delivery"],["sell","Become a vendor","sell vendor seller open store list my products bechna merchant partner"],["insights","Seller insights","insights analytics dashboard inventory stock data report buyers sales analysis"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge project playground passport"],["global","DN Global","international foreign vendor brand partner collab collaboration hosting abroad overseas global"],["artists","DN Artists","artist singer music painter dance dancer photographer writer poet comedy talent gig kalakar"],["club","DN Tech Club","tech club read article guide blog discussion invention idea readers community"],["horoscope","DN Horoscope","horoscope rashifal rashi patro calendar nepali date bs ad convert tithi patro"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
+  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["market","Marketplace","marketplace market vendor seller shop store pasal local buy sample delivery"],["sell","Become a vendor","sell vendor seller open store list my products bechna merchant partner"],["insights","Seller insights","insights analytics dashboard inventory stock data report buyers sales analysis"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge project playground passport"],["boost","Business Boost","boost business package grow marketing social media presence owner proprietor brand ads roi calculator numbers math cac roas break even"],["sectors","Sector map","sector sectors portals overview all services ecosystem map"],["global","DN Global","international foreign vendor brand partner collab collaboration hosting abroad overseas global"],["artists","DN Artists","artist singer music painter dance dancer photographer writer poet comedy talent gig kalakar"],["club","DN Tech Club","tech club read article guide blog discussion invention idea readers community"],["horoscope","DN Horoscope","horoscope rashifal rashi patro calendar nepali date bs ad convert tithi patro"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
   const add=(h,who)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
   const btns=a=>a&&a.length?`<div class="acts">${a.map(([l,h,c])=>h.startsWith("act:")?`<button type="button" class="${c||""}" data-agact="${esc(h.slice(4))}">${esc(l)}</button>`:`<a class="${c||""}" href="${esc(h)}"${/^https?:/.test(h)?' target="_blank" rel="noopener"':""}>${esc(l)}</a>`).join("")}</div>`:"";
   const say=(t,a,extra)=>{const ty=add(`<span class="typing"><i></i><i></i><i></i></span>`,"bot");setTimeout(()=>{ty.innerHTML=esc(t)+(extra||"")+btns(a);M.scrollTop=M.scrollHeight},reduced()?0:450)};
@@ -6380,7 +6504,118 @@ function renderRiderAds(){const g=$("#raGrid");if(!g||g.dataset.done)return;g.da
     <div class="ra-cap">${esc(a.cap)}</div><div class="cta" style="gap:8px"><button class="btn ghost sm" type="button" data-racopy="${i}">Copy caption</button><a class="btn ghost sm" href="${esc(waShare(a.cap))}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost sm" href="${esc(fbShare(shareUrl(a.go)))}" target="_blank" rel="noopener">Facebook</a></div></div>`).join("")}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-racopy]");if(b)dnCopy(RA[+b.dataset.racopy].cap)});
 
-const TITLES={global:"DN Global",artists:"DN Artists",club:"DN Tech Club",horoscope:"DN Horoscope",market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+
+/* ==== v22: #TOCMD run (13 Dec 2026) ==== */
+/* ---- BUSINESS BOOST (point 1) ---- */
+const BOOST=[
+  {k:"launch",n:"Launch",who:"New shops and services getting online.",fee:null,
+   inc:["Google Business Profile set up, with verification help","Facebook, Instagram and TikTok pages in your brand style","WhatsApp Business catalogue and quick replies","8 launch posts designed","A one-page site or link page"]},
+  {k:"growth",n:"Growth",hot:true,who:"Businesses ready to spend on ads and track every rupee.",fee:null,
+   inc:["Everything in Launch","12 posts and 4 short videos a month","Ad campaigns set up and managed (ad spend separate)","Monthly report: reach, leads, cost per lead, ROAS","Review requests to real customers only"]},
+  {k:"spotlight",n:"Proprietor Spotlight",who:"Owners and founders who want a personal media presence.",fee:null,
+   inc:["Your profile on LinkedIn, Facebook and Instagram, polished","Founder story page and press-ready bio","4 talking-head reels a month, scripted with you","Photo-shoot plan (studio or phone)","Pitches to Nepali podcasts and media. Never paid fake press"]}];
+function renderBoost(){const g=$("#bsPk");if(!g.dataset.done){g.dataset.done="1";
+  g.innerHTML=BOOST.map(b=>`<div class="${b.hot?"hot":""}">${b.hot?'<span class="tag">Most chosen</span>':""}<h3>${esc(b.n)}</h3><p class="who">${esc(b.who)}</p><ul>${b.inc.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="pr" style="margin-top:auto">${b.fee?rs(b.fee):"Fixed quote"} <small>${b.fee?"/ month":"· in 1 working day"}</small></div><a class="btn${b.hot?"":" ghost"} sm" href="#boost" data-bspick="${b.k}">Choose ${esc(b.n)}</a></div>`).join("");
+  $("#bsPkg").innerHTML=BOOST.map(b=>`<option value="${b.k}">${esc(b.n)}</option>`).join("")+'<option value="unsure">Not sure yet</option>';gcInit()}
+  gcCalc()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-bspick]");if(!b)return;e.preventDefault();$("#bsPkg").value=b.dataset.bspick;const f=$("#bsForm");f.scrollIntoView({behavior:reduced()?"auto":"smooth",block:"start"});setTimeout(()=>$("#bsBiz").focus({preventScroll:true}),400)});
+
+/* ---- GROWTH MATH (point 4): unit economics + 12-month scenarios. Palette: dataviz reference slots 1-3 (validated) ---- */
+const GC_IN=[["aov","Average order (Rs)",1500,50,1e7],["mg","Gross margin (%)",30,1,95],["bud","Ad budget per month (Rs)",10000,0,1e8],["cpc","Cost per click (Rs)",8,.5,5000],["cv","Visitors who buy (%)",2,.05,100],["rp","Past customers who buy again each month (%)",15,0,100]];
+const GC_SC=[["Conservative",.6,"--s2"],["Moderate",1,"--s1"],["Optimistic",1.4,"--s3"]];
+const gc={v:{}};
+function gcInit(){const sv=store.get("gc")||{};$("#gcIn").innerHTML=GC_IN.map(([k,l,d,mn,mx])=>{gc.v[k]=typeof sv[k]==="number"?sv[k]:d;return`<label><span>${esc(l)}</span><input type="number" inputmode="decimal" id="gc_${k}" value="${gc.v[k]}" min="${mn}" max="${mx}" step="any"></label>`}).join("")+
+  `<button type="button" class="btn ghost sm" id="gcReset" style="justify-self:start">Reset to example</button>`}
+const rsS=n=>{const a=Math.abs(n),s=n<0?"−":"";return s+"Rs "+(a>=1e7?(a/1e7).toFixed(1).replace(/\.0$/,"")+" Cr":a>=1e5?(a/1e5).toFixed(1).replace(/\.0$/,"")+"L":a>=1e3?Math.round(a/1e3)+"k":Math.round(a))};
+const rsF=n=>(n<0?"−":"")+"Rs "+Math.round(Math.abs(n)).toLocaleString("en-IN");
+function gcModel(m){const v=gc.v,out=[];let pool=0,cum=0;const vis=v.cpc>0?v.bud/v.cpc:0;
+  for(let i=1;i<=12;i++){const nw=vis*v.cv/100*m,rep=pool*Math.min(1,v.rp/100*m),ord=nw+rep,rev=ord*v.aov,pr=rev*v.mg/100-v.bud;cum+=pr;pool=pool*.9+nw;out.push({m:i,nw,ord,rev,pr,cum})}return out}
+function gcCalc(){if(!$("#gcK"))return;const v=gc.v,mid=gcModel(1),m1=mid[0],cac=m1.nw>0?v.bud/m1.nw:Infinity,be=v.aov*v.mg>0?v.cpc/(v.aov*v.mg/100)*100:Infinity,roas=v.bud>0?m1.rev/v.bud:0;
+  const k=[["New customers / month",Math.round(m1.nw).toLocaleString("en-IN")],["Cost per new customer",isFinite(cac)?rsF(cac):"—"],["Break-even buy rate",isFinite(be)?be.toFixed(2)+"%":"—",v.cv<be],["12-month profit (moderate)",rsS(mid[11].cum),mid[11].cum<0]];
+  $("#gcK").innerHTML=k.map(([l,x,neg])=>`<div><small>${esc(l)}</small><b class="${neg?"neg":""}">${esc(x)}</b></div>`).join("");
+  const perClick=v.aov*v.mg/100*v.cv/100-v.cpc;
+  $("#gcNote").textContent=`Month 1 return on ad spend: ${roas.toFixed(2)}×. Each click ${perClick>=0?"earns":"loses"} about ${rsF(Math.abs(perClick))} before repeat buyers. Model: 10% of past customers drift away each month; scenarios scale buy and repeat rates by 0.6×, 1× and 1.4×.`;
+  gcChart()}
+function gcChart(){const S=GC_SC.map(([n,m,c])=>({n,c,d:gcModel(m)})),W=640,H=260,L=58,R=104,T=12,B=28,all=S.flatMap(s=>s.d.map(p=>p.cum));
+  let lo=Math.min(0,...all),hi=Math.max(0,...all);if(hi===lo)hi=lo+1;const nice=x=>{const p=Math.pow(10,Math.floor(Math.log10(x))),f=x/p;return(f<=1?1:f<=2?2:f<=5?5:10)*p},st=nice((hi-lo)/4);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
+  const X=m=>L+(m-1)*(W-L-R)/11,Y=y=>T+(hi-y)*(H-T-B)/(hi-lo);let g="";
+  for(let y=lo;y<=hi+st/2;y+=st)g+=`<line class="${Math.abs(y)<st/1e6?"zero":"gl"}" x1="${L}" x2="${W-R}" y1="${Y(y)}" y2="${Y(y)}"/><text x="${L-8}" y="${Y(y)+4}" text-anchor="end">${rsS(y)}</text>`;
+  [1,3,6,9,12].forEach(m=>g+=`<text x="${X(m)}" y="${H-8}" text-anchor="middle">M${m}</text>`);
+  S.forEach(s=>g+=`<path class="ln" stroke="var(${s.c})" d="${s.d.map((p,i)=>(i?"L":"M")+X(p.m).toFixed(1)+" "+Y(p.cum).toFixed(1)).join("")}"/>`);
+  const ends=S.map(s=>({s,y:Y(s.d[11].cum)})).sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<30)ends[i].y=ends[i-1].y+30;
+  ends.forEach(e=>g+=`<text class="lb" x="${W-R+8}" y="${e.y+4}" style="fill:var(${e.s.c})">${e.s.n}</text><text x="${W-R+8}" y="${e.y+17}">${rsS(e.s.d[11].cum)}</text>`);
+  g+=`<line class="hv" id="gcHv" x1="0" x2="0" y1="${T}" y2="${H-B}" visibility="hidden"/>`+S.map((s,i)=>`<circle id="gcDot${i}" r="4.5" fill="var(${s.c})" stroke="var(--card)" stroke-width="2" visibility="hidden"/>`).join("")+`<rect id="gcHit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/>`;
+  $("#gcSvg").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cumulative profit after ads over 12 months for conservative, moderate and optimistic scenarios">${g}</svg>`;
+  $("#gcLeg").innerHTML=S.map(s=>`<span><i style="background:var(${s.c})"></i>${s.n}</span>`).join("");
+  $("#gcTbl").innerHTML=`<table class="gc-tbl"><thead><tr><th>Month</th>${S.map(s=>`<th>${s.n}</th>`).join("")}</tr></thead><tbody>${S[0].d.map((p,i)=>`<tr><td>M${p.m}</td>${S.map(s=>`<td>${rsF(s.d[i].cum)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  gc.S=S;gc.X=X;gc.Y=Y;gc.geo={W,L,R}}
+function gcHover(e){const svg=$("#gcSvg svg"),tip=$("#gcTip");if(!svg||!gc.S)return;const r=svg.getBoundingClientRect(),{W,L,R}=gc.geo,sx=(e.clientX-r.left)*W/r.width,m=Math.max(1,Math.min(12,Math.round((sx-L)/((W-L-R)/11))+1)),x=gc.X(m);
+  const hv=$("#gcHv");hv.setAttribute("x1",x);hv.setAttribute("x2",x);hv.setAttribute("visibility","visible");gc.S.forEach((s,i)=>{const d=$("#gcDot"+i);d.setAttribute("cx",x);d.setAttribute("cy",gc.Y(s.d[m-1].cum));d.setAttribute("visibility","visible")});
+  tip.innerHTML=`<b>Month ${m}</b><br>`+gc.S.slice().reverse().map(s=>`<i style="background:var(${s.c})"></i>${s.n}: ${rsF(s.d[m-1].cum)}`).join("<br>");tip.hidden=false;
+  const box=$("#gcCh").getBoundingClientRect(),px=e.clientX-box.left,tw=tip.offsetWidth;let lx=px+14;if(lx+tw>box.width-8)lx=px-tw-14;tip.style.left=Math.max(8,lx)+"px";tip.style.top=(e.clientY-box.top-20)+"px"}
+function gcOut(){const t=$("#gcTip");if(t)t.hidden=true;["gcHv","gcDot0","gcDot1","gcDot2"].forEach(id=>{const n=document.getElementById(id);if(n)n.setAttribute("visibility","hidden")})}
+document.addEventListener("pointermove",e=>{if(e.target.id==="gcHit")gcHover(e);else if($("#gcTip")&&!$("#gcTip").hidden&&!e.target.closest("#gcSvg"))gcOut()},{passive:true});
+document.addEventListener("pointerleave",e=>{if(e.target&&e.target.id==="gcHit")gcOut()},true);
+document.addEventListener("input",e=>{const id=e.target.id;if(!id||!id.startsWith("gc_"))return;const k=id.slice(3),d=GC_IN.find(x=>x[0]===k),n=parseFloat(e.target.value);if(!d||!isFinite(n))return;gc.v[k]=Math.min(d[4],Math.max(d[3],n));store.set("gc",gc.v);gcCalc()});
+document.addEventListener("click",e=>{if(!e.target.closest("#gcReset"))return;store.set("gc",null);gcInit();gcCalc()});
+document.addEventListener("submit",e=>{if(e.target.id!=="bsForm")return;e.preventDefault();const m=$("#bsMsg");if($("#bsHp").value)return;const okUrl=v=>!v||/^https?:\/\/\S+\.\S+/.test(v);
+  if(!formCheck([["#bsBiz",need,"Please enter your business name."],["#bsName",need,"Please enter your name."],["#bsPhone",phoneOk,"Use a Nepal mobile number, like 98XXXXXXXX."],["#bsCity",need,"Please enter your city."],["#bsLink",okUrl,"Links start with https://"]],m))return;
+  const v=gc.v,mid=gcModel(1),math=$("#bsMath").checked?`Numbers: AOV Rs ${v.aov}, margin ${v.mg}%, ads Rs ${v.bud}/mo, CPC Rs ${v.cpc}, buy rate ${v.cv}%, repeat ${v.rp}% -> 12-mo profit (moderate) ${rsF(mid[11].cum)}`:"";
+  const pk=$("#bsPkg").selectedOptions[0].textContent,d={business:$("#bsBiz").value.trim(),name:$("#bsName").value.trim(),phone:$("#bsPhone").value.trim(),city:$("#bsCity").value.trim(),track:pk,link:$("#bsLink").value.trim(),note:[$("#bsNote").value.trim(),math].filter(Boolean).join(" | ")};
+  sendLead("boost",d,`Hello ${brand}, I'd like a Business Boost quote.\nPackage: ${pk}\nBusiness: ${d.business}\nName: ${d.name}\nWhatsApp: ${d.phone}\nCity: ${d.city}${d.link?"\nPage: "+d.link:""}${d.note?"\n"+d.note.replace(/ \| /g,"\n"):""}`);
+  m.textContent="Thank you. WhatsApp is opening with your request. Quote within one working day.";m.className="xmsg ok"});
+
+/* ---- SECTOR MAP (points 6, 7) ---- */
+const SECTORS=[
+  {n:"E-commerce",h:"#shop",st:"Live",bg:"linear-gradient(145deg,#d0142f,#3b0710)",who:"Anyone without a dollar card",earn:"Margin on official plans and top-ups",kpi:"Orders a week, repeat rate",bold:"World apps, rupee checkout, about 20 minutes."},
+  {n:"Marketplace",h:"#market",st:"Preview",bg:"linear-gradient(145deg,#ea580c,#3a1604)",who:"Nepali shops and makers",earn:"Commission per sale (planned)",kpi:"Sales value, active sellers",bold:"One trusted checkout. Live data for every seller."},
+  {n:"Talent hunt",h:"#artists",st:"Opening",bg:"linear-gradient(145deg,#db2777,#3d0a21)",who:"Artists, coders, job seekers",earn:"Booking and hiring fees (planned)",kpi:"Profiles approved, gigs booked",bold:"Hire by proof: skill passports, not CVs."},
+  {n:"Learning",h:"#courses",st:"Live",bg:"linear-gradient(145deg,#2563eb,#0a1a44)",who:"Students and professionals",earn:"Course and package fees",kpi:"Batch fill rate, score gains",bold:"Live classes, weekly tests, coins for progress."},
+  {n:"Business services",h:"#boost",st:"Live",bg:"linear-gradient(145deg,#7c3aed,#1d0b3d)",who:"Shops, offices, owners",earn:"Project fees and monthly retainers",kpi:"Retainer clients, revenue per client",bold:"Websites, automation and growth, measured monthly."},
+  {n:"DN Global",h:"#global",st:"Open",bg:"linear-gradient(145deg,#0891b2,#062a33)",who:"Foreign brands and vendors",earn:"Reseller margin, partner fees",kpi:"Active partners",bold:"The local door for global products."},
+  {n:"Community",h:"#club",st:"Live",bg:"linear-gradient(145deg,#ca8a04,#2f2003)",who:"Readers, builders, everyone",earn:"No direct fee. Brings people to paid sectors",kpi:"Weekly returning visitors",bold:"Guides, Patro, games and coins. Reasons to return daily."},
+  {n:"Mobility",h:"#rider",st:"Waitlist",bg:"linear-gradient(145deg,#16a34a,#062a12)",who:"Riders, shops, restaurants",earn:"Delivery fees, app builds (planned)",kpi:"Waitlist sign-ups by area",bold:"Valley deliveries, booked on WhatsApp."}];
+function renderSectors(){const g=$("#sxG");if(g.dataset.done)return;g.dataset.done="1";
+  g.innerHTML=SECTORS.map((s,i)=>`<a class="sx" href="${s.h}" data-n="0${i+1}" style="--sxbg:${s.bg}"><span class="st">${esc(s.st)}</span><small>Sector 0${i+1}</small><h3>${esc(s.n)}</h3>
+    <dl><dt>For</dt><dd>${esc(s.who)}</dd><dt>Earns</dt><dd>${esc(s.earn)}</dd><dt>We track</dt><dd>${esc(s.kpi)}</dd></dl><div class="bold">⚡ ${esc(s.bold)}</div><span class="go">Open ${esc(s.n)} →</span></a>`).join("")}
+
+/* ---- AUDIENCE MODES + TARGETED ADS (point 5). Ads live in AUD_ADS; the daily run refreshes them. ---- */
+const AUD_ADS={
+  customer:[{i:"🎮",k:"For gamers",t:"Top-ups in about 20 minutes.",d:"Free Fire, PUBG UC, Steam. Pay by eSewa or Khalti QR.",h:"#shop-gaming",c:"#7c3aed"},{i:"✨",k:"For students",t:"Your own AI plan, in rupees.",d:"Official plans on your own account. No shared logins.",h:"#shop-ai",c:"#10a37f"},{i:"🪙",k:"Earn while you watch",t:"Watch, earn coins, save.",d:"Coins cut the price of games and subscriptions.",h:"#earn",c:"#d6ab57"}],
+  business:[{i:"🚀",k:"Business Boost",t:"Be found. Be trusted.",d:"Google, Facebook, TikTok and WhatsApp, measured monthly.",h:"#boost",c:"#7c3aed"},{i:"📊",k:"Free tool",t:"Know your numbers first.",d:"Cost per customer, return on ads and break-even in one screen.",h:"#boost",c:"#0891b2"},{i:"💻",k:"Studio",t:"Website from Rs 15,000.",d:"Ready designs or custom. Hosting and email set up.",h:"#studio",c:"#2563eb"}],
+  geek:[{i:"🧪",k:"Skill Arena",t:"Ship Python in your browser.",d:"Five projects, auto-checked. Earn coins and a skill passport.",h:"#arena-projects",c:"#16a34a"},{i:"💡",k:"DN Tech Club",t:"Read. Discuss. Build.",d:"Short guides on AI, apps and safety. Share your inventions.",h:"#club",c:"#ca8a04"},{i:"🌐",k:"DN Global",t:"Build with global brands.",d:"Collabs, hosting and launches for Nepal.",h:"#global",c:"#0891b2"}]};
+const AUD_TAGS={customer:["shop","deals","earn","cat:gaming"],business:["boost","studio","consult","sell"],geek:["arena","club","cat:ai","global"]};
+function audGet(){return store.get("aud")||"customer"}
+function audApply(){const a=audGet();document.documentElement.toggleAttribute("data-geek",a==="geek");
+  $$("[data-aud]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.aud===a)));
+  const L=AUD_ADS[a],ad=L[(parseInt(ymd().slice(-2),10))%L.length],el=$("#audAd");if(!el)return;
+  el.href=ad.h;el.style.setProperty("--ac",ad.c);el.innerHTML=`<i aria-hidden="true">${ad.i}</i><span><small>${esc(ad.k)}</small><b>${esc(ad.t)}</b><p>${esc(ad.d)}</p></span><span class="btn sm">Open →</span>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-aud]");if(!b)return;const a=b.dataset.aud;store.set("aud",a);
+  const f=fyStore.get();AUD_TAGS[a].forEach(t=>f.I[t]=(f.I[t]||0)+1.5);fyStore.set(f);audApply();renderForYou();if(window.i18nApply)i18nApply()});
+audApply();
+
+/* ---- LANGUAGE (point 2): Nepali or English, chosen from the visitor's device language, switchable any time ---- */
+const NE={"Home":"गृहपृष्ठ","Shop":"पसल","Deals":"छुट","Learn":"सिक्नुस्","Studio":"स्टुडियो","e-Consult":"ई-परामर्श","e-Consultancy":"ई-परामर्श","Watch & Earn":"हेर्नुस्, कमाउनुस्","Work":"काम","Market":"बजार","Help":"सहायता","Contact":"सम्पर्क",
+  "Nepal's digital home.":"नेपालको डिजिटल घर।","Shop, learn, build, earn.":"किन्नुस्, सिक्नुस्, बनाउनुस्, कमाउनुस्।",
+  "Apps, top-ups, courses and websites, paid in rupees. Open 24 hours.":"एप, टप-अप, कोर्स र वेबसाइट, रुपैयाँमै भुक्तानी। २४ घण्टा खुला।",
+  "I'm here as":"म यहाँ","🛍️ Customer":"🛍️ ग्राहक","🏢 Business":"🏢 व्यवसाय","💻 Tech geek":"💻 टेक प्रेमी","Open →":"खोल्नुस् →",
+  "For you":"तपाईंका लागि","Reset my picks":"छनोट रिसेट","Shop all":"सबै हेर्नुस्","Join the movement":"हामीसँग जोडिनुस्",
+  "Shopping":"किनमेल","Online courses":"अनलाइन कोर्स","Web and app studio":"वेब र एप स्टुडियो","Deals and live sales":"छुट र लाइभ सेल","Video ads":"भिडियो विज्ञापन","Watch and earn":"हेर्नुस् र कमाउनुस्","Marketplace":"बजार","Become a vendor":"विक्रेता बन्नुस्","Seller insights":"बिक्री विश्लेषण","Work with us":"हामीसँग काम","Skill Arena":"स्किल एरिना","Interview room":"अन्तर्वार्ता कोठा","Our founder":"हाम्रा संस्थापक","How it works":"कसरी काम गर्छ","Videos":"भिडियो","Reviews":"समीक्षा","Pay":"भुक्तानी","Security and privacy":"सुरक्षा र गोपनीयता","My account":"मेरो खाता","Checkout":"चेकआउट","Refunds and FAQ":"फिर्ता र प्रश्नोत्तर","Subscription terms":"सदस्यता सर्तहरू","Rider app":"राइडर एप","Rider app (soon)":"राइडर एप (छिट्टै)","Open 24 hours":"२४ घण्टा खुला",
+  "DN Global":"DN ग्लोबल","DN Artists":"DN कलाकार","DN Tech Club":"DN टेक क्लब","DN Horoscope":"DN राशिफल","Business Boost":"बिजनेस बूस्ट","Sectors":"क्षेत्रहरू",
+  "Be found. Be trusted.":"खोजिनुस्। विश्वास जित्नुस्।","Grow by the numbers.":"हिसाबले बढ्नुस्।","Run my numbers":"मेरो हिसाब गर्नुस्","See packages":"प्याकेज हेर्नुस्","Get my quote":"मेरो मूल्य पाउनुस्",
+  "Eight portals.":"आठ पोर्टल।","One bold brand.":"एउटै साहसी ब्रान्ड।","Today's date,":"आजको मिति,","today's rashifal.":"आजको राशिफल।","Pick your":"छान्नुस् आफ्नो","rashi.":"राशि।",
+  "Send":"पठाउनुस्","Apply now":"अहिले आवेदन दिनुस्","Join the waitlist":"प्रतीक्षा सूचीमा जोडिनुस्","Start reading":"पढ्न सुरु गर्नुस्","Share":"सेयर","Convert":"बदल्नुस्","Order on WhatsApp":"WhatsApp मा अर्डर","Add to cart":"कार्टमा राख्नुस्"};
+const i18n={orig:new WeakMap(),lang:null};
+function i18nPick(){const s=store.get("lang");if(s==="ne"||s==="en")return s;const L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"]).map(x=>String(x).toLowerCase());return L.some(x=>x.startsWith("ne"))?"ne":"en"}
+function i18nApply(){const ne=i18n.lang==="ne",roots=[document.querySelector("header"),$("#drawer"),document.querySelector("footer"),$(".page.on")].filter(Boolean);
+  roots.forEach(r=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const o=i18n.orig.has(n)?i18n.orig.get(n):n.nodeValue,k=o.trim();if(!k||k.length>90)continue;
+    if(ne&&NE[k]){if(!i18n.orig.has(n))i18n.orig.set(n,o);n.nodeValue=o.replace(k,NE[k])}else if(!ne&&i18n.orig.has(n)){n.nodeValue=o}}});
+  document.documentElement.lang=ne?"ne":"en";const b=$("#langBtn");if(b){b.textContent=ne?"EN":"ने";b.setAttribute("aria-label",ne?"Switch to English":"नेपालीमा हेर्नुस् (Switch to Nepali)")}}
+i18n.lang=i18nPick();
+document.addEventListener("click",e=>{if(!e.target.closest("#langBtn,[data-langtg]"))return;i18n.lang=i18n.lang==="ne"?"en":"ne";store.set("lang",i18n.lang);i18nApply();toast(i18n.lang==="ne"?"नेपाली भाषामा देखाइयो":"Showing English")});
+
+const TITLES={boost:"Business Boost",sectors:"Sector map",global:"DN Global",artists:"DN Artists",club:"DN Tech Club",horoscope:"DN Horoscope",market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
 function go(){
   const h=(location.hash||"#home").slice(1);let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
@@ -6398,7 +6633,7 @@ function go(){
   if(page==="checkout"){$("#ckDone").hidden=true;renderCheckout()}
   if(page==="account"){if(changed&&atab!=="new")atab="mobile";renderAccount()}
   if(page==="reviews")renderReviews();
-  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="market")renderMarket();if(page==="sell")renderSell();if(page==="insights")renderInsights();if(page==="artists")renderArtists();if(page==="club")renderClub(arg);else tcClose(true);if(page==="horoscope")renderHoroscope();if(page==="rider")renderRiderAds();if(page==="home"){renderForYou();renderBrands()}try{fyTrack(page,arg)}catch(e){}if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
+  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="market")renderMarket();if(page==="sell")renderSell();if(page==="insights")renderInsights();if(page==="boost")renderBoost();if(page==="sectors")renderSectors();if(page==="home")audApply();requestAnimationFrame(()=>{try{i18nApply()}catch(e){}});if(page==="artists")renderArtists();if(page==="club")renderClub(arg);else tcClose(true);if(page==="horoscope")renderHoroscope();if(page==="rider")renderRiderAds();if(page==="home"){renderForYou();renderBrands()}try{fyTrack(page,arg)}catch(e){}if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
   if(page==="studio")requestAnimationFrame(renderStudio);
   if(page==="deals"||page==="home")renderSales();
   qvClose();tpvClose();
