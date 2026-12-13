@@ -1839,6 +1839,154 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 @media(max-width:900px){.fhero .fg,.rules3{grid-template-columns:1fr}.lessons{grid-template-columns:1fr 1fr}.fgal{grid-template-columns:1fr 1fr}.fgal img:first-child{grid-column:span 2}}
 
 .wv{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+/* ---- v19: DN Wallet, Skill Arena, interview avatar ---- */
+.wallet .dw-rs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.wallet .dw-rs span{font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:999px;background:#ffffff12;border:1px solid #ffffff1f;color:#efcf8b}
+.dw-ck{margin:14px 0 4px;border-radius:18px;padding:14px 16px;border:1px solid #d6ab5766;background:linear-gradient(150deg,#d6ab571f,transparent 70%),var(--card)}
+.dw-ck .dw-h{display:flex;align-items:center;gap:12px}
+.dw-ck .dw-h b{font:700 15px Inter,sans-serif;color:var(--ink)}
+.dw-ck .dw-h small{display:block;color:var(--slate);font-size:13px}
+.dw-ck .coin3d{flex:0 0 auto}
+.dw-ck label.dw-t{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border-radius:12px;border:1px solid var(--line2);cursor:pointer;font-weight:600;color:var(--ink)}
+.dw-ck label.dw-t input{width:20px;height:20px;accent-color:var(--gold)}
+.dw-ck label.dw-t em{margin-left:auto;font-style:normal;color:var(--gold);white-space:nowrap}
+.dw-ck .dw-n{margin:8px 0 0;font-size:12.5px;color:var(--slate)}
+.dw-ck.off{opacity:.85}
+.cklines .cn{color:var(--gold)}
+.dw-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.dw-box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,26px)}
+.dw-box h3{margin:0 0 6px}
+.dw-spend{display:grid;gap:10px;margin-top:12px}
+.dw-spend div{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.dw-spend i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:18px;background:var(--c,#d6ab57)22;color:var(--c,#d6ab57);flex:0 0 auto}
+.dw-spend b{display:block;color:var(--ink)}.dw-spend small{color:var(--slate)}
+.dw-spend span.st{margin-left:auto;font:600 12px Inter,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--slate);white-space:nowrap}
+.dw-spend span.st.live{color:#16a34a;border-color:#16a34a66}
+.dw-log{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-height:280px;overflow:auto}
+.dw-log li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:12px;background:var(--bg2);font-size:14px;color:var(--soft)}
+.dw-log li b{color:var(--gold);white-space:nowrap}.dw-log li b.neg{color:var(--red2)}
+.dw-hold{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px dashed #d6ab5788;margin-top:8px;font-size:14px;color:var(--soft)}
+.dw-hold button{background:none;border:1px solid var(--line2);color:var(--ink);border-radius:10px;padding:6px 10px;font:600 13px Inter,sans-serif;cursor:pointer}
+@media(max-width:860px){.dw-panel{grid-template-columns:1fr}}
+
+/* Skill Arena */
+.ar-hero{background:radial-gradient(80% 120% at 100% 0,#16a34a26,transparent 60%),radial-gradient(70% 90% at 0 100%,#3b82f622,transparent 60%)}
+.ar-tabs{display:inline-flex;gap:6px;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:22px;flex-wrap:wrap}
+.ar-tabs button{border:0;background:none;color:var(--soft);font:600 15px Inter,sans-serif;padding:12px 18px;border-radius:12px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.ar-tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.ar-game{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:20px;align-items:start}
+.ar-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,28px);position:relative;overflow:hidden}
+.ar-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.ar-lvl{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.ar-prog{display:flex;gap:5px}.ar-prog i{width:22px;height:6px;border-radius:9px;background:var(--line2)}.ar-prog i.ok{background:#16a34a}.ar-prog i.no{background:var(--red)}.ar-prog i.on{background:var(--gold)}
+.ar-q{font:600 clamp(18px,2.2vw,22px)/1.35 Inter,sans-serif;color:var(--ink);margin:0 0 14px}
+.ar-code{margin:0 0 16px;border-radius:16px;background:#0b0d10;border:1px solid #23272e;padding:14px 0;font:500 14.5px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#e6edf3;overflow:auto;counter-reset:ln}
+.ar-code .ln{display:block;padding:0 16px 0 52px;position:relative;white-space:pre;min-height:1.65em}
+.ar-code .ln::before{counter-increment:ln;content:counter(ln);position:absolute;left:0;width:36px;text-align:right;color:#4b5563}
+.ar-code button.ln{width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;cursor:pointer;border-left:3px solid transparent}
+.ar-code button.ln:hover,.ar-code button.ln:focus-visible{background:#ffffff0d;border-left-color:var(--gold);outline:none}
+.ar-code .ln.good{background:#16a34a2a;border-left-color:#16a34a}.ar-code .ln.bad{background:#d0142f2a;border-left-color:var(--red)}
+.ar-code .k{color:#ff7b72}.ar-code .s{color:#a5d6ff}.ar-code .n{color:#79c0ff}.ar-code .f{color:#d2a8ff}.ar-code .c{color:#8b949e}
+.ar-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ar-opts button{min-height:54px;text-align:left;padding:12px 16px;border-radius:14px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);font:500 15px ui-monospace,Menlo,Consolas,monospace;cursor:pointer;transition:transform .15s,border-color .15s}
+.ar-opts.tx button{font-family:Inter,sans-serif}
+.ar-opts button:hover{border-color:var(--gold);transform:translateY(-1px)}
+.ar-opts button.good{border-color:#16a34a;background:#16a34a22}.ar-opts button.bad{border-color:var(--red);background:#d0142f22}
+.ar-opts button[disabled]{cursor:default;transform:none}
+.ar-term{margin-top:14px;border-radius:14px;background:#050607;border:1px solid #1f2329;padding:12px 14px;font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#7ee787;display:none}
+.ar-term.on{display:block}.ar-term small{display:block;color:#6b7280;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.ar-exp{margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);color:var(--soft);font-size:15px;display:none}
+.ar-exp.on{display:block}.ar-exp b{color:var(--ink)}
+.ar-next{margin-top:14px;display:flex;justify-content:flex-end;gap:10px}
+.ar-side{display:grid;gap:14px}
+.ar-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ar-stat div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;text-align:center}
+.ar-stat b{display:block;font:700 26px Bricolage Grotesque,sans-serif;color:var(--ink)}.ar-stat small{color:var(--slate);font-size:12px}
+.ar-levels{display:grid;gap:8px}
+.ar-levels button{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-align:left;font:600 15px Inter,sans-serif}
+.ar-levels button i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--bg2);color:var(--gold)}
+.ar-levels button small{display:block;color:var(--slate);font-weight:500;font-size:13px}
+.ar-levels button em{margin-left:auto;font-style:normal;font-size:12px;color:#16a34a}
+.ar-levels button[aria-current=true]{border-color:var(--gold)}
+.ar-done{text-align:center;padding:10px 0}
+.ar-badge{width:120px;height:120px;margin:4px auto 14px;border-radius:50%;display:grid;place-items:center;font:800 34px Bricolage Grotesque,sans-serif;color:#1d1608;background:conic-gradient(from 210deg,#efcf8b,#d6ab57,#8c6a24,#efcf8b);box-shadow:0 20px 50px -20px #d6ab57,inset 0 -6px 0 #0003;animation:arpop .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes arpop{from{transform:scale(.4) rotate(-20deg);opacity:0}}
+.ar-seq{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:10px;border-radius:14px;border:1px dashed var(--line2);margin-bottom:12px}
+.ar-seq span{padding:9px 12px;border-radius:10px;background:var(--gold);color:#1d1608;font:600 14px Inter,sans-serif}
+.ar-seq span.bad{background:var(--red);color:#fff}.ar-seq span.good{background:#16a34a;color:#fff}
+.ar-seq:empty::before{content:"Tap the steps below in order";color:var(--slate);font-size:14px;align-self:center}
+.ar-phones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ar-phones button{border:2px solid var(--line2);background:var(--bg2);border-radius:22px;padding:10px 8px 12px;cursor:pointer;color:var(--ink);font:600 13px Inter,sans-serif}
+.ar-phones button.good{border-color:#16a34a}.ar-phones button.bad{border-color:var(--red)}
+.ar-ph{height:clamp(150px,22vw,200px);border-radius:14px;background:#0b0c0f;border:1px solid #2a2a30;padding:10px 8px;display:flex;flex-direction:column;gap:6px;margin-bottom:8px;overflow:hidden}
+.ar-ph i{display:block;border-radius:6px;background:#2a2a30;height:10px}
+.ar-ph i.big{height:58px;background:linear-gradient(135deg,#d0142f,#d6ab57)}
+.ar-ph i.cta{height:30px;background:#16a34a}
+.ar-ph i.in{height:22px;background:#1f2937;border:1px solid #374151}
+.ar-ph i.sm{height:26px;width:46%;display:inline-block}
+.ar-ph .rw{display:flex;gap:6px}
+.ar-ph b{font:700 9px Inter,sans-serif;color:#e5e7eb;text-align:left}
+.ar-brief{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);margin-bottom:14px;font-size:14px;color:var(--soft)}
+.ar-brief i{font-style:normal;font-size:26px}
+@media(max-width:900px){.ar-game{grid-template-columns:1fr}}
+@media(max-width:560px){.ar-opts{grid-template-columns:1fr}.ar-phones{gap:8px}.ar-tabs{display:flex}.ar-tabs button{flex:1;justify-content:center;padding:12px 8px}}
+
+/* home teaser */
+.sk-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk-c{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);overflow:hidden;transition:transform .25s,border-color .25s;min-height:220px}
+.sk-c:hover{transform:translateY(-4px);border-color:var(--c)}
+.sk-c::after{content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.25}
+.sk-c .sk-i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--c);color:#fff;font:700 20px ui-monospace,Menlo,monospace;box-shadow:0 12px 24px -10px var(--c);transform:perspective(300px) rotateX(12deg) rotateY(-14deg)}
+.sk-c h3{margin:6px 0 0;font-size:20px}.sk-c p{margin:0;color:var(--soft);font-size:15px}
+.sk-c span.go{margin-top:auto;font:600 14px Inter,sans-serif;color:var(--c)}
+@media(max-width:860px){.sk-row{grid-template-columns:1fr}}
+
+/* interview avatar */
+.iv-stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.iv-av{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:radial-gradient(60% 50% at 50% 38%,#d6ab5730,transparent 70%),radial-gradient(90% 60% at 50% 110%,#d0142f40,transparent 70%),linear-gradient(180deg,#141217,#09090a);border:1px solid var(--line2);perspective:900px}
+.iv-av::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 4px);pointer-events:none;z-index:2}
+.iv-rig{position:absolute;inset:6% 6% 0;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transition:transform .25s ease-out}
+.iv-rig svg{width:100%;height:100%;display:block;overflow:visible}
+.iv-float{animation:ivfloat 6s ease-in-out infinite}
+@keyframes ivfloat{50%{transform:translateY(-6px)}}
+.iv-head{transform-box:fill-box;transform-origin:50% 90%;transition:transform .3s}
+.iv-av.nod .iv-head{animation:ivnod .7s ease}
+@keyframes ivnod{30%{transform:rotate(0) translateY(6px)}60%{transform:translateY(-2px)}}
+.iv-lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:ivblink 5s infinite}
+@keyframes ivblink{0%,93%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+.iv-mouth{transform-box:fill-box;transform-origin:50% 30%;transition:transform .08s}
+.iv-av.talk .iv-mouth{animation:ivtalk .26s infinite alternate}
+@keyframes ivtalk{from{transform:scaleY(.35)}to{transform:scaleY(1.25)}}
+.iv-av.smile .iv-smile{opacity:1}.iv-smile{opacity:0;transition:opacity .3s}
+.iv-ring{position:absolute;left:50%;bottom:4%;width:70%;height:12%;transform:translateX(-50%);border-radius:50%;border:2px solid #d6ab5788;box-shadow:0 0 40px #d6ab5755,inset 0 0 30px #d6ab5733;animation:ivring 3s ease-in-out infinite;z-index:1}
+@keyframes ivring{50%{transform:translateX(-50%) scale(1.06);opacity:.7}}
+.iv-tag{position:absolute;left:14px;top:14px;z-index:3;display:flex;gap:8px;align-items:center;padding:6px 10px 6px 8px;border-radius:999px;background:#000a;border:1px solid #ffffff22;color:#f5f1ec;font:600 12px Inter,sans-serif;backdrop-filter:blur(6px)}
+.iv-tag i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 10px #4ade80}
+.iv-av.talk .iv-tag i{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.iv-mute{position:absolute;right:14px;top:14px;z-index:3;width:40px;height:40px;border-radius:12px;background:#000a;border:1px solid #ffffff22;color:#fff;cursor:pointer;font-size:16px}
+.iv-bub{position:absolute;left:12px;right:12px;bottom:14px;z-index:3;padding:14px 16px;border-radius:18px;background:#0b0b0dcc;border:1px solid #ffffff1f;color:#f5f1ec;font:500 15.5px/1.45 Inter,sans-serif;backdrop-filter:blur(10px);min-height:56px}
+.iv-bub small{display:block;color:#d6ab57;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.iv-tracks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.iv-tracks button{display:flex;gap:12px;align-items:flex-start;text-align:left;padding:14px;border-radius:16px;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer}
+.iv-tracks button[aria-pressed=true]{border-color:var(--gold);background:linear-gradient(150deg,#d6ab571c,transparent),var(--card)}
+.iv-tracks i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:#fff;flex:0 0 auto;font-weight:700}
+.iv-tracks b{display:block;font:700 15px Inter,sans-serif}.iv-tracks small{color:var(--slate);font-size:13px}
+.iv-ans{width:100%;min-height:130px;border-radius:16px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);padding:14px;font:500 16px/1.5 Inter,sans-serif;resize:vertical}
+.iv-ans:focus{outline:2px solid var(--gold);outline-offset:1px}
+.iv-ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.iv-ctl .mic.on{background:var(--red);color:#fff;border-color:var(--red);animation:ivmic 1.2s infinite}
+@keyframes ivmic{50%{box-shadow:0 0 0 8px #d0142f33}}
+.iv-meta{margin-left:auto;font:600 13px Inter,sans-serif;color:var(--slate)}
+.iv-fb{margin-top:14px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--bg2)}
+.iv-fb ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:14.5px}
+.iv-chips{display:flex;flex-wrap:wrap;gap:6px}.iv-chips span{font:600 12px Inter,sans-serif;padding:5px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line2);color:var(--soft)}
+.iv-chips span.ok{color:#16a34a;border-color:#16a34a66}.iv-chips span.warn{color:var(--gold);border-color:#d6ab5766}
+.iv-sum{display:grid;gap:10px;margin-top:6px}
+.iv-sum div{padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line)}
+.iv-sum b{display:block;color:var(--ink);font-size:14px;margin-bottom:4px}
+@media(max-width:900px){.iv-stage{grid-template-columns:1fr}.iv-av{max-width:460px;width:100%;margin:0 auto}}
+@media(max-width:560px){.iv-tracks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.iv-float,.iv-ring,.iv-lid,.iv-av.talk .iv-mouth{animation:none}}
 </style>
 </head>
 <body>
@@ -1888,7 +2036,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
 <div class="drawer" id="drawer"><nav aria-label="Menu">
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -1969,6 +2117,14 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
   <div class="band socband" id="social"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Join the movement</p><h2>Follow us. <em>Never miss a drop.</em></h2><p class="lead" style="margin:0">New offers, tech tips and founder lessons every week. DM "DIGITAL" on any of them and we reply fast.</p></div></div>
     <div class="socg" id="socg"></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Skill Arena · New</p><h2>Play. Practise. <em>Get hired.</em></h2><p class="lead" style="margin:0">Free games that check real skills, and a 3D interviewer who helps you prepare. Clear a level, earn coins.</p></div><a class="btn ghost sm" href="#arena">Open the Arena</a></div>
+    <div class="sk-row">
+      <a class="sk-c" href="#arena-python" style="--c:#3b82f6"><span class="sk-i">py</span><h3>Python Quest</h3><p>Read the code, predict the output, find the bug. Three levels from first steps to functions.</p><span class="go">Play Python Quest →</span></a>
+      <a class="sk-c" href="#arena-app" style="--c:#10b981"><span class="sk-i">📱</span><h3>App Builder</h3><p>Build a momo-ordering app in six decisions: plan, design, secure, launch.</p><span class="go">Play App Builder →</span></a>
+      <a class="sk-c" href="#interview" style="--c:#d6ab57"><span class="sk-i">◉</span><h3>Interview with Aasha</h3><p>Our animated interviewer asks out loud. Answer by voice or text and get instant pointers.</p><span class="go">Start an interview →</span></a>
+    </div>
   </div></div>
   <div class="band" style="padding-top:0"><div class="wrap">
     <a class="fstrip" href="#founder"><div class="ph"><img src="team/founder-golf.jpg" alt="The founder of DIGITAL NEPAL on a golf course" loading="lazy"></div>
@@ -2147,6 +2303,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
         <p class="ckper" id="ckPer"></p>
         <div class="ckrows" id="ckItems"></div>
         <dl class="cklines" id="ksum"></dl>
+        <div class="dw-ck" id="kcoin" hidden></div>
         <p class="ckrate" id="ckRate"></p>
       </aside>
       <form class="ckform" id="ckForm" novalidate>
@@ -2481,15 +2638,115 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     </div>
   </div></div>
 </section>
+<section class="page" data-page="arena">
+  <div class="xhero ar-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Skill Arena</span></div>
+    <p class="eyebrow">Skill Arena · Play and learn</p>
+    <h1 class="ptitle" style="max-width:18ch">Play the game. <em>Prove the skill.</em></h1>
+    <p class="lead" style="max-width:60ch">Two short games that check what you really know: read Python code like a programmer, then make the calls an app developer makes. Clear a level to earn DN Coins for your wallet.</p>
+    <p class="xnote"><span><b>Free, no sign-up.</b> Your scores stay in this browser. Each level pays coins once a day, inside the daily coin limit.</span></p>
+  </div></div></div>
+  <div class="band"><div class="wrap">
+    <div class="ar-tabs" role="tablist" aria-label="Choose a game"><button type="button" role="tab" id="arTabPy" aria-controls="arPy" data-artab="python">🐍 Python Quest</button><button type="button" role="tab" id="arTabApp" aria-controls="arApp" data-artab="app">📱 App Builder</button></div>
+    <div id="arPy" role="tabpanel" aria-labelledby="arTabPy">
+      <div class="ar-game"><div class="ar-card" id="pyCard" aria-live="polite"></div>
+        <aside class="ar-side"><div class="ar-stat"><div><b id="pyScore">0</b><small>Points</small></div><div><b id="pyStreak">0</b><small>Streak</small></div><div><b id="pyBest">0</b><small>Best</small></div></div>
+          <div class="ar-levels" id="pyLevels"></div>
+          <div class="formcard" style="padding:18px"><b>Want to write real Python?</b><p class="muted small" style="margin:6px 0 12px">Our coding basics course takes you from zero to your first program, live on Zoom.</p><a class="btn ghost sm" href="#course-computer">See the course</a></div></aside></div>
+    </div>
+    <div id="arApp" role="tabpanel" aria-labelledby="arTabApp" hidden>
+      <div class="ar-game"><div class="ar-card" id="apCard" aria-live="polite"></div>
+        <aside class="ar-side"><div class="ar-stat"><div><b id="apScore">0</b><small>Points</small></div><div><b id="apRound">1/6</b><small>Round</small></div><div><b id="apBest">0</b><small>Best</small></div></div>
+          <div class="formcard" style="padding:18px"><b>The brief</b><p class="muted small" style="margin:6px 0 0">Momo Express, a momo shop in Kathmandu, wants customers to order from their phones. You are the developer. Make six calls, from planning to launch.</p></div>
+          <div class="formcard" style="padding:18px"><b>Have a real app idea?</b><p class="muted small" style="margin:6px 0 12px">Our studio builds websites and apps by the hour, or from a ready template.</p><a class="btn ghost sm" href="#studio">Web and app studio</a></div></aside></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">After the game</p><h2>Turn a score into <em>a next step.</em></h2></div></div>
+    <div class="sk-row">
+      <a class="sk-c" href="#interview" style="--c:#d6ab57"><span class="sk-i">◉</span><h3>Practise an interview</h3><p>Answer real questions from Aasha, our animated interviewer, and get instant pointers.</p><span class="go">Open the interview room →</span></a>
+      <a class="sk-c" href="#work" style="--c:#10b981"><span class="sk-i">&lt;/&gt;</span><h3>Join the talent pool</h3><p>Developers, designers and editors: apply to be first in line for paid projects.</p><span class="go">Work with us →</span></a>
+      <a class="sk-c" href="#earn" style="--c:#d0142f"><span class="sk-i">DN</span><h3>Spend your coins</h3><p>Coins from games and videos sit in your DN Wallet, ready for game and subscription discounts.</p><span class="go">Open my wallet →</span></a>
+    </div>
+  </div></div>
+</section>
+
+<section class="page" data-page="interview">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Interview room</span></div>
+    <p class="eyebrow">Interview room · Beta</p>
+    <h1 class="ptitle" style="max-width:18ch">Practise with Aasha, <em>our 3D interviewer.</em></h1>
+    <p class="lead" style="max-width:62ch">Aasha asks the questions out loud and listens to your answers, typed or spoken. Practise for a job with us, the IELTS speaking test, a developer screening or a course admission chat, then get simple, honest pointers.</p>
+    <p class="xnote"><span><b>Aasha is an animated guide, not a real person or an examiner.</b> Feedback checks length, pace, filler words and structure. Your answers stay in this browser unless you choose to send them.</span></p>
+  </div></div></div>
+  <div class="band"><div class="wrap iv-stage">
+    <div class="iv-av" id="ivAv">
+      <div class="iv-tag"><i></i><span id="ivState">Aasha · ready</span></div>
+      <button type="button" class="iv-mute" id="ivMute" aria-pressed="false" aria-label="Mute Aasha's voice">🔊</button>
+      <div class="iv-ring" aria-hidden="true"></div>
+      <div class="iv-rig" id="ivRig" aria-hidden="true">
+        <svg viewBox="0 0 400 500" class="iv-float">
+          <defs>
+            <radialGradient id="ivSkin" cx="45%" cy="38%" r="70%"><stop offset="0" stop-color="#e7b089"/><stop offset=".65" stop-color="#c98b63"/><stop offset="1" stop-color="#9a5f3d"/></radialGradient>
+            <linearGradient id="ivHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b2620"/><stop offset="1" stop-color="#120c0a"/></linearGradient>
+            <linearGradient id="ivSuit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26232b"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+            <radialGradient id="ivRim" cx="80%" cy="20%" r="80%"><stop offset="0" stop-color="#d6ab57" stop-opacity=".35"/><stop offset=".5" stop-color="#d6ab57" stop-opacity="0"/></radialGradient>
+            <radialGradient id="ivIris" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#7a4a26"/><stop offset="1" stop-color="#2a170b"/></radialGradient>
+          </defs>
+          <path d="M112 205C100 300 116 370 150 392H252C286 370 302 300 290 205Z" fill="#120c0a"/>
+          <path d="M170 292V352Q200 370 230 352V292Z" fill="#a8684a"/>
+          <path d="M24 500C32 420 86 384 152 370L200 440L248 370C314 384 368 420 376 500Z" fill="url(#ivSuit)"/>
+          <path d="M163 362L200 440L237 362Q200 378 163 362Z" fill="#f1ece4"/>
+          <path d="M152 370L200 442L176 452L138 386Z" fill="#d0142f"/><path d="M248 370L200 442L224 452L262 386Z" fill="#a50f25"/>
+          <circle cx="290" cy="428" r="15" fill="#d6ab57"/><text x="290" y="433" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="12" fill="#1d1608">DN</text>
+          <g id="ivPar"><g class="iv-head">
+            <ellipse cx="112" cy="222" rx="13" ry="22" fill="#b97a55"/><ellipse cx="288" cy="222" rx="13" ry="22" fill="#b97a55"/>
+            <circle cx="112" cy="246" r="4" fill="#d6ab57"/><circle cx="288" cy="246" r="4" fill="#d6ab57"/>
+            <ellipse cx="200" cy="212" rx="88" ry="106" fill="url(#ivSkin)"/>
+            <ellipse cx="160" cy="246" rx="16" ry="9" fill="#e06a6a" opacity=".18"/><ellipse cx="240" cy="246" rx="16" ry="9" fill="#e06a6a" opacity=".18"/>
+            <g id="ivEyes">
+              <ellipse cx="165" cy="206" rx="17" ry="10.5" fill="#fbf7f2"/><ellipse cx="235" cy="206" rx="17" ry="10.5" fill="#fbf7f2"/>
+              <g id="ivPup"><circle cx="165" cy="206" r="8.5" fill="url(#ivIris)"/><circle cx="235" cy="206" r="8.5" fill="url(#ivIris)"/><circle cx="165" cy="206" r="3.6" fill="#0a0605"/><circle cx="235" cy="206" r="3.6" fill="#0a0605"/><circle cx="168" cy="203" r="2.2" fill="#fff"/><circle cx="238" cy="203" r="2.2" fill="#fff"/></g>
+              <ellipse class="iv-lid" cx="165" cy="206" rx="18.5" ry="11.5" fill="#c98b63"/><ellipse class="iv-lid" cx="235" cy="206" rx="18.5" ry="11.5" fill="#c98b63"/>
+              <path d="M147 203Q165 192 183 203" fill="none" stroke="#2a1a14" stroke-width="2.4" stroke-linecap="round"/><path d="M217 203Q235 192 253 203" fill="none" stroke="#2a1a14" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+            <path id="ivBrowL" d="M145 184Q164 172 184 181" fill="none" stroke="#2a1a14" stroke-width="5" stroke-linecap="round"/><path id="ivBrowR" d="M216 181Q236 172 255 184" fill="none" stroke="#2a1a14" stroke-width="5" stroke-linecap="round"/>
+            <path d="M200 214Q194 238 190 247Q200 253 211 247" fill="none" stroke="#8d5638" stroke-width="2.6" stroke-linecap="round"/>
+            <g class="iv-mouth"><path d="M180 272Q200 266 220 272Q212 286 200 286Q188 286 180 272Z" fill="#5a1520"/><path d="M184 272Q200 269 216 272L214 275Q200 273 186 275Z" fill="#fff"/></g>
+            <path d="M178 271Q190 265 200 268Q210 265 222 271" fill="none" stroke="#a5444a" stroke-width="3" stroke-linecap="round"/>
+            <path class="iv-smile" d="M176 270Q200 292 224 270" fill="none" stroke="#a5444a" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M108 214C98 124 160 92 206 95C264 98 304 138 292 214C288 182 276 160 262 150C232 166 186 160 150 146C128 160 114 184 108 214Z" fill="url(#ivHair)"/>
+            <path d="M206 95C180 108 160 128 150 146" fill="none" stroke="#5a3a2e" stroke-width="3" opacity=".6"/>
+            <ellipse cx="200" cy="212" rx="88" ry="106" fill="url(#ivRim)"/>
+          </g></g>
+        </svg>
+      </div>
+      <div class="iv-bub" id="ivBub"><small>Aasha</small><span id="ivSay">Namaste! Choose what you'd like to practise, then press Start.</span></div>
+    </div>
+    <div class="formcard" id="ivPanel" aria-live="polite"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Fair and private</p><h2>How the interview room <em>works.</em></h2></div></div>
+    <ul class="xrules">
+      <li>Aasha's questions are written by DIGITAL NEPAL. IELTS-style questions are for practice only: they are not official IELTS material and there is no band score.</li>
+      <li>Feedback is automatic and simple: length, speaking time, filler words, examples and reasons. A human tutor gives deeper feedback in our courses.</li>
+      <li>Voice answers use your browser's speech-to-text. In Chrome, the audio is processed by Google to turn it into text. You can always type instead.</li>
+      <li>Nothing is recorded or sent unless you press Send. Job-practice answers you send go to our hiring inbox with your name and WhatsApp.</li>
+      <li>Coming next: a lifelike AI avatar that can follow up on your answers, the same liaison planned for our e-Consultancy.</li>
+      <li>Practice doesn't guarantee a job, a course place or a test result.</li>
+    </ul>
+  </div></div>
+</section>
+
 <section class="page" data-page="earn">
   <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
     <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Earn coins</span></div>
       <p class="eyebrow">DN Coins · Pilot</p>
       <h1 class="ptitle" style="max-width:14ch">Hernus, <em>coin kamaunus.</em></h1>
       <p class="np" lang="ne" style="color:var(--slate);font-size:18px;margin:-2px 0 14px">हेर्नुस्, सिक्नुस्, कोइन कमाउनुस्</p>
-      <p class="lead">Collect DN Coins for the time you spend with us: watch our short videos to the end, check in each day and invite friends. Coins will turn into discounts on your orders.</p>
+      <p class="lead">Collect DN Coins for the time you spend with us: watch our short videos to the end, check in each day and invite friends. Spend them as a discount on game top-ups and subscriptions at checkout.</p>
       <div class="cta" style="margin-top:22px"><a class="btn" href="#earn" data-tgo="wv-sec">Watch and earn <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#earn" data-tgo="coin-rules">How coins work</a></div>
-      <p class="xnote"><span><b>This is a pilot.</b> Coins you earn now are saved in this browser only. Spending coins opens with member accounts, and we will publish the final rates before then. Coins have no cash value.</span></p>
+      <p class="xnote"><span><b>This is a pilot.</b> Coins are saved in your DN Wallet in this browser. Use them at checkout on games and subscriptions, up to 5% of the order. We confirm every coin discount on WhatsApp. Coins have no cash value.</span></p>
     </div>
     <div class="wallet" id="cwal" aria-live="polite"></div>
   </div></div></div>
@@ -2503,8 +2760,15 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     <div class="formcard" style="margin-top:18px"><h3>Your invite link</h3><p class="muted small" style="margin:6px 0 0">Share it with friends. When a friend's first order is delivered, we note your code on that order. Invite coins are added when accounts launch.</p>
       <div class="refbox"><code id="refLink"></code><button class="btn sm" type="button" id="refCopy">Copy link</button><a class="btn wa sm" id="refWa" href="#" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Share on WhatsApp</a></div></div>
   </div></div>
-  <div class="band"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Planned rewards · Draft</p><h2>What coins <em>will unlock.</em></h2><p class="lead" style="margin:0">A preview of the rewards we plan. Rates may change before launch.</p></div></div>
+  <div class="band" id="dn-wallet"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">DN Wallet · Pilot</p><h2>Your coins, <em>stored for your next game or subscription.</em></h2><p class="lead" style="margin:0" id="dwLead"></p></div><a class="btn sm" href="#shop">Shop with coins</a></div>
+    <div class="dw-panel">
+      <div class="dw-box"><h3>Where coins work</h3><p class="muted small" style="margin:0">Tick "Use DN Coins" at checkout. The discount shows in your total and in the WhatsApp order, and we confirm it before you pay.</p><div class="dw-spend" id="dwSpend"></div></div>
+      <div class="dw-box"><h3>Wallet history</h3><p class="muted small" style="margin:0">Coins earned and used on this device.</p><div id="dwHolds"></div><ul class="dw-log" id="dwLog"></ul></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Coin values · Pilot rates</p><h2>What your coins <em>are worth.</em></h2><p class="lead" style="margin:0">Examples at today's pilot rate. We give 30 days' notice before any rate changes.</p></div></div>
     <div class="rwds" id="rwds"></div>
   </div></div>
   <div class="band alt" id="coin-rules"><div class="wrap">
@@ -2515,7 +2779,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <li>One person, one account. Coins from bots, fake accounts or skipped videos are removed.</li>
       <li>Watching coins count only when a video plays to the end, once per video each day, up to a daily limit.</li>
       <li>Invite and order coins come from real, delivered orders checked by us.</li>
-      <li>We will publish the final rates and expiry rules before coins can be spent, and give 30 days' notice of any later change.</li>
+      <li>Coins work on games and subscriptions at pilot rates: 20 coins = Rs 1, up to 5% of the order and at most Rs 250. We give 30 days' notice of any change to rates or expiry.</li><li>Coins live in this browser during the pilot. Clearing your browser data removes them. We check every coin discount before you pay.</li>
     </ul>
   </div></div>
 </section>
@@ -2526,7 +2790,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <p class="eyebrow">DIGITAL NEPAL Creators and Freelancers</p>
       <h1 class="ptitle" style="max-width:15ch">Create. Freelance. <em>Earn from your skills.</em></h1>
       <p class="lead">We are building a pool of Nepali creators, editors, designers, developers and tutors. Join it to be first in line when we hire, when client projects come in, and when paid tasks open.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#work" data-tgo="wk-apply">Apply now <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#work" data-tgo="wk-roles">See the roles</a></div>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#work" data-tgo="wk-apply">Apply now <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#work" data-tgo="wk-roles">See the roles</a><a class="btn ghost" href="#interview">Practise the interview</a></div>
       <p class="xnote"><span><b>We never charge a joining fee.</b> Every paid task and project is paid in rupees to your eSewa or Khalti. Anyone asking you to pay to work for DIGITAL NEPAL is not us.</span></p>
     </div>
     <div class="xcards" style="grid-template-columns:1fr;gap:12px">
@@ -2784,7 +3048,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
       <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a></div>
-      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#rider">Rider app</a><a href="#contact">Contact</a></div>
+      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
     <div class="legal"><span>© <span id="yr"></span> <span class="brandTxt"></span>, Kathmandu. Independent private business, not a government service. Product names, logos and trademarks belong to their owners and are shown only to identify the services. We are not an official partner of any of them.</span><span id="credits"></span></div>
@@ -3779,7 +4043,7 @@ function ckRef(){let r=store.get("ref");if(!r){r=newRef();store.set("ref",r)}ret
 const phoneOk=v=>{const d=v.replace(/[\s-]/g,"");return /^(\+?977)?9\d{9}$/.test(d)};
 function ckMessage(){const c=cart.get(),l=[`Hello ${brand}, new order ${ckRef()}:`];c.forEach((it,i)=>l.push(...itemLines(it,i+1)));
   const n=$("#kn").value.trim(),ph=$("#kp").value.trim(),note=$("#knote").value.trim();
-  l.push("",`Name: ${n}`);if(ph)l.push(`WhatsApp: ${ph}`);{const em=$("#ke").value.trim();if(em)l.push(`Email: ${em}`)}l.push(`Payment: ${$("input[name=kw]:checked")?.value||"eSewa"}`);if(note)l.push(`Note: ${note}`);const[q,u]=sumQuote(c);if(q)l.push(qLine(q,u));l.push("I agree to the subscription terms.",q?"Please confirm my total.":"Please send my total.");return l.join("\n")}
+  l.push("",`Name: ${n}`);if(ph)l.push(`WhatsApp: ${ph}`);{const em=$("#ke").value.trim();if(em)l.push(`Email: ${em}`)}l.push(`Payment: ${$("input[name=kw]:checked")?.value||"eSewa"}`);if(note)l.push(`Note: ${note}`);const[q,u]=sumQuote(c);if(q)l.push(qLine(q,u));{const p=dwOn(c);if(p&&q)l.push(`DN Coins: use ${p.use} coins for ${rs(p.off)} off (games and subscriptions)`,`Total after coins: ${rs(Math.max(0,q.v-p.off))}`)}l.push("I agree to the subscription terms.",q?"Please confirm my total.":"Please send my total.");return l.join("\n")}
 function ckValidate(show){
   const n=$("#kn").value.trim(),ph=$("#kp").value.trim();let ok=true;
   const set=(el,err,msg)=>{if(!show)return;if(msg){el.setAttribute("aria-invalid","true");$(err).textContent=msg}else{el.removeAttribute("aria-invalid");$(err).textContent=""}};
@@ -3790,7 +4054,7 @@ function ckValidate(show){
 }
 /* Optional: send the order to the Apps Script web app, which logs it in Google Sheets and emails a receipt from the business Gmail */
 function sendOrderHook(ref){if(!SITE.orderHook)return;const c=cart.get(),[q,u]=sumQuote(c);
-  const body={ref,at:new Date().toISOString(),name:$("#kn").value.trim(),phone:$("#kp").value.trim(),email:$("#ke").value.trim(),wallet:$("input[name=kw]:checked")?.value||"eSewa",note:$("#knote").value.trim()+(store.get("refBy")?` [Invited by ${store.get("refBy")}]`:""),
+  const body={ref,at:new Date().toISOString(),name:$("#kn").value.trim(),phone:$("#kp").value.trim(),email:$("#ke").value.trim(),wallet:$("input[name=kw]:checked")?.value||"eSewa",note:$("#knote").value.trim()+(store.get("refBy")?` [Invited by ${store.get("refBy")}]`:"")+(dwOn(c)?` [DN Coins: ${dwOn(c).use} coins for Rs ${dwOn(c).off} off]`:""),coins:dwOn(c)?{use:dwOn(c).use,off:dwOn(c).off}:null,
     items:c.map(it=>({name:it.name,choice:it.choice,ids:it.ids,est:it.q?it.q.v:null,kind:it.q?it.q.kind:null})),total:q?q.v:null,totalKind:q?q.kind:null,unpriced:u,site:location.href.split("#")[0],hp:""};
   try{fetch(SITE.orderHook,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)}).catch(()=>{})}catch(e){}}
 $("#ckForm").addEventListener("input",()=>{ckValidate(true);ckUpdate()});$("#ckForm").addEventListener("change",ckUpdate);$("#ckForm").addEventListener("submit",e=>e.preventDefault());
@@ -4148,14 +4412,15 @@ function ckUpdate(){
     const fee=q.kind==="exact"&&q.o!=null&&PRICING.showFee&&q.v>q.o;
     $("#ksum").innerHTML=(fee?`<dt>Official price</dt><dd>${rs(q.o)}</dd><dt>Service and payment handling</dt><dd>${rs(q.n-q.o)}</dd>${q.n>q.v?`<dt class="sv">Deal savings</dt><dd class="sv">−${rs(q.n-q.v)}</dd>`:""}`:`<dt>Subtotal</dt><dd>${rs(q.v)}</dd>`)+(u?`<dt class="muted">${u} item${u>1?"s":""} to price</dt><dd class="muted">On WhatsApp</dd>`:"")+`<dt class="t">${q.kind==="est"?"Estimated total":"Total to pay"}</dt><dd class="t">${rs(q.v)}</dd>`+(q.w>q.v?`<dt class="sv">You save</dt><dd class="sv">${rs(q.w-q.v)}</dd>`:"")}
   else{cancelAnimationFrame(big._r);big.textContent="On WhatsApp";big.dataset.v=0;big.className="ckbig";$("#ckPer").textContent=`${c.length} item${c.length>1?"s":""}. We send the rupee total before you pay.`;$("#ksum").innerHTML=`<dt class="t">Total</dt><dd class="t">On WhatsApp</dd>`}
+  dwApply(q);
   $("#ckRate").textContent=`Official prices converted at 1 USD = Rs ${RATE.usd} (${RATE.src}, ${RATE.date}). We confirm your total on WhatsApp first, then you pay by eSewa or Khalti QR.`;
   a.href=ok?waLink(ckMessage()):"#";a.setAttribute("aria-disabled",String(!ok));a.removeAttribute("tabindex");
   $("#khint").textContent=!c.length?"Your cart is empty.":!nameOk?"Add your name to continue.":!agree?"Tick the box to agree to the terms.":"WhatsApp opens with your full order. Don't pay until we confirm.";
   if(agree)$("#ekagree").textContent="";
 }
 function ckDoneShow(){const ref=ckRef(),c=cart.get(),[q]=sumQuote(c),w=$("input[name=kw]:checked")?.value||"eSewa";
-  if(!ordersOf(me()).some(o=>o.ref===ref)){saveOrder({ref,at:Date.now(),items:c});sendOrderHook(ref)}
-  store.set("lastRef",ref);$("#doneRef").textContent=ref;$("#doneAmt").textContent=q&&q.kind==="exact"?rs(q.v)+" (after we confirm)":"the total we confirm";
+  if(!ordersOf(me()).some(o=>o.ref===ref)){saveOrder({ref,at:Date.now(),items:c});sendOrderHook(ref);dwHold(ref,c)}
+  store.set("lastRef",ref);$("#doneRef").textContent=ref;$("#doneAmt").textContent=q&&q.kind==="exact"?rs(Math.max(0,q.v-((dwHeldFor(ref)||{}).off||0)))+" (after we confirm)":"the total we confirm";
   $("#doneQr").src=w==="Khalti"?"khalti-qr.png":"esewa-qr.png";$("#doneQr").alt=w+" payment QR code";$("#ckDone").hidden=false;
   setTimeout(()=>$("#ckDone").scrollIntoView({behavior:"smooth",block:"center"}),300)}
 
@@ -4815,7 +5080,7 @@ document.addEventListener("click",e=>{const d=e.target.closest("[data-dpk]");if(
 /* ===== v17 ECOSYSTEM ===== */
 /* DN Coins (PILOT). Saved in the visitor's browser only, so they can't be redeemed yet. Rates are DRAFT: set them before launch. */
 const COINS={watch:10,checkin:5,dailyCap:60,
-  ways:[["watch","Watch a video to the end","Once per video each day","+10","live"],["checkin","Daily check-in","Tap check in once a day","+5","live"],
+  ways:[["watch","Watch a video to the end","Once per video each day","+10","live"],["checkin","Daily check-in","Tap check in once a day","+5","live"],["skill","Clear a skill game","Python Quest levels and App Builder, once each a day","+5","live"],
     ["invite","Invite a friend","When their first order is delivered","+100","soon"],["order","Every order","For each Rs 100 you pay","+1","soon"],
     ["review","Honest review after an order","Good or bad, as long as it's real","+20","soon"],["course","Finish a course","Complete a DIGITAL NEPAL course","+200","soon"]],
   rewards:[[500,"Rs 25 off","any order over Rs 500"],[1000,"Rs 60 off","any order over Rs 1,000"],[2000,"Rs 150 off","any course fee"],[3000,"Rs 250 off","a website or video-ad package"]]};
@@ -4853,26 +5118,262 @@ function formCheck(fields,msg){for(const [sel,ok,txt] of fields){const el=$(sel)
 const need=v=>v.length>=2;
 
 /* ---- COINS ---- */
-const coins={get(){const c=store.get("coins")||{};c.bal=c.bal||0;c.log=c.log||[];c.w=c.w||{};c.day=c.day||{d:"",n:0};if(c.day.d!==ymd())c.day={d:ymd(),n:0};return c},
+const coins={get(){const c=store.get("coins")||{};c.bal=c.bal||0;c.log=c.log||[];c.w=c.w||{};c.day=c.day||{d:"",n:0};c.held=c.held||[];if(c.day.d!==ymd())c.day={d:ymd(),n:0};return c},
   add(n,why,el){const c=this.get();const room=COINS.dailyCap-c.day.n;n=Math.min(n,room);if(n<=0){toast("Daily coin limit reached. Come back tomorrow.");return 0}
     c.bal+=n;c.day.n+=n;c.log.unshift({t:Date.now(),n,why});c.log=c.log.slice(0,30);store.set("coins",c);coinPop(n,el);renderWallet();return n}};
 function coinPop(n,el){const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};const s=document.createElement("span");s.className="coinpop";s.textContent=`+${n} coins`;s.style.left=(r.left+r.width/2)+"px";s.style.top=(r.top)+"px";document.body.appendChild(s);setTimeout(()=>s.remove(),1500)}
 function renderWallet(){const el=$("#cwal");if(!el)return;const c=coins.get(),ci=store.get("checkin")===ymd(),pct=Math.round(c.day.n/COINS.dailyCap*100);
-  el.innerHTML=`<div class="top"><div><small>Your DN Coins</small><div class="bal">${c.bal.toLocaleString("en-IN")}<span>coins</span></div></div><div class="coin3d" style="--cs:76px" aria-hidden="true"><i>DN</i><i>DN</i></div></div>
+  el.innerHTML=`<div class="top"><div><small>Your DN Coins</small><div class="bal">${c.bal.toLocaleString("en-IN")}<span>coins</span></div><div class="dw-rs"><span>Worth ${rs(dw.rs(c.bal))} on games and subscriptions</span>${c.held.length?`<span>${c.held.reduce((a,h)=>a+h.n,0).toLocaleString("en-IN")} on hold</span>`:""}</div></div><div class="coin3d" style="--cs:76px" aria-hidden="true"><i>DN</i><i>DN</i></div></div>
     <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div><div class="row"><span>Today: ${c.day.n} of ${COINS.dailyCap}</span><span>${c.log[0]?"Last: +"+c.log[0].n+" "+esc(c.log[0].why):"Start by watching a video"}</span></div>
-    <div class="acts"><button class="btn sm" type="button" id="ckIn" ${ci?'aria-disabled="true"':""}>${ci?"Checked in today ✓":`Check in · +${COINS.checkin}`}</button><a class="btn ghost sm" href="#earn" data-tgo="wv-sec">Watch and earn</a></div>
+    <div class="acts"><button class="btn sm" type="button" id="ckIn" ${ci?'aria-disabled="true"':""}>${ci?"Checked in today ✓":`Check in · +${COINS.checkin}`}</button><a class="btn ghost sm" href="#earn" data-tgo="dn-wallet">My wallet</a></div>
     <p class="pilot">Pilot · saved in this browser only · no cash value</p>`;
   const b=$("#ckIn");if(b&&!ci)b.addEventListener("click",()=>{if(store.get("checkin")===ymd())return;if(coins.add(COINS.checkin,"daily check-in",b))store.set("checkin",ymd());renderWallet()});
-  $$("[data-coinbal]").forEach(x=>x.textContent=c.bal.toLocaleString("en-IN"))}
+  $$("[data-coinbal]").forEach(x=>x.textContent=c.bal.toLocaleString("en-IN"));renderDW()}
 function renderEarn(){const c=coins.get(),today=(c.w[ymd()]||{});
   $("#wvLead").textContent=`Each video pays ${COINS.watch} coins when it plays to the end, once a day. Skipping ahead doesn't count.`;
   $("#wvg").innerHTML=VIDEOS.map(wvCard).join("");
-  $("#ways").innerHTML=COINS.ways.map(([k,n,d,a,s])=>`<div class="way"><span class="ic" aria-hidden="true">${{watch:"▶",checkin:"✓",invite:"♥",order:"◎",review:"★",course:"✎"}[k]}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><span class="amt">${esc(a)}</span><span class="st${s==="live"?" live":""}">${s==="live"?"Live now":"At account launch"}</span></div>`).join("");
+  $("#ways").innerHTML=COINS.ways.map(([k,n,d,a,s])=>`<div class="way"><span class="ic" aria-hidden="true">${{watch:"▶",checkin:"✓",skill:"⌨",invite:"♥",order:"◎",review:"★",course:"✎"}[k]}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><span class="amt">${esc(a)}</span><span class="st${s==="live"?" live":""}">${s==="live"?"Live now":"At account launch"}</span></div>`).join("");
   $("#rwds").innerHTML=COINS.rewards.map(([n,t,d])=>`<div class="rwd"><small>${n.toLocaleString("en-IN")} coins</small><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join("");
   const link=`https://digitalnepal.store/?ref=${myRef()}`;$("#refLink").textContent=link;
   $("#refWa").href=`https://wa.me/?text=${encodeURIComponent(`I buy digital subscriptions, courses and more from ${brand}, paid in rupees. Take a look: ${link}`)}`;
   renderWallet()}
 function myRef(){let r=store.get("myRef");if(!r){r="DN"+Math.random().toString(36).slice(2,7).toUpperCase();store.set("myRef",r)}return r}
+/* ---- DN WALLET (pilot): coins stay in this browser and are spent as a discount on games and subscriptions.
+   perRs: coins per rupee. step: coins are spent in blocks of this size. maxPct / maxRs: limit per order.
+   minOrder: smallest eligible subtotal. cats: product categories where coins work. We confirm every coin discount on WhatsApp. */
+COINS.wallet={perRs:20,step:100,maxPct:5,maxRs:250,minOrder:500,cats:["gaming","ent","ai","design","prod","edu","biz","web","sec","fin"],
+  spend:[["🎮","Game top-ups and gift cards","Free Fire, PUBG, Steam and more","live","#ff6a1a"],["▶","Streaming and music","Netflix, Spotify, YouTube and more","live","#e50914"],
+    ["✦","AI and software subscriptions","ChatGPT, Claude, Canva, Adobe and more","live","#10a37f"],["✎","Course fees","Opens with member accounts","soon","#3b82f6"],["</>","Websites and video ads","Opens with member accounts","soon","#a855f7"]],
+  tiers:[100,500,1000,5000]};
+const dw={
+  unit:()=>COINS.wallet.step/COINS.wallet.perRs,
+  rs(n){return Math.floor(n/COINS.wallet.step)*this.unit()},
+  elig(c){const W=COINS.wallet;return c.filter(it=>{const p=PRODUCTS.find(x=>x.id===it.id);return p&&W.cats.includes(p.cat)&&it.q&&it.q.kind==="exact"&&typeof it.q.v==="number"})},
+  plan(c){const W=COINS.wallet,el=this.elig(c),sub=el.reduce((a,i)=>a+i.q.v,0),bal=coins.get().bal,u=this.unit();
+    if(!el.length)return{ok:false,why:"none",sub,bal};
+    if(sub<W.minOrder)return{ok:false,why:"min",sub,bal};
+    const cap=Math.min(W.maxRs,Math.floor(sub*W.maxPct/100/u)*u),off=Math.min(cap,this.rs(bal));
+    if(off<=0)return{ok:false,why:cap<=0?"min":"bal",sub,bal};
+    return{ok:true,off,use:off/u*W.step,sub,bal,cap}}};
+const dwOn=c=>{if(!store.get("useCoins"))return null;const p=dw.plan(c||cart.get());return p.ok?p:null};
+const dwHeldFor=ref=>(coins.get().held||[]).find(h=>h.ref===ref);
+function dwHold(ref,c){if(dwHeldFor(ref))return;const p=dwOn(c);if(!p)return;const co=coins.get();co.bal-=p.use;co.held.push({ref,n:p.use,off:p.off,t:Date.now()});
+  co.log.unshift({t:Date.now(),n:-p.use,why:`held for order ${ref}`});co.log=co.log.slice(0,30);store.set("coins",co);store.set("useCoins",false);renderWallet()}
+function dwRelease(ref){const co=coins.get(),h=co.held.find(x=>x.ref===ref);if(!h)return;co.held=co.held.filter(x=>x.ref!==ref);co.bal+=h.n;
+  co.log.unshift({t:Date.now(),n:h.n,why:`returned from order ${ref}`});co.log=co.log.slice(0,30);store.set("coins",co);renderWallet();toast(`${h.n} coins are back in your wallet`)}
+function dwCk(){const box=$("#kcoin");if(!box)return null;const c=cart.get(),W=COINS.wallet;if(!c.length){box.hidden=true;return null}
+  const p=dw.plan(c),on=!!store.get("useCoins")&&p.ok,fm=n=>n.toLocaleString("en-IN");box.hidden=false;box.className="dw-ck"+(p.ok?"":" off");
+  const why=p.why==="none"?"Coins work on games and subscriptions that show a price. Items priced on WhatsApp don't count.":p.why==="min"?`Coins work on game and subscription orders of ${rs(W.minOrder)} or more.`:`You need ${W.step} coins to save ${rs(dw.unit())}.`;
+  const had=document.activeElement&&document.activeElement.id==="kcoinOn";
+  box.innerHTML=`<div class="dw-h"><div class="coin3d" style="--cs:40px" aria-hidden="true"><i>DN</i><i>DN</i></div><div><b>DN Wallet</b><small>${fm(p.bal)} coins in this browser</small></div></div>`+
+    (p.ok?`<label class="dw-t"><input type="checkbox" id="kcoinOn"${on?" checked":""}><span>Use ${fm(p.use)} coins</span><em>−${rs(p.off)}</em></label>`:`<p class="dw-n" style="margin-top:10px">${esc(why)} <a href="#earn">Earn coins</a></p>`)+
+    `<p class="dw-n">Pilot: ${W.perRs} coins = Rs 1, up to ${W.maxPct}% of games and subscriptions, at most ${rs(W.maxRs)} an order. We confirm the coin discount on WhatsApp before you pay.</p>`;
+  if(had&&$("#kcoinOn"))$("#kcoinOn").focus();
+  return on?p:null}
+function dwApply(q){const p=dwCk();if(!p||!q)return;const t=Math.max(0,q.v-p.off);countTo($("#ckBig"),t);
+  const dt=$("#ksum dt.t");if(dt){dt.insertAdjacentHTML("beforebegin",`<dt class="cn">DN Coins (${p.use.toLocaleString("en-IN")})</dt><dd class="cn">−${rs(p.off)}</dd>`);dt.textContent="Total after coins";dt.nextElementSibling.textContent=rs(t)}}
+document.addEventListener("change",e=>{if(e.target.id==="kcoinOn"){store.set("useCoins",e.target.checked);ckUpdate()}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dwrel]");if(b)dwRelease(b.dataset.dwrel)});
+function renderDW(){const W=COINS.wallet,c=coins.get(),fm=n=>n.toLocaleString("en-IN");
+  if($("#dwLead"))$("#dwLead").textContent=`${W.perRs} coins = Rs 1. Use coins on game top-ups and subscriptions: up to ${W.maxPct}% of the order and at most ${rs(W.maxRs)}, on orders of ${rs(W.minOrder)} or more. Pilot rates.`;
+  if($("#dwSpend"))$("#dwSpend").innerHTML=W.spend.map(([i,n,d,s,col])=>`<div style="--c:${col}"><i aria-hidden="true">${esc(i)}</i><span><b>${esc(n)}</b><small>${esc(d)}</small></span><span class="st${s==="live"?" live":""}">${s==="live"?"Works now":"Coming soon"}</span></div>`).join("");
+  if($("#dwHolds"))$("#dwHolds").innerHTML=c.held.map(h=>`<div class="dw-hold"><span><b>${fm(h.n)} coins</b> on hold for order ${esc(h.ref)} (${rs(h.off)} off)</span><button type="button" data-dwrel="${esc(h.ref)}">Order didn't go ahead</button></div>`).join("");
+  if($("#dwLog"))$("#dwLog").innerHTML=c.log.length?c.log.map(l=>`<li><span>${esc(l.why)}<br><small class="muted">${new Date(l.t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</small></span><b class="${l.n<0?"neg":""}">${l.n>0?"+":""}${fm(l.n)}</b></li>`).join(""):`<li><span>No coins yet. Watch a video or play a skill game to start.</span></li>`;
+  if($("#rwds"))$("#rwds").innerHTML=W.tiers.map(n=>{const off=dw.rs(n);return `<div class="rwd"><small>${fm(n)} coins</small><b>${rs(off)} off</b><span>a game or subscription order of ${rs(Math.max(W.minOrder,Math.ceil(off*100/W.maxPct)))} or more</span></div>`}).join("")}
+/* ---- SKILL ARENA: Python Quest and App Builder. Scores stay in this browser; a cleared level pays coins once a day. ---- */
+const ARENA_COINS=5;
+const PYL=[["First steps","Numbers, text and printing"],["Loops and lists","for, range, slicing"],["Functions and dictionaries","def, return, dict, comprehensions"]];
+const PYQ=[
+  {lv:0,t:"out",q:"What does this print?",code:["x = 5","y = 2","print(x * y + 1)"],o:["11","12","15","x * y + 1"],a:0,out:"11",ex:"Python multiplies before it adds: 5 × 2 = 10, then + 1 = 11."},
+  {lv:0,t:"out",q:"What does this print?",code:['name = "Nepal"',"print(name[0] + name[-1])"],o:["Ne","Nl","Np","An error"],a:1,out:"Nl",ex:"[0] is the first letter, N. [-1] counts from the end, so it is the last letter, l."},
+  {lv:0,t:"out",q:"What does this print?",code:["print(7 // 2, 7 % 2)"],o:["3.5 1","3 0.5","4 1","3 1"],a:3,out:"3 1",ex:"// divides and drops the decimals (3). % gives the remainder (1)."},
+  {lv:0,t:"bug",q:"This should print 0, 1 and 2. Tap the line with the bug.",code:["for i in range(3)","    print(i)"],a:0,out:"SyntaxError: expected ':'",ex:"A for line must end with a colon: for i in range(3):"},
+  {lv:1,t:"out",q:"What does this print?",code:["nums = [3, 1, 4]","nums.append(1)","print(len(nums), nums.count(1))"],o:["3 1","4 2","4 1","3 2"],a:1,out:"4 2",ex:"append adds a fourth item, and the list now holds the number 1 twice."},
+  {lv:1,t:"out",q:"What does this print?",code:["total = 0","for i in range(1, 5):","    total += i","print(total)"],o:["15","4","10","9"],a:2,out:"10",ex:"range(1, 5) stops before 5, so it adds 1 + 2 + 3 + 4 = 10."},
+  {lv:1,t:"out",q:"What does this print?",code:['fruits = ["apple", "banana", "mango"]',"print(fruits[1:])"],o:["['banana', 'mango']","['apple', 'banana']","['banana']","banana mango"],a:0,out:"['banana', 'mango']",ex:"[1:] slices from the second item to the end."},
+  {lv:1,t:"bug",q:"This should print every price. Tap the line with the bug.",code:["prices = [100, 250, 80]","for i in range(len(prices) + 1):","    print(prices[i])"],a:1,out:"IndexError: list index out of range",ex:"Indexes go 0 to 2. The + 1 asks for prices[3], which doesn't exist. Better: for p in prices: print(p)"},
+  {lv:2,t:"out",q:"What does this print?",code:['def greet(name="friend"):','    return "Namaste, " + name',"print(greet())"],o:["Namaste, name","Namaste, friend","An error","Namaste, "],a:1,out:"Namaste, friend",ex:"No name was passed, so the default value, friend, is used."},
+  {lv:2,t:"out",q:"What does this print?",code:['stock = {"momo": 10, "chiya": 25}','stock["momo"] -= 3','print(stock.get("momo"), stock.get("samosa", 0))'],o:["7 None","10 0","7 0","A KeyError"],a:2,out:"7 0",ex:".get returns the default you give, 0, when a key is missing, instead of crashing."},
+  {lv:2,t:"out",q:"What does this print?",code:["print([n * n for n in range(4) if n % 2 == 0])"],o:["[0, 4]","[0, 1, 4, 9]","[4]","[1, 9]"],a:0,out:"[0, 4]",ex:"Only the even numbers 0 and 2 pass the if, and they are squared: 0 and 4."},
+  {lv:2,t:"bug",q:"This should print 85.0. Tap the line with the bug.",code:["def average(marks):","    total = sum(marks)","    return total / len(mark)","print(average([80, 90]))"],a:2,out:"NameError: name 'mark' is not defined",ex:"The variable is called marks. A one-letter typo stops the program."}];
+const PYK=/("[^"]*"|'[^']*')|(#.*$)|\b(def|return|for|in|if|elif|else|while|and|or|not|True|False|None)\b|\b(print|range|len|sum|input|int|str)\b(?=\()|\b(\d+)\b/g;
+const pyHl=s=>{let o="",i=0;s.replace(PYK,(m,st,cm,kw,fn,nm,off)=>{o+=esc(s.slice(i,off))+`<span class="${st?"s":cm?"c":kw?"k":fn?"f":"n"}">${esc(m)}</span>`;i=off+m.length;return m});return o+esc(s.slice(i))};
+const arStore={get:()=>{const a=store.get("arena")||{};a.day=a.day&&a.day.d===ymd()?a.day:{d:ymd(),got:{}};return a},set:a=>store.set("arena",a)};
+function arPay(key,label,el){const a=arStore.get();if(a.day.got[key])return 0;const n=coins.add(ARENA_COINS,label,el);if(n>0){a.day.got[key]=1;arStore.set(a)}return n}
+function arBest(k,v){const a=arStore.get();a.best=a.best||{};if(v>(a.best[k]||0)){a.best[k]=v;arStore.set(a)}return a.best[k]||0}
+const shuffle=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const py={lv:0,i:0,score:0,streak:0,right:0,done:false,res:[]};
+const pyQs=()=>PYQ.filter(q=>q.lv===py.lv);
+function pyStats(){$("#pyScore").textContent=py.score;$("#pyStreak").textContent=py.streak;$("#pyBest").textContent=arBest("python",py.score);
+  const got=arStore.get().day.got;$("#pyLevels").innerHTML=PYL.map(([n,d],i)=>`<button type="button" data-pylv="${i}"${i===py.lv?' aria-current="true"':""}><i>${i+1}</i><span>Level ${i+1}: ${esc(n)}<small>${esc(d)}</small></span>${got["py"+i]?"<em>Cleared today ✓</em>":""}</button>`).join("")}
+function pyRender(){const qs=pyQs(),card=$("#pyCard");pyStats();
+  if(py.done){const n=qs.length,ok=py.right>=n-1,title=py.right===n?"Pythonista":ok?"Coder":"Rookie";
+    card.innerHTML=`<div class="ar-done"><div class="ar-badge">${py.right}/${n}</div><p class="ar-lvl">Level ${py.lv+1} · ${esc(PYL[py.lv][0])}</p><h3 style="margin:6px 0">${title}</h3><p class="muted" style="max-width:44ch;margin:0 auto 16px">${ok?"Level cleared. You read code like a programmer.":"Get "+(n-1)+" right to clear this level. Each try shows new explanations."}</p><p id="pyPaid" class="small" style="color:var(--gold);min-height:1.4em"></p>
+      <div class="cta" style="justify-content:center">${ok&&py.lv<PYL.length-1?`<button class="btn" type="button" data-pylv="${py.lv+1}">Next level</button>`:""}<button class="btn ghost" type="button" data-pylv="${py.lv}">${ok?"Play again":"Try again"}</button><a class="btn ghost" href="#course-computer">Learn Python with us</a></div></div>`;
+    if(ok){const n2=arPay("py"+py.lv,`Python Quest level ${py.lv+1}`,$("#pyCard .ar-badge"));$("#pyPaid").textContent=n2?`+${n2} DN Coins added to your wallet`:"Coins for this level are already in your wallet today.";pyStats()}
+    return}
+  const q=qs[py.i],ans=py.res[py.i];
+  card.innerHTML=`<div class="ar-top"><span class="ar-lvl">Level ${py.lv+1} · ${esc(PYL[py.lv][0])}</span><span class="ar-prog" aria-label="Question ${py.i+1} of ${qs.length}">${qs.map((_,k)=>`<i class="${py.res[k]===true?"ok":py.res[k]===false?"no":k===py.i?"on":""}"></i>`).join("")}</span></div>
+    <p class="ar-q">${esc(q.q)}</p>
+    <div class="ar-code" role="${q.t==="bug"?"group":"img"}" aria-label="Python code">${q.code.map((l,k)=>q.t==="bug"?`<button type="button" class="ln" data-pyln="${k}"${ans!=null?" disabled":""}>${pyHl(l)||" "}</button>`:`<span class="ln">${pyHl(l)||" "}</span>`).join("")}</div>
+    ${q.t==="out"?`<div class="ar-opts">${q.o.map((o,k)=>`<button type="button" data-pyo="${k}"${ans!=null?" disabled":""}>${esc(o)}</button>`).join("")}</div>`:""}
+    <div class="ar-term"><small>Output</small><span></span></div><div class="ar-exp"></div>
+    <div class="ar-next" hidden><button class="btn sm" type="button" data-pynext>${py.i<qs.length-1?"Next question":"See my result"} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>`}
+function pyAnswer(k,el){const q=pyQs()[py.i];if(py.res[py.i]!=null)return;const ok=k===q.a;py.res[py.i]=ok;
+  if(ok){py.score+=100+py.streak*20;py.streak++;py.right++}else py.streak=0;
+  const card=$("#pyCard");if(q.t==="out"){$$("#pyCard [data-pyo]").forEach(b=>{b.disabled=true;const i=+b.dataset.pyo;if(i===q.a)b.classList.add("good");else if(i===k)b.classList.add("bad")})}
+  else{$$("#pyCard [data-pyln]").forEach(b=>{b.disabled=true;const i=+b.dataset.pyln;if(i===q.a)b.classList.add("good");else if(i===k)b.classList.add("bad")})}
+  const t=card.querySelector(".ar-term");t.classList.add("on");t.querySelector("span").textContent=q.out;if(/Error/.test(q.out))t.style.color="#ff7b72";
+  const e=card.querySelector(".ar-exp");e.classList.add("on");e.innerHTML=`<b>${ok?"Correct!":"Not quite."}</b> ${esc(q.ex)}`;
+  card.querySelector(".ar-prog").children[py.i].className=ok?"ok":"no";card.querySelector(".ar-next").hidden=false;card.querySelector("[data-pynext]").focus({preventScroll:true});pyStats()}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-pyo],[data-pyln],[data-pynext],[data-pylv]");if(!t||!t.closest("#arPy"))return;
+  if(t.dataset.pylv!=null){Object.assign(py,{lv:+t.dataset.pylv,i:0,right:0,streak:0,done:false,res:[]});pyRender();$("#pyCard").scrollIntoView({behavior:reduced()?"auto":"smooth",block:"nearest"});return}
+  if(t.dataset.pynext!=null){if(py.i<pyQs().length-1)py.i++;else{py.done=true;arBest("python",py.score)}pyRender();return}
+  pyAnswer(+(t.dataset.pyo??t.dataset.pyln),t)});
+
+const APQ=[
+  {t:"seq",q:"Put the six steps in the order real apps get built.",items:["Talk to customers","Sketch wireframes","Design the screens","Build the app","Test with real users","Launch and measure"],ex:"Start with the people who will use it. Sketch before you design, design before you build, and test before you launch."},
+  {t:"phone",q:"Goal: regulars should reorder in under 10 seconds. Which home screen fits?",o:[["A · Big banner",["big","","","sm2"]],["B · Order again",["cta","row","row","row"]],["C · Log in first",["in","in","cta"]]],a:1,ex:"Put the most common action first. A one-tap Order again button beats a banner or a login wall."},
+  {t:"pick",q:"Security check. Which one must never happen?",o:["Passwords stored as salted hashes, never as text","Customers' eSewa PIN saved in your database","Payments confirmed on your server, not in the app","HTTPS on every page and API"],a:1,ex:"Never store wallet PINs or passwords. The payment app handles the PIN. You only verify the payment result on your server."},
+  {t:"pick",q:"Four weeks, a small budget, Android and iPhone. How do you build it?",o:["Two separate native apps, in Kotlin and Swift","One cross-platform app (Flutter or React Native) with a hosted backend","A desktop app first","Six months on a custom server before any app"],a:1,ex:"One codebase for both phones and a managed backend keep cost and time down. Go native later if you need to."},
+  {t:"pick",q:"4 in 10 people leave at checkout, which asks 6 questions. Best fix?",o:["Add more colours and animations","Remember name, phone and address so checkout takes 2 taps","Show a pop-up ad before paying","Make the Pay button smaller"],a:1,ex:"Fewer fields, fewer drop-offs. Remember returning customers and ask only for what changes."},
+  {t:"pick",q:"Launch week. What do you track first?",o:["App downloads only","Completed orders and repeat orders","Likes on the logo post","How many colours the app uses"],a:1,ex:"Downloads feel good, but completed and repeat orders show whether the app works for the business."}];
+const ap={i:0,score:0,right:0,res:[],seq:[],order:null,done:false};
+const PHL={big:'<i class="big"></i>',cta:'<i class="cta"></i>',row:'<span class="rw"><i class="sm"></i><i class="sm"></i></span>',in:'<i class="in"></i>',sm2:'<i style="width:70%"></i>',"":"<i></i>"};
+function apStats(){$("#apScore").textContent=ap.score;$("#apRound").textContent=`${Math.min(ap.i+1,APQ.length)}/${APQ.length}`;$("#apBest").textContent=arBest("app",ap.score)}
+function apRender(){const card=$("#apCard");apStats();
+  if(ap.done){const n=APQ.length,ok=ap.right>=n-2,title=ap.right===n?"App architect":ok?"App builder":"Explorer";
+    card.innerHTML=`<div class="ar-done"><div class="ar-badge">${ap.right}/${n}</div><p class="ar-lvl">Momo Express · result</p><h3 style="margin:6px 0">${title}</h3><p class="muted" style="max-width:46ch;margin:0 auto 16px">${ok?"You make the calls a good app developer makes: users first, secure by default, measure what matters.":"Get "+(n-2)+" or more right to clear the game. The explanations show how developers think."}</p><p id="apPaid" class="small" style="color:var(--gold);min-height:1.4em"></p>
+      <div class="cta" style="justify-content:center"><button class="btn ghost" type="button" data-aprestart>Play again</button><a class="btn" href="#studio">Build a real app with us</a><a class="btn ghost" href="#work">Join as a developer</a></div></div>`;
+    if(ok){const n2=arPay("app","App Builder cleared",$("#apCard .ar-badge"));$("#apPaid").textContent=n2?`+${n2} DN Coins added to your wallet`:"Coins for this game are already in your wallet today."}
+    return}
+  const q=APQ[ap.i],ans=ap.res[ap.i];if(!ap.order||ap.order.i!==ap.i)ap.order={i:ap.i,o:q.t==="seq"?shuffle(q.items.map((_,k)=>k)):q.t==="pick"?shuffle(q.o.map((_,k)=>k)):q.o.map((_,k)=>k)};
+  let body="";
+  if(q.t==="seq")body=`<div class="ar-seq" aria-live="polite">${ap.seq.map((k,p)=>`<span class="${ans!=null?(k===p?"good":"bad"):""}">${p+1}. ${esc(q.items[k])}</span>`).join("")}</div><div class="ar-opts tx">${ap.order.o.map(k=>`<button type="button" data-apseq="${k}"${ap.seq.includes(k)||ans!=null?" disabled":""}>${esc(q.items[k])}</button>`).join("")}</div>${ans==null&&ap.seq.length?`<div class="ar-next"><button class="btn ghost sm" type="button" data-apreset>Start over</button></div>`:""}`;
+  else if(q.t==="phone")body=`<div class="ar-phones">${q.o.map(([n,l],k)=>`<button type="button" data-apo="${k}"${ans!=null?" disabled":""} class="${ans!=null?(k===q.a?"good":k===ap.pick?"bad":""):""}"><div class="ar-ph" aria-hidden="true"><b>Momo Express</b>${l.map(x=>PHL[x]).join("")}</div>${esc(n)}</button>`).join("")}</div>`;
+  else body=`<div class="ar-opts tx">${ap.order.o.map(k=>`<button type="button" data-apo="${k}"${ans!=null?" disabled":""} class="${ans!=null?(k===q.a?"good":k===ap.pick?"bad":""):""}">${esc(q.o[k])}</button>`).join("")}</div>`;
+  card.innerHTML=`<div class="ar-top"><span class="ar-lvl">Round ${ap.i+1} of ${APQ.length}</span><span class="ar-prog">${APQ.map((_,k)=>`<i class="${ap.res[k]===true?"ok":ap.res[k]===false?"no":k===ap.i?"on":""}"></i>`).join("")}</span></div>
+    <div class="ar-brief"><i aria-hidden="true">🥟</i><span><b>Client:</b> Momo Express, Kathmandu. They want customers to order from their phones.</span></div>
+    <p class="ar-q">${esc(q.q)}</p>${body}
+    <div class="ar-exp${ans!=null?" on":""}">${ans!=null?`<b>${ans?"Good call.":"Not the best call."}</b> ${esc(q.ex)}`:""}</div>
+    <div class="ar-next"${ans==null?" hidden":""}><button class="btn sm" type="button" data-apnext>${ap.i<APQ.length-1?"Next round":"See my result"} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>`}
+function apMark(ok,pts){ap.res[ap.i]=ok;if(ok)ap.right++;ap.score+=pts;apRender();const n=$("#apCard [data-apnext]");if(n)n.focus({preventScroll:true})}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-apseq],[data-apo],[data-apnext],[data-apreset],[data-aprestart]");if(!t||!t.closest("#arApp"))return;const q=APQ[ap.i];
+  if(t.dataset.aprestart!=null){Object.assign(ap,{i:0,score:0,right:0,res:[],seq:[],order:null,done:false,pick:null});apRender();return}
+  if(t.dataset.apnext!=null){ap.seq=[];ap.pick=null;if(ap.i<APQ.length-1)ap.i++;else{ap.done=true;arBest("app",ap.score)}apRender();return}
+  if(ap.res[ap.i]!=null)return;
+  if(t.dataset.apreset!=null){ap.seq=[];apRender();return}
+  if(t.dataset.apseq!=null){ap.seq.push(+t.dataset.apseq);if(ap.seq.length===q.items.length){const c=ap.seq.filter((k,p)=>k===p).length;apMark(c>=4,c*20)}else apRender();return}
+  ap.pick=+t.dataset.apo;apMark(ap.pick===q.a,ap.pick===q.a?100:0)});
+function renderArena(arg){const k=arg==="app"?"app":"python";$("#arTabPy").setAttribute("aria-selected",String(k==="python"));$("#arTabApp").setAttribute("aria-selected",String(k==="app"));
+  $("#arPy").hidden=k!=="python";$("#arApp").hidden=k!=="app";if(k==="python")pyRender();else apRender()}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-artab]");if(!t)return;history.replaceState(null,"","#arena-"+t.dataset.artab);renderArena(t.dataset.artab)});
+/* ---- INTERVIEW ROOM: Aasha, an animated interviewer. Speaks with the browser's speech synthesis, listens with its
+   speech recognition when available, and gives simple rule-based feedback. Nothing is sent unless the user presses Send. ---- */
+const IV=[
+  {k:"job",n:"Job at DIGITAL NEPAL",d:"Creator, editor, designer, developer, tutor or support",c:"#d0142f",i:"✦",ex:true,qs:[
+    {q:"Namaste, and thank you for coming in. Please introduce yourself in about a minute.",tip:"Who you are, what you do now, and one thing you're proud of.",min:40,max:160},
+    {q:"Why do you want to work with DIGITAL NEPAL?",tip:"Link something about us to something about you. Be specific.",min:30,max:130},
+    {q:"Tell me about a time you solved a problem for a customer or a team. What did you do, and what was the result?",tip:"Use STAR: Situation, Task, Action, Result.",min:50,max:180,star:true},
+    {q:"Which skill for this role is your strongest? Give me an example of you using it.",tip:"Name the skill, then prove it with one real example.",min:35,max:150},
+    {q:"How many hours a week can you give us, and when are you usually free?",tip:"Be clear and honest. Mention any fixed commitments.",min:12,max:80}]},
+  {k:"ielts",n:"IELTS speaking practice",d:"Part 1, 2 and 3 style questions",c:"#3b82f6",i:"Aa",qs:[
+    {q:"Let's talk about your hometown. Where are you from, and what do you like about it?",tip:"Part 1 style: answer, then add a reason and a detail.",min:30,max:90},
+    {q:"Do you prefer studying in the morning or in the evening? Why?",tip:"Give your choice, a reason, and a short example.",min:30,max:90},
+    {q:"Describe a website or app you use often. Say what it is, how you found it, what you use it for, and explain why you like it.",tip:"Part 2 style: plan for up to a minute, then speak for one to two minutes.",min:120,max:300},
+    {q:"How has technology changed the way people shop in Nepal?",tip:"Part 3 style: give a view, explain it, compare past and present.",min:50,max:160},
+    {q:"Should children learn coding at school? Why, or why not?",tip:"Give both sides briefly, then your opinion with a reason.",min:50,max:160}]},
+  {k:"dev",n:"Developer screening",d:"Python, security and problem solving",c:"#10b981",i:"</>",qs:[
+    {q:"In Python, what is the difference between a list and a dictionary? When would you use each?",tip:"Definition, then one example of each.",min:30,max:130},
+    {q:"How would you keep users' passwords safe in an app?",tip:"Think hashing, HTTPS and what you would never store.",min:25,max:130},
+    {q:"A page loads slowly on mobile. What three things would you check first?",tip:"Name three checks and why each matters.",min:30,max:140},
+    {q:"Tell me about a project you built. What would you do differently now?",tip:"What it did, your part, the result, one lesson.",min:45,max:170,star:true}]},
+  {k:"course",n:"Course admission chat",d:"Find the right course and class time",c:"#d6ab57",i:"✎",qs:[
+    {q:"Which of our courses interests you most, and why?",tip:"Name the course and your reason.",min:15,max:90},
+    {q:"What would you like to be able to do after six weeks?",tip:"Describe one concrete result.",min:15,max:90},
+    {q:"Our live classes run at 7 AM, 1 PM and 6:30 PM. Which time suits you, and why?",tip:"Pick a time and mention your routine.",min:8,max:60}]}];
+const FILL=/\b(um+|uh+|erm+|basically|actually|you know|kind of|sort of)\b/gi;
+const iv={t:null,role:"",i:0,ans:[],t0:0,phase:"pick",rec:null,listening:false,base:""};
+const ivMuted=()=>!!store.get("ivMute");
+let ivTalkT=0;
+function ivSpeak(text){const av=$("#ivAv");$("#ivSay").textContent=text;clearTimeout(ivTalkT);
+  const stop=()=>{av.classList.remove("talk");$("#ivState").textContent=iv.listening?"Aasha · listening":"Aasha · ready"};
+  av.classList.add("talk");$("#ivState").textContent="Aasha · speaking";
+  if(ivMuted()||!("speechSynthesis" in window)||reduced()&&ivMuted()){ivTalkT=setTimeout(stop,Math.min(6000,900+text.length*38));return}
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text),vs=speechSynthesis.getVoices(),pref=["en-IN","en-GB","en-US"];
+    for(const l of pref){const v=vs.find(x=>x.lang===l||x.lang===l.replace("-","_"));if(v){u.voice=v;break}}
+    u.lang=(u.voice&&u.voice.lang)||"en-IN";u.rate=.97;u.pitch=1.05;u.onend=stop;u.onerror=stop;speechSynthesis.speak(u);ivTalkT=setTimeout(stop,Math.max(4000,text.length*95))}catch(e){ivTalkT=setTimeout(stop,2500)}}
+function ivLook(x,y){const r=$("#ivRig");if(!r)return;x=Math.max(-1,Math.min(1,x));y=Math.max(-1,Math.min(1,y));
+  r.style.setProperty("--ry",(x*9).toFixed(2)+"deg");r.style.setProperty("--rx",(-y*6).toFixed(2)+"deg");
+  $("#ivPup").setAttribute("transform",`translate(${(x*5).toFixed(1)} ${(y*3).toFixed(1)})`);$("#ivPar").setAttribute("transform",`translate(${(x*5).toFixed(1)} ${(y*3).toFixed(1)})`)}
+document.addEventListener("pointermove",e=>{if(route.page!=="interview"||reduced())return;const a=$("#ivAv").getBoundingClientRect();ivLook((e.clientX-(a.left+a.width/2))/(innerWidth/2),(e.clientY-(a.top+a.height*.4))/(innerHeight/2))},{passive:true});
+function ivReact(good){const av=$("#ivAv");av.classList.remove("nod");void av.offsetWidth;av.classList.add("nod");if(good){av.classList.add("smile");setTimeout(()=>av.classList.remove("smile"),2600)}}
+function ivFeedback(a,secs,q,voice){const w=a.trim().split(/\s+/).filter(Boolean).length,f=(a.match(FILL)||[]).length,ex=/\b(for example|for instance|such as|once|when i|last (year|month|week)|in my)\b/i.test(a),
+  why=/\b(because|so that|that's why|therefore|since|as a result)\b/i.test(a),res=/\b(result|so we|increased|reduced|saved|finished|launched|delivered|learned|learnt)\b/i.test(a),wpm=voice&&secs>8?Math.round(w/(secs/60)):null,tips=[],chips=[];
+  chips.push([`${w} words`,w>=q.min&&w<=q.max?"ok":"warn"]);if(secs>=1)chips.push([`${Math.floor(secs/60)}:${String(Math.round(secs%60)).padStart(2,"0")}`,""]);if(wpm)chips.push([`${wpm} words a minute`,wpm>=95&&wpm<=165?"ok":"warn"]);
+  chips.push([f?`${f} filler word${f>1?"s":""}`:"No filler words",f>2?"warn":"ok"]);chips.push([ex?"Has an example":"No example",ex?"ok":"warn"]);chips.push([why?"Gives a reason":"No reason given",why?"ok":"warn"]);
+  if(w<q.min)tips.push(`Say a little more. Aim for about ${q.min} to ${q.max} words${voice?"":" (or speak for longer)"}.`);
+  if(w>q.max)tips.push(`Keep it tighter: about ${q.max} words is plenty. Lead with your main point.`);
+  if(f>2)tips.push("Pause for a second instead of saying um or basically. Silence sounds more confident.");
+  if(!ex&&q.min>=25)tips.push("Add one real example: when, where, what you did.");
+  if(!why&&q.min>=25)tips.push("Explain why, using words like because or so that.");
+  if(q.star&&!res)tips.push("Finish with the result: what changed because of you?");
+  if(wpm&&wpm>165)tips.push("You're speaking fast. Slow down a little so every word lands.");
+  if(wpm&&wpm<95)tips.push("Try a slightly faster, steadier pace.");
+  return{w,secs:Math.round(secs),chips,tips:tips.slice(0,3),good:tips.length<=1}}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function ivMic(on){const b=$("#ivMic");if(!SR||!b)return;
+  if(!on){iv.listening=false;b.classList.remove("on");b.textContent="🎙 Answer by voice";$("#ivState").textContent="Aasha · ready";try{iv.rec&&iv.rec.stop()}catch(e){}return}
+  try{speechSynthesis&&speechSynthesis.cancel()}catch(e){}
+  const r=new SR();iv.rec=r;r.lang=iv.t.k==="ielts"?"en-GB":"en-IN";r.interimResults=true;r.continuous=true;iv.base=$("#ivAns").value.trim();iv.voice=true;iv.t0=iv.t0||Date.now();
+  r.onresult=ev=>{let fin="",tmp="";for(let k=0;k<ev.results.length;k++){const s=ev.results[k][0].transcript;if(ev.results[k].isFinal)fin+=s+" ";else tmp+=s}$("#ivAns").value=(iv.base?iv.base+" ":"")+fin+tmp;ivMeta()};
+  r.onerror=ev=>{if(ev.error==="not-allowed"||ev.error==="service-not-allowed")toast("The microphone is blocked here. You can type your answer instead.");ivMic(false)};
+  r.onend=()=>{if(iv.listening)ivMic(false)};
+  try{r.start();iv.listening=true;b.classList.add("on");b.textContent="■ Stop listening";$("#ivState").textContent="Aasha · listening"}catch(e){toast("Voice input isn't available. Please type your answer.")}}
+function ivMeta(){const m=$("#ivMetaTx");if(!m)return;const w=$("#ivAns").value.trim().split(/\s+/).filter(Boolean).length,s=iv.t0?Math.round((Date.now()-iv.t0)/1000):0;m.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} · ${w} words`}
+setInterval(()=>{if(route.page==="interview"&&iv.phase==="q")ivMeta()},1000);
+function ivRender(){const P=$("#ivPanel");if(!P)return;
+  if(iv.phase==="pick"){P.innerHTML=`<p class="eyebrow" style="margin:0 0 6px">Step 1</p><h3 style="margin:0 0 12px">What would you like to practise?</h3>
+    <div class="iv-tracks" role="group" aria-label="Interview type">${IV.map(t=>`<button type="button" data-ivt="${t.k}" aria-pressed="${iv.t&&iv.t.k===t.k}" style="--c:${t.c}"><i aria-hidden="true">${esc(t.i)}</i><span><b>${esc(t.n)}</b><small>${esc(t.d)} · ${t.qs.length} questions</small></span></button>`).join("")}</div>
+    ${iv.t&&iv.t.k==="job"?`<div class="field" style="margin-top:12px"><select id="ivRole">${WORK.roles.map(r=>`<option${r.n===iv.role?" selected":""}>${esc(r.n)}</option>`).join("")}</select><label for="ivRole">Role you're practising for</label></div>`:""}
+    <div class="iv-ctl" style="margin-top:16px"><button class="btn" type="button" id="ivStart"${iv.t?"":' aria-disabled="true"'}>Start the interview <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button><span class="muted small">${SR?"Answer by voice or by typing.":"Type your answers. Voice answers work in Chrome and Edge."}</span></div>`;return}
+  if(iv.phase==="q"){const q=iv.t.qs[iv.i],fb=iv.ans[iv.i]&&iv.ans[iv.i].fb;
+    P.innerHTML=`<div class="ar-top"><span class="ar-lvl">${esc(iv.t.n)}${iv.role&&iv.t.k==="job"?" · "+esc(iv.role):""}</span><span class="ar-prog" aria-label="Question ${iv.i+1} of ${iv.t.qs.length}">${iv.t.qs.map((_,k)=>`<i class="${k<iv.i||fb&&k===iv.i?"ok":k===iv.i?"on":""}"></i>`).join("")}</span></div>
+      <p class="ar-q" style="margin-bottom:6px">${esc(q.q)}</p><p class="muted small" style="margin:0 0 12px">Tip: ${esc(q.tip)}</p>
+      <label class="sr" for="ivAns">Your answer</label><textarea class="iv-ans" id="ivAns" placeholder="Type your answer here${SR?", or press Answer by voice":""}" maxlength="2000"${fb?" readonly":""}>${fb?esc(iv.ans[iv.i].a):""}</textarea>
+      <div class="iv-ctl">${fb?"":`${SR?`<button class="btn ghost sm mic" type="button" id="ivMic">🎙 Answer by voice</button>`:""}<button class="btn ghost sm" type="button" id="ivRep">↻ Repeat</button><button class="btn sm" type="button" id="ivSub">Submit answer</button>`}<span class="iv-meta" id="ivMetaTx"></span></div>
+      ${fb?`<div class="iv-fb"><div class="iv-chips">${fb.chips.map(([t,c])=>`<span class="${c}">${esc(t)}</span>`).join("")}</div>${fb.tips.length?`<ul>${fb.tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:`<p style="margin:8px 0 0;color:var(--soft)">Clear and complete. Nice work.</p>`}</div>
+      <div class="ar-next"><button class="btn sm" type="button" id="ivNext">${iv.i<iv.t.qs.length-1?"Next question":"See my summary"} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>`:""}`;
+    if(!fb)ivMeta();return}
+  const all=iv.ans.map(x=>x.fb),avgW=Math.round(all.reduce((a,f)=>a+f.w,0)/all.length),good=all.filter(f=>f.good).length,tips=[...new Set(all.flatMap(f=>f.tips))].slice(0,4);
+  P.innerHTML=`<p class="eyebrow" style="margin:0 0 6px">Summary</p><h3 style="margin:0 0 6px">${good===all.length?"Strong practice round.":good>=all.length/2?"Good round. A few things to sharpen.":"Good start. Practice will make this easier."}</h3>
+    <p class="muted small" style="margin:0 0 12px">${all.length} answers · about ${avgW} words each · ${good} met the simple checks. These are automatic checks, not a score from a person.</p>
+    <div class="iv-sum">${iv.t.qs.map((q,k)=>`<div><b>${k+1}. ${esc(q.q)}</b><div class="iv-chips">${all[k].chips.map(([t,c])=>`<span class="${c}">${esc(t)}</span>`).join("")}</div></div>`).join("")}</div>
+    ${tips.length?`<div class="iv-fb"><b>Work on next</b><ul>${tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}
+    ${iv.t.ex?`<form class="iv-fb" id="ivSend" novalidate><b>Send your answers to our hiring team (optional)</b><p class="muted small" style="margin:4px 0 10px">We read them with your application. We never share them.</p>
+      <div class="xrow" style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div class="field"><input id="ivName" placeholder=" " maxlength="60" autocomplete="name"><label for="ivName">Your name</label></div><div class="field"><input id="ivPhone" placeholder=" " inputmode="tel" maxlength="16" autocomplete="tel"><label for="ivPhone">WhatsApp number</label></div></div>
+      <input type="text" id="ivHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <div class="iv-ctl"><button class="btn wa sm" type="submit"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Send my answers</button><span class="xmsg" id="ivMsg"></span></div></form>`:""}
+    <div class="iv-ctl" style="margin-top:14px"><button class="btn ghost sm" type="button" id="ivAgain">Practise again</button>${iv.t.k==="ielts"?`<a class="btn ghost sm" href="#ielts">IELTS course</a><a class="btn ghost sm" href="${esc(waLink("Hello DIGITAL NEPAL, I'd like a speaking mock test with a tutor."))}" target="_blank" rel="noopener">Book a tutor mock test</a>`:iv.t.k==="course"?`<a class="btn ghost sm" href="#courses">See all courses</a>`:iv.t.k==="dev"?`<a class="btn ghost sm" href="#arena-python">Play Python Quest</a><a class="btn ghost sm" href="#work">Join as a developer</a>`:`<a class="btn ghost sm" href="#work" data-tgo="wk-apply">Apply now</a>`}</div>`}
+function ivAsk(){const q=iv.t.qs[iv.i];iv.t0=0;iv.voice=false;ivRender();ivSpeak(q.q);setTimeout(()=>{const a=$("#ivAns");if(a&&innerWidth>900)a.focus({preventScroll:true})},200)}
+document.addEventListener("click",e=>{const t=e.target.closest("#ivPanel [data-ivt],#ivStart,#ivMic,#ivRep,#ivSub,#ivNext,#ivAgain,#ivMute");if(!t)return;
+  if(t.id==="ivMute"){const m=!ivMuted();store.set("ivMute",m);t.setAttribute("aria-pressed",String(m));t.textContent=m?"🔇":"🔊";t.setAttribute("aria-label",m?"Unmute Aasha's voice":"Mute Aasha's voice");if(m)try{speechSynthesis.cancel()}catch(x){}return}
+  if(t.dataset.ivt){iv.t=IV.find(x=>x.k===t.dataset.ivt);if(iv.t.k==="job"&&!iv.role)iv.role=WORK.roles[0].n;ivRender();ivSpeak(`${iv.t.n}. Good choice. Press Start when you're ready.`);return}
+  if(t.id==="ivStart"){if(!iv.t)return;if($("#ivRole"))iv.role=$("#ivRole").value;iv.phase="q";iv.i=0;iv.ans=[];ivAsk();return}
+  if(t.id==="ivMic"){ivMic(!iv.listening);return}
+  if(t.id==="ivRep"){ivSpeak(iv.t.qs[iv.i].q);return}
+  if(t.id==="ivSub"){const a=$("#ivAns").value.trim();if(a.split(/\s+/).filter(Boolean).length<3){toast("Please answer in a sentence or two first.");$("#ivAns").focus();return}
+    ivMic(false);const secs=iv.t0?(Date.now()-iv.t0)/1000:0,fb=ivFeedback(a,secs,iv.t.qs[iv.i],iv.voice);iv.ans[iv.i]={a,fb};ivRender();ivReact(fb.good);
+    ivSpeak(fb.good?["Thank you, that was clear.","Good answer. Thank you.","Nicely put."][iv.i%3]:fb.tips[0]?"Thank you. One tip: "+fb.tips[0]:"Thank you.");return}
+  if(t.id==="ivNext"){if(iv.i<iv.t.qs.length-1){iv.i++;ivAsk()}else{iv.phase="sum";ivRender();ivSpeak("That's the end of the interview. Here is your summary. Well done for practising.")}return}
+  if(t.id==="ivAgain"){iv.phase="pick";iv.ans=[];ivRender();ivSpeak("Let's go again. Choose what you'd like to practise.")}});
+document.addEventListener("input",e=>{if(e.target.id==="ivAns"){iv.t0=iv.t0||Date.now();ivMeta();ivLook(.15,.35)}});
+document.addEventListener("submit",e=>{if(e.target.id!=="ivSend")return;e.preventDefault();const m=$("#ivMsg");if($("#ivHp").value)return;
+  if(!formCheck([["#ivName",need,"Please enter your name."],["#ivPhone",phoneOk,"Use a Nepal mobile number, like 98XXXXXXXX."]],m))return;
+  const qa=iv.t.qs.map((q,k)=>`Q${k+1}: ${q.q}\nA: ${iv.ans[k].a}`).join("\n\n"),name=$("#ivName").value.trim(),phone=$("#ivPhone").value.trim();
+  sendLead("interview",{name,phone,track:"Interview practice",role:iv.role,note:qa.slice(0,590)},`Hello ${brand}, I practised the ${iv.role} interview on your website.\nName: ${name}\nWhatsApp: ${phone}\n\n${qa}`.slice(0,1800));
+  m.textContent="Thank you. WhatsApp is opening with your answers.";m.className="xmsg ok"});
+function renderInterview(){const b=$("#ivMute");if(b){const m=ivMuted();b.textContent=m?"🔇":"🔊";b.setAttribute("aria-pressed",String(m))}ivRender()}
 (function(){const m=/[?&]ref=(DN[A-Z0-9]{5})\b/.exec(location.search);if(m&&m[1]!==store.get("myRef")&&!store.get("refBy"))store.set("refBy",m[1])})();
 document.addEventListener("click",e=>{const r=e.target.closest("#refCopy");if(!r)return;const t=$("#refLink").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Invite link copied"),()=>toast("Select the link and copy it"))});
 /* watch-and-earn player: coins only for real playback to the end */
@@ -4933,7 +5434,7 @@ function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store
   const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[^\w\sऀ-ॿ+]/g," ").replace(/\s+/g," ").trim();
   const STOP=new Set("i a an the is are do does can you me my to for of in on and or with what how much price cost please want need buy get kati ho cha chha ko lai garna gareko".split(" "));
   const toks=s=>norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w));
-  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn","coin earn reward point hernus kamaunus loyalty watch"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
+  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
   const add=(h,who)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
   const btns=a=>a&&a.length?`<div class="acts">${a.map(([l,h,c])=>h.startsWith("act:")?`<button type="button" class="${c||""}" data-agact="${esc(h.slice(4))}">${esc(l)}</button>`:`<a class="${c||""}" href="${esc(h)}"${/^https?:/.test(h)?' target="_blank" rel="noopener"':""}>${esc(l)}</a>`).join("")}</div>`:"";
   const say=(t,a,extra)=>{const ty=add(`<span class="typing"><i></i><i></i><i></i></span>`,"bot");setTimeout(()=>{ty.innerHTML=esc(t)+(extra||"")+btns(a);M.scrollTop=M.scrollHeight},reduced()?0:450)};
@@ -4967,7 +5468,7 @@ function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store
     const qt=toks(q);let best=null,bs=0;for(const f of FAQ){const ft=new Set(toks(f[0]+" "+f[2]));const s=qt.filter(w=>ft.has(w)).length/Math.max(3,qt.length);if(s>bs){bs=s;best=f}}
     if(best&&bs>=.34)return say(best[1],[["More answers","#help"]]);
     return say("I couldn't find that on our site. A person can answer on WhatsApp, and I'll pass your question along as you typed it.",[wa(`Hello ${brand}, ${q}`),["Browse the shop","#shop"]])}
-  const QUICK=["What's popular?","How do I pay?","Courses","Watch and earn","Who is the founder?","Work with you","Talk to a person"];
+  const QUICK=["What's popular?","How do I pay?","Courses","Watch and earn","Play a coding game","Practise an interview","Who is the founder?","Work with you","Talk to a person"];
   function open(){A.classList.add("on");A.setAttribute("aria-hidden","false");$("#agFab").setAttribute("aria-expanded","true");
     if(!opened){opened=true;say(`Namaste! I'm the Digital Nepal Agent. I can find products and prices, explain payment and refunds, and open any page. What do you need?`,null);
       $("#agQ").innerHTML=QUICK.map(t=>`<button type="button">${esc(t)}</button>`).join("")}setTimeout(()=>I.focus(),250)}
@@ -4992,7 +5493,8 @@ const FOUNDER={name:"Sonik",role:"Founder and CEO",
     ["Dec 2026","Courses, studio and video ads","Live IELTS and language classes, websites and apps from Rs 15,000, and done-for-you video ads.",""],
     ["11 Dec 2026","digitalnepal.store goes live","Our own domain, secure site and business email, open 24 hours.",""],
     ["13 Dec 2026","One ecosystem","e-Consult, Watch and earn, Work with us, the Digital Nepal Agent and the Rider app waitlist.",""],
-    ["Next","Accounts, rewards and an AI liaison","Member accounts, real coin rewards and an AI 3D liaison for e-Consult.","next"]]};
+    ["13 Dec 2026","Play, practise, save","The DN Wallet for game and subscription discounts, the Python and App Builder skill games, and Aasha, our 3D interview coach.",""],
+    ["Next","Accounts and an AI liaison","Member accounts with a server-side coin wallet, and a lifelike AI liaison for e-Consult and interviews.","next"]]};
 function renderSocial(){const g=$("#socg");if(!g)return;g.innerHTML=SOCIALS.filter(([k])=>socUrl(k)).map(([k,n,_,l])=>`<a class="socc ${k}" href="${esc(socUrl(k))}" target="_blank" rel="noopener"><span class="big3">${SOCSVG[k]}</span><h3>${n}</h3><span class="hd">${esc(k==="fb"?"Digital Nepal":SITE.handle)}</span><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><span class="fbtn">Follow on ${n} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>`).join("")}
 function renderFounder(){$$("[data-fname]").forEach(e=>e.textContent=e.closest(".fstrip")?`${FOUNDER.name?FOUNDER.name+", ":""}${FOUNDER.role}`:(FOUNDER.name||FOUNDER.role));
   const t=$("#ftl");if(t&&!t.children.length){t.innerHTML=FOUNDER.journey.map(([d,h,p,c],i)=>`<li class="${c}" style="--n:${i}"><small>${esc(d)}</small><b>${esc(h)}</b><p>${esc(p)}</p></li>`).join("");
@@ -5005,12 +5507,12 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-hcheck]");
   const g=e.target.closest("[data-gohome]");if(g){e.preventDefault();const id=g.dataset.gohome;location.hash="#home";setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduced()?"auto":"smooth"})},120)}});
 renderSocial();renderFounder();renderHomeWatch();
 
-const TITLES={founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+const TITLES={arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
 function go(){
   const h=(location.hash||"#home").slice(1);let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
   else if(h==="shop"||h.startsWith("shop-")){page="shop";arg=h.slice(5)||"all"}
-  else if(h==="ielts"||h==="pte"){page="hub";arg=h}else if(h.startsWith("course-")){page="hub";arg=h.slice(7)}
+  else if(h==="ielts"||h==="pte"){page="hub";arg=h}else if(h==="arena"||h.startsWith("arena-")){page="arena";arg=h.slice(6)}else if(h.startsWith("course-")){page="hub";arg=h.slice(7)}
   if(!$(`.page[data-page="${page}"]`))page="home";
   const changed=route.page!==page||page==="product"||page==="hub";route.page=page;
   $$(".page").forEach(s=>s.classList.toggle("on",s.dataset.page===page));setVibe(page,arg);if(page==="courses"&&!crsDone){crsDone=true;renderCourses()}
@@ -5023,7 +5525,7 @@ function go(){
   if(page==="checkout"){$("#ckDone").hidden=true;renderCheckout()}
   if(page==="account"){if(changed&&atab!=="new")atab="mobile";renderAccount()}
   if(page==="reviews")renderReviews();
-  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();
+  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
   if(page==="studio")requestAnimationFrame(renderStudio);
   if(page==="deals"||page==="home")renderSales();
   qvClose();tpvClose();
