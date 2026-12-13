@@ -263,6 +263,8 @@ footer{border-top:1px solid var(--line);color:var(--slate);font-size:14px;paddin
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#111;padding:10px 18px;border-radius:12px;font-size:14px;font-weight:500;z-index:70;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 @media(max-width:1000px){.cats{grid-template-columns:1fr 1fr;grid-template-rows:240px 200px 200px}.cat:first-child{grid-row:auto;grid-column:span 2}.fgrid{grid-template-columns:1fr 1fr}.trust{grid-template-columns:repeat(2,max-content)}.rail{grid-auto-columns:minmax(250px,calc((100% - 32px)/3))}}
+@media(max-width:1240px){nav.main{display:none}.menu{display:grid;margin-left:auto}}
+@media(min-width:861px) and (max-width:1240px){.thwrap{margin-left:auto}.menu{margin-left:10px}}
 @media(max-width:860px){nav.main{display:none}.menu{display:grid;margin-left:auto}.bar>.btn{display:none}.hero,.split,.pgrid,.two{grid-template-columns:minmax(0,1fr)}.ocard{position:static}.steps{grid-template-columns:minmax(0,1fr)}.pay{grid-template-columns:minmax(0,1fr);justify-items:center}.paybox{width:100%}}
 @media(max-width:600px){.hero{display:flex;flex-direction:column;align-items:stretch}.hero .copy{display:contents}.hero h1{order:1}.hero .lead{order:2}.hero .np{order:3}.stage{order:4;height:330px}.searchwrap{order:5;margin-top:18px}.cta{order:6}.trust{order:7;gap:18px}.cats{grid-template-columns:1fr;grid-template-rows:none}.cat{min-height:200px}.cat:first-child{grid-column:auto}.policy,.facts{grid-template-columns:minmax(0,1fr)}.seg{width:100%}.grid .media{aspect-ratio:16/8}.pmedia{aspect-ratio:16/9}.fsearch{flex:1 1 100%}.select{flex:1 1 100%}.select select{width:100%}.count{margin-left:0;width:100%}.fgrid{grid-template-columns:1fr}.rail{grid-auto-columns:82%}.search kbd{display:none}.search input{padding-right:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page.on{animation:none}.card,.btn,.cat img,.ic3,.seg .ind{transition:none}}
@@ -1987,6 +1989,93 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 @media(max-width:900px){.iv-stage{grid-template-columns:1fr}.iv-av{max-width:460px;width:100%;margin:0 auto}}
 @media(max-width:560px){.iv-tracks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.iv-float,.iv-ring,.iv-lid,.iv-av.talk .iv-mouth{animation:none}}
+/* ---- v20: marketplace, vendors, seller insights, delivery ---- */
+:root{--chart:#d6ab57;--chart2:#d6ab5733;--ok:#22c55e;--warn:#f59e0b;--crit:#ef4444}
+html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b45309;--crit:#b91c1c}
+.mk-hero{background:radial-gradient(70% 100% at 100% 0,#f59e0b22,transparent 60%),radial-gradient(60% 90% at 0 100%,#d0142f1f,transparent 60%)}
+.mk-badge{display:inline-flex;align-items:center;gap:6px;font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:8px;background:#f59e0b22;color:var(--warn);border:1px dashed #f59e0b88}
+.mk-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.mk-chips button{border:1px solid var(--line2);background:var(--card);color:var(--soft);font:600 14px Inter,sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer}
+.mk-chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mk-stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mk-store{position:relative;display:flex;flex-direction:column;gap:10px;text-align:left;padding:20px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;overflow:hidden;transition:transform .2s,border-color .2s}
+.mk-store:hover,.mk-store[aria-expanded=true]{transform:translateY(-3px);border-color:var(--c)}
+.mk-store::before{content:"";position:absolute;inset:0 0 auto;height:74px;background:linear-gradient(120deg,var(--c),transparent 85%);opacity:.28}
+.mk-store .lg{position:relative;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--bg2);border:2px solid var(--c);box-shadow:0 10px 22px -12px var(--c)}
+.mk-store h3{margin:0;font-size:19px}.mk-store p{margin:0;color:var(--soft);font-size:14.5px}
+.mk-meta{display:flex;flex-wrap:wrap;gap:6px}.mk-meta span{font:600 12px Inter,sans-serif;padding:4px 8px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--soft)}
+.mk-store .mk-badge{position:absolute;right:14px;top:14px}
+.mk-shelf{margin-top:18px;border-radius:24px;border:1px solid var(--line2);background:var(--bg2);padding:clamp(16px,3vw,24px)}
+.mk-shelf .hd{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.mk-items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mk-item{display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.mk-item .ph{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;font-size:44px;background:radial-gradient(circle at 30% 25%,var(--c),transparent 70%),var(--bg2)}
+.mk-item b{font-size:15px;color:var(--ink)}.mk-item small{color:var(--slate)}
+.mk-item .pr{display:flex;justify-content:space-between;align-items:center;font:700 16px Inter,sans-serif;color:var(--ink)}
+.mk-st{font:600 12px Inter,sans-serif;display:inline-flex;gap:4px;align-items:center}
+.mk-st.ok{color:var(--ok)}.mk-st.low{color:var(--warn)}.mk-st.out{color:var(--crit)}
+.mk-dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mk-dl>div{padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.mk-dl i{font-style:normal;font-size:28px}.mk-dl h3{margin:10px 0 6px}.mk-dl p{margin:0;color:var(--soft);font-size:15px}
+.mk-dl .st{display:inline-block;margin-top:12px;font:600 12px Inter,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--slate)}
+.mk-dl .st.live{color:var(--ok);border-color:currentColor}
+.mk-track{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.mk-track li{position:relative;text-align:center;padding:0 8px;color:var(--soft);font-size:14px}
+.mk-track li::before{content:attr(data-n);display:grid;place-items:center;width:42px;height:42px;margin:0 auto 10px;border-radius:50%;background:var(--card);border:2px solid var(--gold);color:var(--ink);font:700 15px Inter,sans-serif;position:relative;z-index:1}
+.mk-track li::after{content:"";position:absolute;top:21px;left:50%;width:100%;height:2px;background:linear-gradient(90deg,var(--gold),var(--line2))}
+.mk-track li:last-child::after{display:none}.mk-track b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.mk-rules{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.mk-rules div{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.mk-rules b{display:block;color:var(--ink);margin-bottom:4px}.mk-rules span{color:var(--soft);font-size:14px}
+.mk-src{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mk-src>div{padding:18px;border-radius:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.mk-src i{font-style:normal;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;background:var(--c);font-weight:800}
+.mk-src b{color:var(--ink)}.mk-src p{margin:0;color:var(--soft);font-size:14px}
+.mk-src .st{align-self:flex-start;margin-top:auto;font:600 12px Inter,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--slate)}
+.mk-src .st.live{color:var(--ok);border-color:currentColor}
+@media(max-width:1000px){.mk-stores,.mk-src{grid-template-columns:1fr 1fr}.mk-items{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-rules{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.mk-stores,.mk-src,.mk-dl,.mk-rules{grid-template-columns:1fr}.mk-track{grid-template-columns:1fr;gap:14px}.mk-track li{text-align:left;padding-left:58px;min-height:42px}.mk-track li::before{position:absolute;left:0;top:0;margin:0}.mk-track li::after{display:none}}
+/* seller insights */
+.si-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);margin-bottom:12px}
+.si-bar select,.si-bar input[type=url],.si-bar input[type=number]{height:42px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);padding:0 12px;font:500 14px Inter,sans-serif}
+.si-bar input[type=url]{flex:1 1 220px;min-width:0}
+.si-bar label.si-file{position:relative;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.si-bar label.si-file input{position:absolute;width:1px;height:1px;opacity:0}
+.si-bar label.si-file:focus-within{outline:2px solid var(--gold)}
+.si-src{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft);margin:0 0 16px}
+.si-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.si-kpi{padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.si-kpi small{display:block;color:var(--slate);font:600 12px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.si-kpi b{display:block;font:700 clamp(22px,2.2vw,28px)/1.15 Bricolage Grotesque,sans-serif;color:var(--ink);margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.si-kpi span{font-size:12.5px;color:var(--soft)}
+.si-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.si-card{padding:18px;border-radius:20px;background:var(--card);border:1px solid var(--line);min-width:0}
+.si-card h3{margin:0 0 2px;font-size:17px}.si-card>p{margin:0 0 12px;color:var(--slate);font-size:13px}
+.si-card.full{grid-column:1/-1}
+.si-hb{display:grid;gap:8px}
+.si-hb div{display:grid;grid-template-columns:minmax(90px,140px) 1fr auto;gap:10px;align-items:center;font-size:13.5px;color:var(--soft)}
+.si-hb div span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.si-hb i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--chart);min-width:2px}
+.si-hb em{font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:600}
+.si-hb div:hover i{filter:brightness(1.15)}
+.si-cols{display:flex;align-items:flex-end;gap:2px;height:180px;border-bottom:1px solid var(--line2);position:relative}
+.si-cols i{flex:1;background:var(--chart);border-radius:4px 4px 0 0;min-height:2px;position:relative}
+.si-cols i:hover{filter:brightness(1.2)}
+.si-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--slate);margin-top:6px}
+.si-tip{position:fixed;z-index:200;pointer-events:none;padding:8px 10px;border-radius:10px;background:var(--ink);color:var(--bg);font:600 13px Inter,sans-serif;white-space:nowrap;transform:translate(-50%,-120%);opacity:0;transition:opacity .1s}
+.si-tip.on{opacity:1}
+.si-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.si-tbl th{text-align:left;font:600 12px Inter,sans-serif;color:var(--slate);text-transform:uppercase;letter-spacing:.04em;padding:8px;border-bottom:1px solid var(--line2)}
+.si-tbl td{padding:9px 8px;border-bottom:1px solid var(--line);color:var(--soft);font-variant-numeric:tabular-nums}
+.si-tbl td:first-child{color:var(--ink)}
+.si-tbl .num{text-align:right}
+.si-scroll{overflow:auto;max-height:340px}
+.si-ins{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.si-ins li{padding:10px 12px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);color:var(--soft);font-size:14.5px}
+.si-ins li b{color:var(--ink)}
+.si-empty{padding:24px;text-align:center;color:var(--slate);font-size:14px}
+@media(max-width:1100px){.si-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.si-grid{grid-template-columns:1fr}.si-kpis{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -2026,6 +2115,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <a href="#consult" data-nav="consult">e-Consult</a>
       <a href="#earn" data-nav="earn">Watch &amp; Earn</a>
       <a href="#work" data-nav="work">Work</a>
+      <a href="#market" data-nav="market">Market</a>
     </nav>
     <div class="thwrap"><button class="thbtn" type="button" id="thBtn" aria-haspopup="true" aria-expanded="false" aria-controls="thMenu" aria-label="Change theme"></button><div class="thmenu" id="thMenu" role="menu" aria-label="Theme"><button type="button" role="menuitemradio" data-th="auto" aria-checked="false"><span><b style="font-weight:600">Auto</b><small>Match my device</small></span></button><button type="button" role="menuitemradio" data-th="light" aria-checked="false"><span><b style="font-weight:600">Light</b><small>Bright and clean</small></span></button><button type="button" role="menuitemradio" data-th="dark" aria-checked="false"><span><b style="font-weight:600">Dark</b><small>Black, red and gold</small></span></button></div></div>
     <button class="acctbtn" type="button" id="acctBtn" aria-label="Sign in or register"><svg width="22" height="22" aria-hidden="true"><use href="#user"/></svg></button>
@@ -2036,7 +2126,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
 <div class="drawer" id="drawer"><nav aria-label="Menu">
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -2085,7 +2175,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     <div class="hwv" id="hwvg" aria-label="Videos that earn coins"></div>
   </div></div>
   <div class="band eco" id="eco"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Seven ways to grow.</em></h2><p class="lead" style="margin:0">Shop the world's digital services in rupees, learn a new skill, get your business online, hand us the busywork, work with us and earn coins along the way.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
+    <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Eight ways to grow.</em></h2><p class="lead" style="margin:0">Shop the world's digital services in rupees, learn a new skill, get your business online, hand us the busywork, work with us and earn coins along the way.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
     <div class="ecog" id="ecog">
       <a class="ecot big e-shop" href="#shop"><span class="eno">01 · SHOP</span>
         <div class="art" aria-hidden="true"><div class="eorb"><b style="left:50%;top:-27px;background:#e50914">N</b><b style="left:-27px;top:50%;background:#10a37f">✦</b><b style="right:-27px;top:50%;background:#1db954">S</b><b style="left:50%;bottom:-27px;background:#7d2ae8">C</b></div><div class="eorb o2"><b style="left:20px;top:20px;background:#d97757">✳</b><b style="right:20px;bottom:20px;background:#f2a900">UC</b></div></div>
@@ -2108,7 +2198,10 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <a class="ecot wide e-consult" href="#consult"><span class="eno">07 · CONSULT</span>
         <div class="art" aria-hidden="true" style="display:grid;place-items:center end;padding-right:24px"><div class="lsc" style="width:150px"><div class="lring r1"></div><div class="lring r2"></div><div class="head3"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div></div></div>
         <h3>e-Consult: <em>you upload, we automate.</em></h3><p>Spreadsheets, records, invoices and reports turned into automatic systems. A small fixed fee per service.</p><span class="go">Send a brief <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
-      <button class="ecot full e-agent" type="button" data-agent-open><span class="eno">08 · ASK</span>
+      <a class="ecot full e-sell" href="#market" style="background:radial-gradient(60% 120% at 100% 0,#f59e0b33,transparent 60%),var(--card)"><span class="eno">08 · SELL</span><span class="soon">Opening for vendors</span>
+        <div class="art" aria-hidden="true" style="display:flex;gap:10px;align-items:center;justify-content:flex-end;padding-right:24px;font-size:34px"><span>🧣</span><span>🥟</span><span>🎨</span><span>🔌</span><span>🌿</span><span>📚</span></div>
+        <h3>DN Marketplace: <em>local sellers, one trusted checkout.</em></h3><p>Nepali shops and creators sell through DIGITAL NEPAL, with rupee payments, verified sellers, DN Delivery and Seller insights for every store.</p><span class="go">Explore the marketplace <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <button class="ecot full e-agent" type="button" data-agent-open><span class="eno">09 · ASK</span>
         <div class="bub" aria-hidden="true"><span class="me">Canva Pro kati ho?</span><span>Canva Pro is on our shop. Here's the price and an order button.</span><span class="me">Open it</span></div>
         <h3>Digital Nepal <em>Agent.</em></h3><p>Ask about any product, price, course or payment. It answers from this site and can open pages or start a WhatsApp order.</p><span class="go">Ask a question <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></button>
     </div>
@@ -2638,6 +2731,113 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     </div>
   </div></div>
 </section>
+<section class="page" data-page="market">
+  <div class="xhero mk-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Marketplace</span></div>
+    <p class="eyebrow">DN Marketplace · Opening for vendors</p>
+    <h1 class="ptitle" style="max-width:17ch">Local sellers. <em>Global-standard trust.</em></h1>
+    <p class="lead" style="max-width:62ch">Nepali shops, makers and creators selling through one trusted DIGITAL NEPAL checkout: prices in rupees, payment by eSewa or Khalti QR, verified sellers and tracked delivery.</p>
+    <div class="cta" style="margin-top:22px"><a class="btn" href="#sell">Become a vendor <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#market" data-tgo="mk-delivery">How delivery works</a><a class="btn ghost" href="#insights">Seller insights</a></div>
+    <p class="xnote"><span><b>Preview with sample stores.</b> The shops and products below are examples that show how the marketplace will work. They are not real sellers yet, and nothing here can be bought until launch.</span></p>
+  </div></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Sample stores</p><h2>Six kinds of shops, <em>one checkout.</em></h2><p class="lead" style="margin:0">Tap a store to see its shelf. The same sample data powers the Seller insights dashboard.</p></div></div>
+    <div class="mk-chips" id="mkCats" role="group" aria-label="Filter stores by category"></div>
+    <div class="mk-stores" id="mkStores"></div>
+    <div class="mk-shelf" id="mkShelf" hidden></div>
+  </div></div>
+  <div class="band alt" id="mk-delivery"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Delivery service</p><h2>From the seller's shelf <em>to your door.</em></h2><p class="lead" style="margin:0">Every order has one delivery route, shown before you pay, with proof at the end.</p></div></div>
+    <div class="mk-dl">
+      <div><i aria-hidden="true">⚡</i><h3>Digital delivery</h3><p>Codes, files, templates and subscriptions, sent to your WhatsApp or email in about 20 minutes, 24 hours a day.</p><span class="st live">Works now</span></div>
+      <div><i aria-hidden="true">🛵</i><h3>DN Delivery, Kathmandu Valley</h3><p>Same-day pickup from the seller and doorstep delivery inside the valley by DIGITAL NEPAL riders, with a photo at drop-off.</p><span class="st">Pilot opening soon</span></div>
+      <div><i aria-hidden="true">📦</i><h3>Seller courier, all Nepal</h3><p>Outside the valley, the seller ships by a courier, and we share the tracking number on WhatsApp. Usually 2 to 4 days.</p><span class="st">At launch</span></div>
+    </div>
+    <ol class="mk-track"><li data-n="1"><b>You order</b>Pick items and see the full rupee total.</li><li data-n="2"><b>We verify</b>We check your QR payment by hand.</li><li data-n="3"><b>Seller packs</b>The seller confirms stock and packs it.</li><li data-n="4"><b>On the way</b>Rider or courier, with live updates on WhatsApp.</li><li data-n="5"><b>Delivered</b>Photo proof. The seller is paid after delivery.</li></ol>
+    <p class="muted small" style="margin-top:18px">Delivery fees will be shown at checkout before you pay. The DN Delivery rider network is the same one behind our <a href="#rider">Rider app</a> package.</p>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Our motto, for every seller</p><h2>Global apps. <em>Local trust.</em></h2><p class="lead" style="margin:0">Every vendor signs up to the same five rules we follow ourselves.</p></div></div>
+    <div class="mk-rules"><div><b>Genuine products only</b><span>No fakes, no copies, no grey-market goods.</span></div><div><b>Price before payment</b><span>Full rupee total, delivery included, before you pay.</span></div><div><b>Verified sellers</b><span>We check ID, PAN or registration and stock first.</span></div><div><b>Proof every time</b><span>Receipt, tracking and a delivery photo.</span></div><div><b>Fair refunds</b><span>Money back if it doesn't arrive or isn't as described.</span></div></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="sk-row">
+      <a class="sk-c" href="#sell" style="--c:#d0142f"><span class="sk-i">+</span><h3>Open your store</h3><p>Apply as a vendor. No joining fee. Commission is agreed in writing before you list.</p><span class="go">Become a vendor →</span></a>
+      <a class="sk-c" href="#insights" style="--c:#d6ab57"><span class="sk-i">▥</span><h3>See your numbers</h3><p>Load your inventory and orders files to see stock, sales and buyers on one screen.</p><span class="go">Open Seller insights →</span></a>
+      <a class="sk-c" href="#rider" style="--c:#f97316"><span class="sk-i">🛵</span><h3>Ride with DN Delivery</h3><p>Riders and delivery partners can join the waitlist for the valley pilot.</p><span class="go">Join the waitlist →</span></a>
+    </div>
+  </div></div>
+</section>
+
+<section class="page" data-page="sell">
+  <div class="xhero mk-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#market">Marketplace</a><span>/</span><span>Become a vendor</span></div>
+    <p class="eyebrow">Sell with DIGITAL NEPAL</p>
+    <h1 class="ptitle" style="max-width:17ch">You make it. <em>We bring buyers, payments and delivery.</em></h1>
+    <p class="lead" style="max-width:62ch">Sell your products or digital goods to buyers across Nepal through one trusted brand. We handle checkout, payment checks, delivery and customer care, and you see your numbers in one place.</p>
+    <div class="cta" style="margin-top:22px"><a class="btn" href="#sell" data-tgo="vd-apply">Apply now <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#sell" data-tgo="vd-data">Connect your data</a></div>
+    <p class="xnote"><span><b>No joining fee, ever.</b> Commission and payout dates are agreed in a written contract before you list. Anyone asking you to pay to join DIGITAL NEPAL is not us.</span></p>
+  </div></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2>Five steps <em>to your first order.</em></h2></div></div>
+    <ol class="mk-track" style="margin-top:0"><li data-n="1"><b>Apply</b>Tell us what you sell and where you sell now.</li><li data-n="2"><b>Verify</b>ID, PAN or registration, and a payout wallet or bank.</li><li data-n="3"><b>Connect</b>Share your catalogue file or link.</li><li data-n="4"><b>Go live</b>We list your store and products.</li><li data-n="5"><b>Get paid</b>After delivery, on the agreed payout date.</li></ol>
+  </div></div>
+  <div class="band alt" id="vd-data"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Connect your data</p><h2>Bring your website and social shops <em>into one view.</em></h2><p class="lead" style="margin:0">Your inventory and buyers already live on your website and social pages. Export them once, and Seller insights turns them into stock alerts, sales trends and buyer maps.</p></div><a class="btn ghost sm" href="#insights">Try it with sample data</a></div>
+    <div class="mk-src" id="vdSrc"></div>
+    <p class="muted small" style="margin-top:14px">We never ask for your social media passwords. Direct connections will use each platform's official login and permissions once approved.</p>
+  </div></div>
+  <div class="band" id="vd-apply"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Apply</p><h2>Open your <em>DN store.</em></h2><p class="lead" style="margin:0">We reply on WhatsApp, usually within a day.</p></div></div>
+    <form class="formcard xform" id="vdForm" novalidate>
+      <div class="xrow"><div class="field"><input id="vdBiz" placeholder=" " maxlength="60" autocomplete="organization"><label for="vdBiz">Business or store name</label></div><div class="field"><input id="vdName" placeholder=" " maxlength="60" autocomplete="name"><label for="vdName">Your name</label></div></div>
+      <div class="xrow"><div class="field"><input id="vdPhone" placeholder=" " inputmode="tel" maxlength="16" autocomplete="tel"><label for="vdPhone">WhatsApp number</label></div><div class="field"><input id="vdEmail" type="email" placeholder=" " maxlength="80" autocomplete="email"><label for="vdEmail">Email (optional)</label></div></div>
+      <div class="xrow"><div class="field"><select id="vdCat"></select><label for="vdCat">What you sell</label></div><div class="field"><input id="vdCity" placeholder=" " maxlength="40" autocomplete="address-level2"><label for="vdCity">City</label></div></div>
+      <div class="xrow"><div class="field"><select id="vdCh"><option>Facebook</option><option>Instagram</option><option>TikTok</option><option>My own website</option><option>Daraz or another marketplace</option><option>Physical shop only</option></select><label for="vdCh">Where you sell now</label></div><div class="field"><input id="vdLink" type="url" placeholder=" " maxlength="200"><label for="vdLink">Link to your page or website</label></div></div>
+      <div class="xrow"><div class="field"><select id="vdSku"><option>Under 20 products</option><option>20 to 100 products</option><option>100 to 500 products</option><option>More than 500</option><option>Digital products or services</option></select><label for="vdSku">How many products</label></div><div class="field"><select id="vdDl"><option>I deliver myself</option><option>I use a courier</option><option>I'd like DN Delivery</option><option>Digital delivery only</option></select><label for="vdDl">Delivery</label></div></div>
+      <div class="field"><textarea id="vdNote" placeholder=" " maxlength="400" style="min-height:84px"></textarea><label for="vdNote">Anything else (optional)</label></div>
+      <input type="text" id="vdHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <label class="check"><input type="checkbox" id="vdOk"><span>I sell genuine products I have the right to sell, and I agree to the five seller rules.</span></label>
+      <div class="cta" style="margin-top:14px"><button class="btn wa" type="submit"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Send my application</button></div>
+      <p class="xmsg" id="vdMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="insights">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#market">Marketplace</a><span>/</span><span>Seller insights</span></div>
+    <p class="eyebrow">Seller insights · DIGITAL NEPAL control room</p>
+    <h1 class="ptitle" style="max-width:20ch">Every shop, every buyer, <em>one screen.</em></h1>
+    <p class="lead" style="max-width:64ch">Inventory, sales, buyers and delivery across all vendors, from DIGITAL NEPAL's point of view. Pick one vendor to see a single store. Load your own CSV files to analyse your real data.</p>
+    <p class="xnote"><span><b>Files stay on this device.</b> Your files are read in this browser and never uploaded. Until you load a file, every number here is sample data from the example stores.</span></p>
+  </div></div></div>
+  <div class="band" style="padding-top:clamp(20px,3vw,32px)"><div class="wrap">
+    <div class="si-bar" role="group" aria-label="Data controls">
+      <label class="sr" for="siView">View</label><select id="siView"></select>
+      <label class="sr" for="siDays">Period</label><select id="siDays"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="0">All dates</option></select>
+      <label class="si-file">⬆ Inventory CSV<input type="file" id="siInv" accept=".csv,text/csv"></label>
+      <label class="si-file">⬆ Orders CSV<input type="file" id="siOrd" accept=".csv,text/csv"></label>
+      <button class="btn ghost sm" type="button" id="siTpl">Download templates</button>
+    </div>
+    <div class="si-bar"><label class="sr" for="siUrl">Google Sheet or CSV link</label><input type="url" id="siUrl" placeholder="Paste a Google Sheet link (shared or published as CSV)"><select id="siUrlKind" aria-label="What the link contains"><option value="ord">Orders</option><option value="inv">Inventory</option></select><button class="btn sm" type="button" id="siLoadUrl">Load link</button>
+      <span style="display:inline-flex;align-items:center;gap:8px;margin-left:auto;font-size:14px;color:var(--soft)"><label for="siCom">Commission %</label><input type="number" id="siCom" min="0" max="50" step="1" value="10" style="width:72px"></span></div>
+    <p class="si-src" id="siSrc"></p>
+    <div class="si-kpis" id="siKpis"></div>
+    <div class="si-grid">
+      <div class="si-card full"><h3>Sales by day</h3><p id="siDayNote">Rupee sales of delivered and in-progress orders.</p><div class="si-cols" id="siDay" role="img"></div><div class="si-axis" id="siDayAx"></div></div>
+      <div class="si-card"><h3 id="siByT">Sales by vendor</h3><p>Rupees, highest first.</p><div class="si-hb" id="siBy"></div></div>
+      <div class="si-card"><h3>Buyers by city</h3><p>Unique buyers.</p><div class="si-hb" id="siCity"></div></div>
+      <div class="si-card"><h3>Orders by channel</h3><p>Where the buyer found the product.</p><div class="si-hb" id="siCh"></div></div>
+      <div class="si-card"><h3>What needs attention</h3><p>Worked out from your stock and sales pace.</p><ul class="si-ins" id="siIns"></ul></div>
+      <div class="si-card full"><h3>Stock alerts</h3><p>Products at or below their reorder level, with days of stock left at the current pace.</p><div class="si-scroll" id="siLow"></div></div>
+      <div class="si-card"><h3>Top products</h3><p>By rupee sales.</p><div class="si-scroll" id="siTop"></div></div>
+      <div class="si-card"><h3 id="siScT">Vendor scorecard</h3><p>Orders, sales and delivery rate.</p><div class="si-scroll" id="siSc"></div></div>
+      <div class="si-card full"><h3>Top buyers</h3><p>Buyer IDs are partly hidden to protect privacy.</p><div class="si-scroll" id="siBuy"></div></div>
+    </div>
+  </div></div>
+</section>
+
 <section class="page" data-page="arena">
   <div class="xhero ar-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Skill Arena</span></div>
@@ -3047,7 +3247,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
   <div class="wrap">
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
-      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a></div>
+      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a></div>
       <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
@@ -5180,6 +5380,147 @@ function renderDW(){const W=COINS.wallet,c=coins.get(),fm=n=>n.toLocaleString("e
   if($("#dwHolds"))$("#dwHolds").innerHTML=c.held.map(h=>`<div class="dw-hold"><span><b>${fm(h.n)} coins</b> on hold for order ${esc(h.ref)} (${rs(h.off)} off)</span><button type="button" data-dwrel="${esc(h.ref)}">Order didn't go ahead</button></div>`).join("");
   if($("#dwLog"))$("#dwLog").innerHTML=c.log.length?c.log.map(l=>`<li><span>${esc(l.why)}<br><small class="muted">${new Date(l.t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</small></span><b class="${l.n<0?"neg":""}">${l.n>0?"+":""}${fm(l.n)}</b></li>`).join(""):`<li><span>No coins yet. Watch a video or play a skill game to start.</span></li>`;
   if($("#rwds"))$("#rwds").innerHTML=W.tiers.map(n=>{const off=dw.rs(n);return `<div class="rwd"><small>${fm(n)} coins</small><b>${rs(off)} off</b><span>a game or subscription order of ${rs(Math.max(W.minOrder,Math.ceil(off*100/W.maxPct)))} or more</span></div>`}).join("")}
+/* ---- DN MARKETPLACE (preview). MK holds SAMPLE stores and products: examples only, not real sellers.
+   The same sample data drives the marketplace shelves and the Seller insights dashboard. ---- */
+const MK={cats:[["all","All"],["digital","Digital goods"],["fashion","Fashion"],["food","Food"],["electronics","Electronics"],["wellness","Wellness"],["books","Books and study"]],
+  dl:{digital:"⚡ Digital delivery",dn:"🛵 DN Delivery (valley)",courier:"📦 Courier, all Nepal"},
+  vendors:[
+    {id:"pixel",n:"Pixel Pasal",t:"Canva templates, Lightroom presets and resume packs",cat:"digital",city:"Lalitpur",c:"#a855f7",g:"🎨",ch:["Website","Instagram"],dl:"digital",items:[["PX-01","Wedding invite templates",900,0,999,0,"💌"],["PX-02","Himalayan Lightroom presets",650,0,999,0,"🏔"],["PX-03","Resume and CV pack",450,0,999,0,"📄"],["PX-04","Shop social media kit",1200,0,999,0,"📱"]]},
+    {id:"himal",n:"Himal Weaves",t:"Handmade dhaka, allo and pashmina",cat:"fashion",city:"Kathmandu",c:"#d0142f",g:"🧣",ch:["Facebook","Instagram"],dl:"dn",items:[["HW-01","Dhaka topi",850,420,26,10,"🎩"],["HW-02","Pashmina shawl",5200,3100,6,4,"🧣"],["HW-03","Allo fibre tote",1650,800,14,6,"👜"],["HW-04","Dhaka fabric, 1 metre",1100,560,3,8,"🧵"]]},
+    {id:"momo",n:"Momo Express",t:"Frozen momo packs and homemade achar",cat:"food",city:"Kathmandu",c:"#f59e0b",g:"🥟",ch:["TikTok","WhatsApp"],dl:"dn",items:[["ME-01","Chicken momo, 50 pcs",780,430,40,15,"🥟"],["ME-02","Buff momo, 50 pcs",720,400,9,15,"🥟"],["ME-03","Veg momo, 50 pcs",620,330,35,12,"🥬"],["ME-04","Timur tomato achar",280,120,60,20,"🌶"]]},
+    {id:"gadget",n:"GadgetGhar",t:"Chargers, cables and phone accessories",cat:"electronics",city:"Pokhara",c:"#0ea5e9",g:"🔌",ch:["Website","Facebook"],dl:"courier",items:[["GG-01","65W fast charger",2400,1500,18,8,"🔌"],["GG-02","Braided USB-C cable",550,220,0,20,"🔗"],["GG-03","Power bank 20,000 mAh",3900,2600,11,5,"🔋"],["GG-04","Wireless earbuds",3200,2050,7,6,"🎧"]]},
+    {id:"aangan",n:"Ayurveda Aangan",t:"Herbal teas and natural skin care",cat:"wellness",city:"Bhaktapur",c:"#16a34a",g:"🌿",ch:["Instagram","TikTok"],dl:"dn",items:[["AA-01","Tulsi green tea, 100 g",480,210,45,15,"🍵"],["AA-02","Turmeric face pack",620,260,4,10,"✨"],["AA-03","Herbal hair oil",750,330,22,10,"🌿"]]},
+    {id:"sathi",n:"Study Sathi",t:"Printed notes and exam guides",cat:"books",city:"Chitwan",c:"#3b82f6",g:"📚",ch:["Facebook","WhatsApp"],dl:"courier",items:[["SS-01","SEE model questions",450,180,70,25,"📘"],["SS-02","Loksewa GK guide",690,300,15,15,"📗"],["SS-03","IELTS vocabulary book",550,230,30,10,"📙"]]}],
+  cities:[["Kathmandu",30],["Lalitpur",14],["Bhaktapur",8],["Pokhara",12],["Chitwan",9],["Butwal",7],["Biratnagar",8],["Dharan",6],["Nepalgunj",3],["Dhangadhi",3]],
+  channels:["Website","Facebook","Instagram","TikTok","WhatsApp"]};
+let mkCat="all",mkOpen=null;
+const mkItems=v=>v.items.map(([sku,n,price,cost,stock,re,g])=>({sku,n,price,cost,stock,re,g,v}));
+const mkStock=it=>it.v.cat==="digital"?["ok","✓ Instant"]:it.stock<=0?["out","✕ Out of stock"]:it.stock<=it.re?["low","▲ Low stock"]:["ok","✓ In stock"];
+function renderMarket(){$("#mkCats").innerHTML=MK.cats.map(([k,n])=>`<button type="button" data-mkcat="${k}" aria-pressed="${k===mkCat}">${esc(n)}</button>`).join("");
+  const vs=MK.vendors.filter(v=>mkCat==="all"||v.cat===mkCat);
+  $("#mkStores").innerHTML=vs.map(v=>`<button type="button" class="mk-store" data-mkv="${v.id}" aria-expanded="${mkOpen===v.id}" aria-controls="mkShelf" style="--c:${v.c}"><span class="mk-badge">Sample</span><span class="lg" aria-hidden="true">${v.g}</span><h3>${esc(v.n)}</h3><p>${esc(v.t)}</p><span class="mk-meta"><span>📍 ${esc(v.city)}</span><span>${esc(MK.dl[v.dl])}</span>${v.ch.map(c=>`<span>${esc(c)}</span>`).join("")}</span></button>`).join("");
+  const v=MK.vendors.find(x=>x.id===mkOpen&&(mkCat==="all"||x.cat===mkCat)),sh=$("#mkShelf");sh.hidden=!v;if(!v)return;
+  sh.style.setProperty("--c",v.c);
+  sh.innerHTML=`<div class="hd"><div><span class="mk-badge">Sample store</span><h3 style="margin:8px 0 2px">${v.g} ${esc(v.n)}</h3><span class="muted small">${esc(v.city)} · ${esc(MK.dl[v.dl])} · sells on ${esc(v.ch.join(", "))}</span></div><div class="cta"><a class="btn ghost sm" href="#insights" data-siv="${v.id}">See this store's numbers</a><a class="btn wa sm" href="${esc(waLink(`Hello ${brand}, please tell me when DN Marketplace opens. I'm interested in stores like ${v.n}.`))}" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Notify me at launch</a></div></div>
+    <div class="mk-items">${mkItems(v).map(it=>{const[s,l]=mkStock(it);return `<div class="mk-item" style="--c:${v.c}55"><div class="ph" aria-hidden="true">${it.g}</div><b>${esc(it.n)}</b><small>${esc(it.sku)} · sample listing</small><div class="pr"><span>${rs(it.price)}</span><span class="mk-st ${s}">${l}</span></div></div>`}).join("")}</div>`}
+document.addEventListener("click",e=>{const c=e.target.closest("[data-mkcat]");if(c){mkCat=c.dataset.mkcat;renderMarket();return}
+  const v=e.target.closest("[data-mkv]");if(v){mkOpen=mkOpen===v.dataset.mkv?null:v.dataset.mkv;renderMarket();if(mkOpen)setTimeout(()=>$("#mkShelf").scrollIntoView({behavior:reduced()?"auto":"smooth",block:"nearest"}),50);return}
+  const s=e.target.closest("[data-siv]");if(s)si.view=s.dataset.siv});
+const VD_SRC=[["W","Your website","Export products and orders as CSV from Shopify, WooCommerce, Wix or your own admin panel.","live","#0ea5e9"],
+  ["S","Google Sheets","Share a sheet link, or publish it as CSV. Great if you already keep stock in Sheets.","live","#16a34a"],
+  ["f","Facebook and Instagram shops","Export your catalogue from Meta Commerce Manager as CSV today. A direct connection is planned once Meta approves our app.","plan","#1877f2"],
+  ["♪","TikTok","Share your product list as CSV for now. A direct connection is planned where TikTok offers it in Nepal.","plan","#111111"],
+  ["D","Daraz and other marketplaces","Download your seller centre product and order reports, then load them.","live","#f57224"],
+  ["✆","WhatsApp Business","Send us your catalogue link, and we turn it into a product file for you.","live","#25d366"]];
+function renderSell(){$("#vdSrc").innerHTML=VD_SRC.map(([i,n,d,s,c])=>`<div style="--c:${c}"><i aria-hidden="true">${esc(i)}</i><b>${esc(n)}</b><p>${esc(d)}</p><span class="st${s==="live"?" live":""}">${s==="live"?"File upload works now":"Direct link planned"}</span></div>`).join("");
+  const sel=$("#vdCat");if(!sel.options.length)sel.innerHTML=MK.cats.slice(1).map(([k,n])=>`<option>${esc(n)}</option>`).join("")+"<option>Something else</option>"}
+document.addEventListener("submit",e=>{if(e.target.id!=="vdForm")return;e.preventDefault();const m=$("#vdMsg");if($("#vdHp").value)return;
+  const okUrl=v=>!v||/^https?:\/\/\S+\.\S+/.test(v),okMail=v=>!v||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  if(!formCheck([["#vdBiz",need,"Please enter your store name."],["#vdName",need,"Please enter your name."],["#vdPhone",phoneOk,"Use a Nepal mobile number, like 98XXXXXXXX."],["#vdEmail",okMail,"Please check the email."],["#vdCity",need,"Please enter your city."],["#vdLink",okUrl,"Links start with https://"]],m))return;
+  if(!$("#vdOk").checked){m.textContent="Please confirm you sell genuine products and agree to the seller rules.";m.className="xmsg bad";$("#vdOk").focus();return}
+  const d={business:$("#vdBiz").value.trim(),name:$("#vdName").value.trim(),phone:$("#vdPhone").value.trim(),email:$("#vdEmail").value.trim(),city:$("#vdCity").value.trim(),track:$("#vdCat").value,link:$("#vdLink").value.trim(),
+    note:[`Sells on: ${$("#vdCh").value}`,`Products: ${$("#vdSku").value}`,`Delivery: ${$("#vdDl").value}`,$("#vdNote").value.trim()].filter(Boolean).join(" | ")};
+  sendLead("vendor",d,`Hello ${brand}, I'd like to sell on DN Marketplace.\nStore: ${d.business}\nName: ${d.name}\nWhatsApp: ${d.phone}${d.email?"\nEmail: "+d.email:""}\nCity: ${d.city}\nWhat I sell: ${d.track}\n${d.note.replace(/ \| /g,"\n")}${d.link?"\nLink: "+d.link:""}`);
+  m.textContent="Thank you. WhatsApp is opening with your application. We reply within a day.";m.className="xmsg ok"});
+/* ---- SELLER INSIGHTS: inventory, sales and buyer analysis. Sample data until the user loads CSV files;
+   files are parsed in the browser and never uploaded. ---- */
+const si={view:"all",days:30,src:"sample",inv:[],ord:[],name:""};
+function siSample(){let x=2026;const r=()=>{x|=0;x=x+0x6D2B79F5|0;let t=Math.imul(x^x>>>15,1|x);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const pickW=a=>{const s=a.reduce((q,[,w])=>q+w,0);let k=r()*s;for(const [v,w] of a){if((k-=w)<0)return v}return a[0][0]};
+  const inv=[],ord=[],W={pixel:14,himal:16,momo:28,gadget:14,aangan:14,sathi:14},valley=MK.cities.slice(0,3);
+  MK.vendors.forEach(v=>mkItems(v).forEach(it=>inv.push({vendor:v.n,sku:it.sku,product:it.n,category:v.cat,price:it.price,cost:it.cost,stock:it.stock,reorder:it.re})));
+  const buyers=Array.from({length:150},()=>"98"+String(Math.floor(r()*1e8)).padStart(8,"0")),today=Date.parse(ymd()+"T00:00:00Z");let n=0;
+  for(let d=44;d>=0;d--){const day=new Date(today-d*864e5),dd=day.toISOString().slice(0,10),k=3+Math.floor(r()*6)+(day.getUTCDay()===5||day.getUTCDay()===6?3:0);
+    for(let j=0;j<k;j++){const vid=pickW(Object.entries(W)),v=MK.vendors.find(z=>z.id===vid),its=mkItems(v),it=its[Math.floor(r()*its.length)],q=v.cat==="food"?1+Math.floor(r()*3):1,
+      b=r()<.45?buyers[Math.floor(r()*30)]:buyers[30+Math.floor(r()*120)],city=v.dl==="dn"?pickW(valley):pickW(MK.cities),ch=r()<.8?v.ch[Math.floor(r()*v.ch.length)]:"Website",
+      s=d<2&&r()<.6?"in progress":(()=>{const z=r();return z<.04?"cancelled":z<.06?"returned":"delivered"})();
+      ord.push({id:"S"+String(++n).padStart(4,"0"),date:dd,vendor:v.n,sku:it.sku,product:it.n,qty:q,amount:it.price*q,buyer:b,city,channel:ch,status:s})}}
+  return{inv,ord}}
+function csvParse(t){const rows=[];let row=[],f="",q=false;t=t.replace(/^﻿/,"");
+  for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c==='"')q=true;else if(c===","){row.push(f);f=""}else if(c==="\n"||c==="\r"){if(c==="\r"&&t[i+1]==="\n")i++;row.push(f);f="";if(row.some(v=>v.trim()))rows.push(row);row=[]}else f+=c}
+  row.push(f);if(row.some(v=>v.trim()))rows.push(row);if(!rows.length)return[];
+  const h=rows[0].map(x=>x.trim().toLowerCase().replace(/[^a-z0-9]+/g,"_"));return rows.slice(1).map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]||"").trim()])))}
+const siGet=(o,keys)=>{for(const k of keys)if(o[k]!=null&&o[k]!=="")return o[k];return""};
+const siNum=v=>{const n=parseFloat(String(v).replace(/[^0-9.\-]/g,""));return isFinite(n)?n:0};
+function siDate(v){if(!v)return"";let m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(v);if(m)return`${m[1]}-${m[2].padStart(2,"0")}-${m[3].padStart(2,"0")}`;
+  m=/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/.exec(v);if(m)return`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;const t=Date.parse(v);return isFinite(t)?new Date(t).toISOString().slice(0,10):""}
+function siMapInv(rows){return rows.map(o=>({vendor:siGet(o,["vendor","seller","shop","store","brand"])||"My store",sku:siGet(o,["sku","product_id","id","handle","code"]),product:siGet(o,["product","name","title","item","product_name"])||"Unnamed",
+  category:siGet(o,["category","type","product_type","collection"]),price:siNum(siGet(o,["price","sale_price","selling_price","mrp","variant_price"])),cost:siNum(siGet(o,["cost","cost_price","unit_cost","cost_per_item"])),
+  stock:siNum(siGet(o,["stock","quantity","qty","inventory","inventory_quantity","available","on_hand"])),reorder:siNum(siGet(o,["reorder","reorder_level","reorder_point","min_stock","minimum"]))}))}
+function siMapOrd(rows){const st=s=>(s=String(s).toLowerCase(),/cancel|fail|void/.test(s)?"cancelled":/return|refund/.test(s)?"returned":/deliver|complete|fulfil|done|paid|closed/.test(s)?"delivered":"in progress");
+  return rows.map((o,i)=>{const sku=siGet(o,["sku","product_id","item_sku","lineitem_sku"]),inv=si.inv.find(x=>sku&&x.sku===sku),qty=siNum(siGet(o,["qty","quantity","units","lineitem_quantity"]))||1,
+    price=siNum(siGet(o,["price","unit_price","lineitem_price"]))||(inv?inv.price:0),amt=siNum(siGet(o,["amount","total","order_total","subtotal","sales","revenue"]))||price*qty;
+    return{id:siGet(o,["order_id","order","id","name","order_number"])||"R"+(i+1),date:siDate(siGet(o,["date","order_date","created_at","created","time","paid_at"])),vendor:siGet(o,["vendor","seller","shop","store"])||(inv?inv.vendor:"My store"),
+      sku,product:siGet(o,["product","item","product_name","name","lineitem_name","title"])||(inv?inv.product:sku||"Item"),qty,amount:amt,buyer:siGet(o,["buyer","customer","customer_id","phone","email","buyer_id"])||"unknown",
+      city:siGet(o,["city","district","shipping_city","location","address_city"])||"Unknown",channel:siGet(o,["channel","source","platform","sales_channel"])||"Unknown",status:st(siGet(o,["status","order_status","fulfillment_status","financial_status"])||"delivered")}})}
+function siUse(kind,text,name){if(si.src==="sample"){si.inv=[];si.ord=[];si.src="file";si.view="all"}const rows=csvParse(text);if(!rows.length){toast("That file has no rows we could read.");return}
+  if(kind==="inv")si.inv=siMapInv(rows);else si.ord=siMapOrd(rows);si.name=(si.name?si.name+", ":"")+name;si.days=0;$("#siDays").value="0";renderInsights();toast(`Loaded ${rows.length} ${kind==="inv"?"products":"orders"} from ${name}`)}
+function siCsvOut(rows){const k=Object.keys(rows[0]),q=v=>/[",\n]/.test(String(v))?`"${String(v).replace(/"/g,'""')}"`:v;return[k.join(","),...rows.map(r=>k.map(x=>q(r[x])).join(","))].join("\n")}
+function siDl(name,text){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/csv"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+const siMask=b=>{b=String(b);return b.length>6?b.slice(0,2)+"•••••"+b.slice(-3):b.includes("@")?b[0]+"•••@"+b.split("@")[1]:b};
+const fmtN=n=>Math.round(n).toLocaleString("en-IN");
+function siHB(el,pairs,fmt,max=8){if(!pairs.length){el.innerHTML=`<div class="si-empty">No data for this view.</div>`;return}
+  let p=pairs.slice().sort((a,b)=>b[1]-a[1]);if(p.length>max){const rest=p.slice(max-1).reduce((a,x)=>a+x[1],0);p=p.slice(0,max-1).concat([["Other",rest]])}
+  const top=Math.max(...p.map(x=>x[1]))||1,tot=p.reduce((a,x)=>a+x[1],0)||1;
+  el.innerHTML=p.map(([k,v])=>`<div data-tip="${esc(k)}: ${esc(fmt(v))} (${Math.round(v/tot*100)}%)"><span>${esc(k)}</span><i style="width:${(v/top*100).toFixed(1)}%"></i><em>${esc(fmt(v))}</em></div>`).join("")}
+const siTable=(h,rows)=>rows.length?`<table class="si-tbl"><thead><tr>${h.map(([t,n])=>`<th${n?' class="num"':""}>${esc(t)}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${h[i][1]?' class="num"':""}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`:`<div class="si-empty">Nothing to show for this view.</div>`;
+function renderInsights(){if(si.src==="sample"&&!si.inv.length){const s=siSample();si.inv=s.inv;si.ord=s.ord}
+  const vendors=[...new Set([...si.inv.map(x=>x.vendor),...si.ord.map(x=>x.vendor)])].sort(),vsel=$("#siView");
+  if(si.view!=="all"&&!vendors.includes(si.view)){const v=MK.vendors.find(x=>x.id===si.view);si.view=v&&vendors.includes(v.n)?v.n:"all"}
+  vsel.innerHTML=`<option value="all">All vendors (DIGITAL NEPAL view)</option>`+vendors.map(v=>`<option${v===si.view?" selected":""}>${esc(v)}</option>`).join("");
+  const one=si.view!=="all",inv=si.inv.filter(x=>!one||x.vendor===si.view),dates=si.ord.map(o=>o.date).filter(Boolean).sort(),last=dates.length?dates[dates.length-1]:ymd(),
+    cut=si.days?new Date(Date.parse(last+"T00:00:00Z")-(si.days-1)*864e5).toISOString().slice(0,10):"",all=si.ord.filter(o=>(!one||o.vendor===si.view)&&(!cut||o.date>=cut)),
+    ok=all.filter(o=>o.status!=="cancelled"&&o.status!=="returned"),gmv=ok.reduce((a,o)=>a+o.amount,0),com=Math.max(0,Math.min(50,siNum($("#siCom").value)))/100;
+  const span=Math.max(1,si.days||(dates.length?Math.round((Date.parse(last)-Date.parse(dates[0]))/864e5)+1:1));
+  const byBuyer={};ok.forEach(o=>{const b=byBuyer[o.buyer]||(byBuyer[o.buyer]={n:0,s:0,city:o.city,last:""});b.n++;b.s+=o.amount;if(o.date>b.last)b.last=o.date});
+  const nb=Object.keys(byBuyer).length,rep=Object.values(byBuyer).filter(b=>b.n>1).length,closed=all.filter(o=>o.status!=="in progress"),dlv=all.filter(o=>o.status==="delivered").length,
+    phys=inv.filter(x=>x.stock<999&&x.category!=="digital"),ival=phys.reduce((a,x)=>a+x.price*Math.max(0,x.stock),0),low=phys.filter(x=>x.stock>0&&x.stock<=x.reorder),out=phys.filter(x=>x.stock<=0),
+    units={};ok.forEach(o=>{const k=o.vendor+"|"+(o.sku||o.product);const u=units[k]||(units[k]={p:o.product,v:o.vendor,sku:o.sku,u:0,s:0});u.u+=o.qty;u.s+=o.amount});
+  const pace=x=>((units[x.vendor+"|"+(x.sku||x.product)]||{u:0}).u)/span;
+  $("#siSrc").innerHTML=si.src==="sample"?`<span class="mk-badge">Sample data</span><span>Example stores from the marketplace preview. ${si.ord.length} orders, ${si.inv.length} products.</span>`:`<span class="mk-badge" style="color:var(--ok);border-color:currentColor;background:none">Your files</span><span>${esc(si.name)} · ${si.ord.length} orders, ${si.inv.length} products.</span><button class="btn ghost sm" type="button" id="siReset">Back to sample data</button>`;
+  const K=[["Sales",ok.length?rs(gmv):"—",`${ok.length} orders`],["Average order",ok.length?rs(gmv/ok.length):"—","per order"],["Buyers",fmtN(nb),nb?`${Math.round(rep/nb*100)}% came back`:"load orders"],
+    ["Delivery rate",closed.length?Math.round(dlv/closed.length*100)+"%":"—",`${all.filter(o=>o.status==="cancelled"||o.status==="returned").length} cancelled or returned`],[one?"Est. commission to DN":"Est. DN commission",ok.length?rs(gmv*com):"—",`at ${Math.round(com*100)}%, an assumption`],
+    ["Stock value",inv.length?rs(ival):"—","at selling price"],["Products",fmtN(inv.length),`${phys.length} physical`],["Low stock",fmtN(low.length),"at or below reorder level"],["Out of stock",fmtN(out.length),out.length?"losing sales now":"all in stock"],
+    [one?"Channels":"Vendors",one?fmtN(new Set(all.map(o=>o.channel)).size):fmtN(vendors.length),one?"selling channels":"in this data"]];
+  $("#siKpis").innerHTML=K.map(([a,b,c])=>`<div class="si-kpi"><small>${esc(a)}</small><b>${esc(b)}</b><span>${esc(c)}</span></div>`).join("");
+  const days=[],dayEnd=Date.parse(last+"T00:00:00Z"),nd=Math.min(60,si.days||span);for(let i=nd-1;i>=0;i--)days.push(new Date(dayEnd-i*864e5).toISOString().slice(0,10));
+  const ds={};ok.forEach(o=>ds[o.date]=(ds[o.date]||0)+o.amount);const dmax=Math.max(1,...days.map(d=>ds[d]||0));
+  $("#siDay").innerHTML=days.map(d=>`<i style="height:${((ds[d]||0)/dmax*100).toFixed(1)}%" data-tip="${esc(fmtD(d))}: ${esc(rs(ds[d]||0))}"></i>`).join("");
+  $("#siDay").setAttribute("aria-label",`Daily sales over ${days.length} days, highest ${rs(dmax)}`);
+  $("#siDayAx").innerHTML=days.length?`<span>${esc(fmtD(days[0]))}</span><span>Peak ${esc(rs(dmax))}</span><span>${esc(fmtD(days[days.length-1]))}</span>`:"";
+  const agg=(arr,key,val)=>{const m={};arr.forEach(o=>m[o[key]]=(m[o[key]]||0)+val(o));return Object.entries(m)};
+  $("#siByT").textContent=one?"Sales by product":"Sales by vendor";siHB($("#siBy"),agg(ok,one?"product":"vendor",o=>o.amount),rs);
+  const cityB={};Object.values(byBuyer).forEach(b=>cityB[b.city]=(cityB[b.city]||0)+1);siHB($("#siCity"),Object.entries(cityB),v=>fmtN(v));
+  siHB($("#siCh"),agg(ok,"channel",()=>1),v=>fmtN(v)+" orders");
+  const ins=[],chs=agg(ok,"channel",()=>1).sort((a,b)=>b[1]-a[1]);if(chs.length)ins.push(`<b>${esc(chs[0][0])}</b> brings the most orders: ${Math.round(chs[0][1]/ok.length*100)}%. Post new stock there first.`);
+  const soon=phys.map(x=>({x,p:pace(x)})).filter(o=>o.p>0&&o.x.stock>0&&o.x.stock/o.p<7).sort((a,b)=>a.x.stock/a.p-b.x.stock/b.p);
+  if(soon.length)ins.push(`<b>${soon.length} product${soon.length>1?"s":""}</b> will run out within a week at today's pace, starting with ${esc(soon[0].x.product)} (${esc(soon[0].x.vendor)}).`);
+  const lost=out.filter(x=>pace(x)>0);if(lost.length)ins.push(`<b>${esc(lost[0].product)}</b> is out of stock but still selling about ${pace(lost[0]).toFixed(1)} a day. Restock it first.`);
+  if(nb)ins.push(`<b>${Math.round(rep/nb*100)}%</b> of buyers ordered more than once. ${rep/nb<.3?"A DN Coins reward on the second order could lift this.":"Keep them coming with early access to new stock."}`);
+  const top=Object.values(units).sort((a,b)=>b.s-a.s)[0];if(top)ins.push(`Best seller: <b>${esc(top.p)}</b>, ${fmtN(top.u)} sold for ${esc(rs(top.s))}.`);
+  $("#siIns").innerHTML=ins.length?ins.map(t=>`<li>${t}</li>`).join(""):`<li>Load an orders file to see suggestions.</li>`;
+  const stl=x=>x.stock<=0?`<span class="mk-st out">✕ Out</span>`:`<span class="mk-st low">▲ Low</span>`;
+  $("#siLow").innerHTML=siTable([["Product"],["Vendor"],["Stock",1],["Reorder at",1],["Sold a day",1],["Days left",1],["Status"]],
+    [...out,...low].map(x=>{const p=pace(x);return[esc(x.product),esc(x.vendor),fmtN(x.stock),fmtN(x.reorder),p.toFixed(1),x.stock<=0?"0":p>0?Math.floor(x.stock/p):"—",stl(x)]}));
+  $("#siTop").innerHTML=siTable([["Product"],["Units",1],["Sales",1]],Object.values(units).sort((a,b)=>b.s-a.s).slice(0,10).map(u=>[esc(u.p)+(one?"":`<br><small class="muted">${esc(u.v)}</small>`),fmtN(u.u),esc(rs(u.s))]));
+  if(one){$("#siScT").textContent="Orders by status";$("#siSc").innerHTML=siTable([["Status"],["Orders",1],["Share",1]],agg(all,"status",()=>1).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[esc(k[0].toUpperCase()+k.slice(1)),fmtN(v),Math.round(v/all.length*100)+"%"]))}
+  else{$("#siScT").textContent="Vendor scorecard";$("#siSc").innerHTML=siTable([["Vendor"],["Orders",1],["Sales",1],["Delivered",1]],vendors.map(v=>{const a=all.filter(o=>o.vendor===v),c=a.filter(o=>o.status!=="in progress"),g=a.filter(o=>o.status!=="cancelled"&&o.status!=="returned");return[esc(v),fmtN(g.length),esc(rs(g.reduce((s,o)=>s+o.amount,0))),c.length?Math.round(a.filter(o=>o.status==="delivered").length/c.length*100)+"%":"—"]}).sort((a,b)=>siNum(b[2])-siNum(a[2])))}
+  $("#siBuy").innerHTML=siTable([["Buyer"],["City"],["Orders",1],["Spent",1],["Last order",1]],Object.entries(byBuyer).sort((a,b)=>b[1].s-a[1].s).slice(0,10).map(([k,b])=>[esc(siMask(k)),esc(b.city),fmtN(b.n),esc(rs(b.s)),esc(b.last?fmtD(b.last):"—")]))}
+(function(){const tip=document.createElement("div");tip.className="si-tip";tip.setAttribute("aria-hidden","true");document.body.appendChild(tip);
+  document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest("[data-tip]");if(!t){tip.classList.remove("on");return}tip.textContent=t.dataset.tip;tip.style.left=e.clientX+"px";tip.style.top=e.clientY+"px";tip.classList.add("on")},{passive:true})})();
+document.addEventListener("change",e=>{const id=e.target.id;
+  if(id==="siView"){si.view=e.target.value;renderInsights()}else if(id==="siDays"){si.days=+e.target.value;renderInsights()}else if(id==="siCom")renderInsights();
+  else if(id==="siInv"||id==="siOrd"){const f=e.target.files[0];if(!f)return;if(f.size>15e6){toast("Please use a file under 15 MB.");return}f.text().then(t=>siUse(id==="siInv"?"inv":"ord",t,f.name));e.target.value=""}});
+document.addEventListener("input",e=>{if(e.target.id==="siCom")renderInsights()});
+document.addEventListener("click",e=>{const t=e.target.closest("#siTpl,#siReset,#siLoadUrl");if(!t)return;
+  if(t.id==="siTpl"){const s=siSample();siDl("dn-inventory-template.csv",siCsvOut(s.inv.slice(0,8)));setTimeout(()=>siDl("dn-orders-template.csv",siCsvOut(s.ord.slice(0,12))),400);return}
+  if(t.id==="siReset"){Object.assign(si,{src:"sample",inv:[],ord:[],name:"",view:"all",days:30});$("#siDays").value="30";renderInsights();return}
+  let u=$("#siUrl").value.trim();const m=/docs\.google\.com\/spreadsheets\/d\/([\w-]+)/.exec(u);
+  if(m&&!/output=csv|format=csv/.test(u)){const g=/[#&?]gid=(\d+)/.exec(u);u=`https://docs.google.com/spreadsheets/d/${m[1]}/export?format=csv${g?"&gid="+g[1]:""}`}
+  if(!/^https:\/\//.test(u)){toast("Paste a link that starts with https://");$("#siUrl").focus();return}
+  t.setAttribute("aria-disabled","true");fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}).then(tx=>{if(/^\s*</.test(tx))throw 0;siUse($("#siUrlKind").value,tx,"Sheet link")})
+    .catch(()=>toast("We couldn't read that link. Share the sheet with 'Anyone with the link' or publish it as CSV, or download it and load the file.")).finally(()=>t.removeAttribute("aria-disabled"))});
 /* ---- SKILL ARENA: Python Quest and App Builder. Scores stay in this browser; a cleared level pays coins once a day. ---- */
 const ARENA_COINS=5;
 const PYL=[["First steps","Numbers, text and printing"],["Loops and lists","for, range, slicing"],["Functions and dictionaries","def, return, dict, comprehensions"]];
@@ -5434,7 +5775,7 @@ function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store
   const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[^\w\sऀ-ॿ+]/g," ").replace(/\s+/g," ").trim();
   const STOP=new Set("i a an the is are do does can you me my to for of in on and or with what how much price cost please want need buy get kati ho cha chha ko lai garna gareko".split(" "));
   const toks=s=>norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w));
-  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
+  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["market","Marketplace","marketplace market vendor seller shop store pasal local buy sample delivery"],["sell","Become a vendor","sell vendor seller open store list my products bechna merchant partner"],["insights","Seller insights","insights analytics dashboard inventory stock data report buyers sales analysis"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
   const add=(h,who)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
   const btns=a=>a&&a.length?`<div class="acts">${a.map(([l,h,c])=>h.startsWith("act:")?`<button type="button" class="${c||""}" data-agact="${esc(h.slice(4))}">${esc(l)}</button>`:`<a class="${c||""}" href="${esc(h)}"${/^https?:/.test(h)?' target="_blank" rel="noopener"':""}>${esc(l)}</a>`).join("")}</div>`:"";
   const say=(t,a,extra)=>{const ty=add(`<span class="typing"><i></i><i></i><i></i></span>`,"bot");setTimeout(()=>{ty.innerHTML=esc(t)+(extra||"")+btns(a);M.scrollTop=M.scrollHeight},reduced()?0:450)};
@@ -5507,7 +5848,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-hcheck]");
   const g=e.target.closest("[data-gohome]");if(g){e.preventDefault();const id=g.dataset.gohome;location.hash="#home";setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduced()?"auto":"smooth"})},120)}});
 renderSocial();renderFounder();renderHomeWatch();
 
-const TITLES={arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+const TITLES={market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
 function go(){
   const h=(location.hash||"#home").slice(1);let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
@@ -5525,7 +5866,7 @@ function go(){
   if(page==="checkout"){$("#ckDone").hidden=true;renderCheckout()}
   if(page==="account"){if(changed&&atab!=="new")atab="mobile";renderAccount()}
   if(page==="reviews")renderReviews();
-  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
+  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="market")renderMarket();if(page==="sell")renderSell();if(page==="insights")renderInsights();if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
   if(page==="studio")requestAnimationFrame(renderStudio);
   if(page==="deals"||page==="home")renderSales();
   qvClose();tpvClose();
