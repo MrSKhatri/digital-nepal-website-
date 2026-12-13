@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Mukta:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE  premium night store: calm, exact, few words
    IDEA   a lit showroom shelf: the real devices people use, glowing on black
@@ -2258,6 +2258,15 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
 .sx .st{position:absolute;right:18px;top:18px;font:700 11px Inter,sans-serif;padding:5px 9px;border-radius:99px;background:#fff;color:#111}
 .sx .go{font:700 14px Inter,sans-serif;color:#fff}
 @media(max-width:860px){.sx-g{grid-template-columns:1fr}}
+
+/* v23: Nepali mode. Devanagari falls back to Mukta in every font stack, and letter-spacing is removed so conjuncts stay joined. */
+html[lang=ne] body{font-family:Inter,Mukta,system-ui,sans-serif}
+html[lang=ne] h1,html[lang=ne] h2,html[lang=ne] h3,html[lang=ne] .oh b,html[lang=ne] .av.big{font-family:Bricolage Grotesque,Mukta,Inter,system-ui,sans-serif}
+html[lang=ne] h1 em,html[lang=ne] h2 em,html[lang=ne] h3 em,html[lang=ne] .ptitle em,html[lang=ne] .hero h1 .shine{font-family:Instrument Serif,Mukta,Georgia,serif}
+html[lang=ne] .fqh,html[lang=ne] .ar-opts.tx button{font-family:Inter,Mukta,sans-serif}
+html[lang=ne][data-vibe=dev] .eyebrow,html[lang=ne][data-vibe=dev] .bstep,html[lang=ne][data-vibe=dev] .crumbs,html[lang=ne][data-vibe=dev] .stnav a,html[lang=ne][data-geek] .eyebrow,html[lang=ne][data-geek] .aud span,html[lang=ne][data-geek] .crumbs,html[lang=ne][data-geek] h2 em,html[lang=ne][data-geek] h1 em{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,Mukta,monospace!important}
+html[lang=ne] body *:not(.logo,.logo *,code,pre,textarea){letter-spacing:normal!important;text-transform:none!important}
+html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 </style>
 </head>
 <body>
@@ -6606,12 +6615,88 @@ const NE={"Home":"गृहपृष्ठ","Shop":"पसल","Deals":"छु�
   "Be found. Be trusted.":"खोजिनुस्। विश्वास जित्नुस्।","Grow by the numbers.":"हिसाबले बढ्नुस्।","Run my numbers":"मेरो हिसाब गर्नुस्","See packages":"प्याकेज हेर्नुस्","Get my quote":"मेरो मूल्य पाउनुस्",
   "Eight portals.":"आठ पोर्टल।","One bold brand.":"एउटै साहसी ब्रान्ड।","Today's date,":"आजको मिति,","today's rashifal.":"आजको राशिफल।","Pick your":"छान्नुस् आफ्नो","rashi.":"राशि।",
   "Send":"पठाउनुस्","Apply now":"अहिले आवेदन दिनुस्","Join the waitlist":"प्रतीक्षा सूचीमा जोडिनुस्","Start reading":"पढ्न सुरु गर्नुस्","Share":"सेयर","Convert":"बदल्नुस्","Order on WhatsApp":"WhatsApp मा अर्डर","Add to cart":"कार्टमा राख्नुस्"};
-const i18n={orig:new WeakMap(),lang:null};
+const i18n={orig:new WeakMap(),tr:new WeakMap(),attr:new WeakMap(),lang:null,D:null,T:null,mo:null,loading:null};
 function i18nPick(){const s=store.get("lang");if(s==="ne"||s==="en")return s;const L=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"en"]).map(x=>String(x).toLowerCase());return L.some(x=>x.startsWith("ne"))?"ne":"en"}
-function i18nApply(){const ne=i18n.lang==="ne",roots=[document.querySelector("header"),$("#drawer"),document.querySelector("footer"),$(".page.on")].filter(Boolean);
-  roots.forEach(r=>{const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){const o=i18n.orig.has(n)?i18n.orig.get(n):n.nodeValue,k=o.trim();if(!k||k.length>90)continue;
-    if(ne&&NE[k]){if(!i18n.orig.has(n))i18n.orig.set(n,o);n.nodeValue=o.replace(k,NE[k])}else if(!ne&&i18n.orig.has(n)){n.nodeValue=o}}});
-  document.documentElement.lang=ne?"ne":"en";const b=$("#langBtn");if(b){b.textContent=ne?"EN":"ने";b.setAttribute("aria-label",ne?"Switch to English":"नेपालीमा हेर्नुस् (Switch to Nepali)")}}
+const I18N_DG="०१२३४५६७८९",I18N_MO={Jan:"जन",Feb:"फेब",Mar:"मार्च",Apr:"अप्रिल",May:"मे",Jun:"जुन",Jul:"जुलाई",Aug:"अग",Sep:"सेप्ट",Oct:"अक्टो",Nov:"नोभे",Dec:"डिसे"},I18N_WD={Sun:"आइत",Mon:"सोम",Tue:"मंगल",Wed:"बुध",Thu:"बिही",Fri:"शुक्र",Sat:"शनि"};
+const I18N_MOR={},I18N_WDR={};Object.entries(I18N_MO).forEach(([k,v])=>I18N_MOR[v]=k);Object.entries(I18N_WD).forEach(([k,v])=>I18N_WDR[v]=k);
+const i18nDev=s=>String(s).replace(/\d/g,d=>I18N_DG[d]);
+/* Slots: numbers, short month and weekday names. A key like "Batch · Sun 27 Dec" becomes a template that also fits "Batch · Sun 3 Jan". */
+const I18N_KS=/\d[\d,.]*\d|\d|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec|Sun|Mon|Tue|Wed|Thu|Fri|Sat)\b/g;
+const I18N_VS=new RegExp("[0-9०-९][0-9०-९,.]*[0-9०-९]|[0-9०-९]|(?:"+Object.keys(I18N_MOR).concat(Object.keys(I18N_WDR)).join("|")+")(?![\\u0900-\\u097F])","g");
+function i18nSlot(t){if(/^\d/.test(t))return"n";if(I18N_MO[t])return"m";if(I18N_WD[t])return"w";if(/^[0-9०-९]/.test(t))return"n";if(I18N_MOR[t])return"m";return"w"}
+function i18nBuild(){const D=i18n.D,T=new Map();Object.keys(D).forEach(k=>{if(/\d+ of \d+/.test(k))return;const ks=k.match(I18N_KS);if(!ks)return;const v=D[k],vs=v.match(I18N_VS)||[];
+  if(ks.length!==vs.length||ks.some((s,i)=>i18nSlot(s)!==i18nSlot(vs[i])))return;const pat=k.replace(I18N_KS,"\u0001");if(T.has(pat))return;
+  const parts=[],dev=[];let last=0;v.replace(I18N_VS,(m,off)=>{parts.push(v.slice(last,off));dev.push(/[०-९]/.test(m));last=off+m.length;return m});parts.push(v.slice(last));T.set(pat,{parts,dev})});i18n.T=T}
+const I18N_RX=[
+  [/^From Rs ([\d,]+)\/mo$/,"Rs $1/महिनादेखि"],[/^From Rs ([\d,]+)\/yr$/,"Rs $1/वर्षदेखि"],[/^From Rs ([\d,]+)$/,"Rs $1 देखि"],
+  [/^Rs ([\d,]+)\/mo$/,"Rs $1/महिना"],[/^Rs ([\d,]+)\/yr$/,"Rs $1/वर्ष"],[/^Official Rs ([\d,]+)\/mo$/,"आधिकारिक Rs $1/महिना"],[/^Official Rs ([\d,]+)\/yr$/,"आधिकारिक Rs $1/वर्ष"],[/^Official Rs ([\d,]+)$/,"आधिकारिक Rs $1"],
+  [/^Save (\d+)%$/,"$1% बचत"],[/^(\d+) of (\d+) services$/,"$2 मध्ये $1 सेवा"],[/^(\d+) services?$/,"$1 सेवा"],[/^Show (-?\d+) more$/,"थप $1 देखाउनुस्"],
+  [/^(\d+) of (\d+) in (.+)$/,(m,a,b,c)=>i18nWord(c)+"मा "+b+" मध्ये "+a],[/^Today: (\d+) of (\d+)$/,"आज: $2 मध्ये $1"],[/^Round (\d+) of (\d+)$/,"$2 मध्ये चरण $1"],
+  [/^Project (\d+) of (\d+) · (.+)$/,(m,a,b,c)=>b+" मध्ये प्रोजेक्ट "+a+" · "+i18nWord(c)],[/^Question (\d+) of (\d+)$/,"$2 मध्ये प्रश्न $1"],[/^(\d+) of (\d+)$/,"$2 मध्ये $1"],
+  [/^(Ends|Starts) in (\d+) days? (\d+) h, on (\d{1,2} [A-Z][a-z]{2} \d{4})$/,(m,a,d,h,on)=>d+" दिन "+h+" घण्टामा "+(a==="Ends"?"सकिन्छ":"सुरु हुन्छ")+", "+on+" मा"],
+  [/^(Ends|Starts) in (\d+) days? (\d+) h, on (\d{1,2} [A-Z][a-z]{2} \d{4})\. (.+)$/,(m,a,d,h,on,rest)=>d+" दिन "+h+" घण्टामा "+(a==="Ends"?"सकिन्छ":"सुरु हुन्छ")+", "+on+" मा। "+(i18nSent(rest)||rest)],
+  [/^We're checking whether (.+) can be bought and used properly from Nepal, within its own rules\. Ask us and we'll give you an honest answer\.$/,"$1 नेपालबाट यसकै नियमभित्र राम्ररी किन्न र प्रयोग गर्न मिल्छ कि मिल्दैन हामी जाँच्दैछौं। सोध्नुस्, इमानदार जवाफ दिन्छौं।"],
+  [/^Ask about (.+)$/,"$1 बारे सोध्नुस्"],
+  [/^We confirm it on WhatsApp before you pay\. You save Rs ([\d,]+) with (our AI tools week deal|our year-end mega deal|the official sale and our year-end mega deal)\.$/,(m,r,w)=>"तिर्नुअघि WhatsApp मा पक्का गर्छौं। "+({"our AI tools week deal":"हाम्रो AI टुल्स हप्ताको डिल","our year-end mega deal":"हाम्रो वर्षान्त मेगा डिल","the official sale and our year-end mega deal":"आधिकारिक सेल र हाम्रो वर्षान्त मेगा डिल"}[w])+"बाट तपाईं Rs "+r+" बचत गर्नुहुन्छ।"],
+  [/^([\d.]+[KM]?) App Store ratings$/,"App Store मा $1 रेटिङ"],
+  [/^(US list price|US website price|Nepal price)(, [^.]+)?\.( .+?\.)? Checked (.+) from$/,(m,a,b,c,d)=>({"US list price":"अमेरिकी सूची मूल्य","US website price":"अमेरिकी वेबसाइट मूल्य","Nepal price":"नेपालको मूल्य"}[a])+(b?", "+(I18N_PL[b.slice(2)]||b.slice(2)):"")+"।"+(c?" "+(i18nSent(c.trim())||c.trim()):"")+" "+d+" मा यहाँबाट जाँचिएको:"],
+  [/^Available in Nepal \(YouTube Help\)\. YouTube shows the Nepal price in the app\. Checked (.+) from$/,"नेपालमा उपलब्ध (YouTube Help)। नेपालको मूल्य YouTube ले एपमा देखाउँछ। $1 मा यहाँबाट जाँचिएको:"],
+  [/^Pay for longer and save: (.+?)\. (Year-end mega deal: extra 3% off 12-month orders, ends 1 Jan 2027\. )?Already taken off the prices below\.$/,(m,a,b)=>"लामो अवधि तिरेर बचत गर्नुस्: "+a.replace(/(\d+) months? (\d+)% off/g,"$1 महिनामा $2% छुट").replace(/(\d+) years? (\d+)% off/g,"$1 वर्षमा $2% छुट")+"। "+(b?"वर्षान्त मेगा डिल: १२ महिने अर्डरमा थप ३% छुट, १ जनवरी २०२७ मा सकिन्छ। ":"")+"तलका मूल्यमा पहिल्यै घटाइएको।"],
+  [/^([\d,]+) diamonds$/,"$1 डायमन्ड"],[/^([\d,]+) UC$/,"$1 UC"],
+  [/^from Rs ([\d,]+)\/mo$/,"Rs $1/महिनादेखि"],[/^Rs ([\d,]+)\/yr in the sale$/,"सेलमा Rs $1/वर्ष"],[/^Official Rs ([\d,]+)\/yr in the sale$/,"सेलमा आधिकारिक Rs $1/वर्ष"],
+  [/^(.+), (\d+) (month|months|year|years)$/,(m,p,n,u)=>i18nPlan(p)+", "+n+" "+(u[0]==="m"?"महिना":"वर्ष")],
+  [/^(.+), (monthly|yearly)$/,(m,p,u)=>i18nPlan(p)+", "+(u==="monthly"?"मासिक":"वार्षिक")],
+  [/^(\d+) (month|months|year|years)$/,(m,n,u)=>n+" "+(u[0]==="m"?"महिना":"वर्ष")],
+  [/^(Ends|Starts) in (\d+) h (\d+) m$/,(m,a,h,mi)=>h+" घण्टा "+mi+" मिनेटमा "+(a==="Ends"?"सकिन्छ":"सुरु हुन्छ")],
+  [/^\+(\d+) coins?$/,"+$1 कोइन"],[/^(-?[\d,]+) coins?$/,"$1 कोइन"],[/^(\d+) words?$/,"$1 शब्द"],[/^(\d+) words?, aim for (\d+)\+$/,"$1 शब्द, $2+ को लक्ष्य"],
+  [/^(\d+) sections?$/,"$1 खण्ड"],[/^(\d+) orders?$/,"$1 अर्डर"],[/^(\d+) videos?$/,"$1 भिडियो"],[/^(\d+) weeks?$/,"$1 हप्ता"],[/^(\d+) days?$/,"$1 दिन"],[/^(\d+) months?$/,"$1 महिना"],[/^(\d+) min$/,"$1 मिनेट"],
+  [/^Worth Rs ([\d,]+) on games and subscriptions$/,"खेल र सब्स्क्रिप्सनमा Rs $1 बराबर"],[/^Readings for (.+)\. Your choice is remembered on this device\.$/,"$1 को राशिफल। तपाईंको छनोट यही उपकरणमा सम्झिइन्छ।"],
+  [/^Photo: (.+) \/ Unsplash$/,"फोटो: $1 / Unsplash"],
+  [/^Because you viewed (.+)$/,(m,x)=>{const D=i18n.D||{},c=x.charAt(0).toUpperCase()+x.slice(1);return"तपाईंले "+(D[x]||D[c]||NE[c]||x)+" हेर्नुभएकाले"}],
+  [/^(.+), extra (\d+)% off\. Ends in (.+)$/,(m,t,p,d)=>i18nWord(t)+", थप "+p+"% छुट। "+i18nDur(d)+"मा सकिन्छ"],
+  [/^(.+), (\d+)% off, price already adjusted\. (.+)$/,(m,t,p,r)=>i18nWord(t)+", "+p+"% छुट, मूल्य पहिल्यै मिलाइएको। "+(i18nTr(r)||r)],
+  [/^(.+): extra (\d+)% off( (\d+)-month plans)?, until (.+)\. Plus packs that cost less together\.$/,(m,t,p,x,mo,u)=>i18nWord(t)+": "+(mo?mo+" महिने प्लानमा ":"")+"थप "+p+"% छुट, "+u+" सम्म। साथै सँगै किन्दा सस्तो पर्ने प्याक।"],
+  [/^((?:Starts|Ends) in \d+ (?:days?|h) .+)$/,(m,r)=>{const x=r.match(/^(Starts|Ends) in (.+?)(, on (.+))?$/);return x?i18nDur(x[2])+"मा "+(x[1]==="Ends"?"सकिन्छ":"सुरु हुन्छ")+(x[4]?", "+x[4]+" मा":""):r}],
+  [/^(.+?)\. ((?:Starts|Ends) in .+)$/,(m,t,r)=>i18nWord(t)+"। "+(i18nTr(r)||r)],
+  [/^(.+) · (\d+) sec$/,(m,a,n)=>i18nWord(a)+" · "+n+" सेकेन्ड"],
+  [/^Month 1 return on ad spend: ([\d.]+)×\. Each click (earns|loses) about Rs ([\d,.]+) before repeat buyers\. Model: 10% of past customers drift away each month; scenarios scale buy and repeat rates by 0\.6×, 1× and 1\.4×\.$/,(m,r,e,v)=>"पहिलो महिनाको विज्ञापन खर्चको प्रतिफल: "+r+"×। दोहोरिने ग्राहकअघि हरेक क्लिकले करिब Rs "+v+(e==="earns"?" कमाउँछ।":" गुमाउँछ।")+" मोडेल: हरेक महिना १०% पुराना ग्राहक टाढिन्छन्; परिदृश्यले खरिद र दोहोरिने दरलाई ०.६×, १× र १.४× ले बढाउँछ।"],[/^Sample$/,"नमुना"],[/^(.+) · sample$/,"$1 · नमुना"],[/^(.+) · Sample$/,"$1 · नमुना"]
+];
+const I18N_PL={"yearly plan paid monthly":"मासिक तिरिने वार्षिक प्लान","lowest paid plan":"सबैभन्दा सस्तो सशुल्क प्लान","per seat":"प्रति सिट","per year":"प्रति वर्ष","yearly only":"वार्षिक मात्र","per member":"प्रति सदस्य","billed monthly":"मासिक बिल","per user":"प्रति प्रयोगकर्ता","yearly plan":"वार्षिक प्लान"};
+function i18nPlan(p){const k=p.trim();const D=i18n.D||{};if(D[k]||NE[k])return D[k]||NE[k];const m=k.match(/^(.+), (monthly|yearly)$/);if(m)return i18nPlan(m[1])+", "+(m[2]==="monthly"?"मासिक":"वार्षिक");return k.replace(/, with ads$/,", विज्ञापनसहित").replace(/, ad free$/,", विज्ञापनरहित")}
+function i18nSent(t){const D=i18n.D||{};const parts=t.split(/(?<=[.!?])\s+/);if(parts.length<2)return D[t]||null;let hit=0;const out=parts.map(x=>{const v=D[x]||NE[x];if(v){hit++;return v}return x});return hit?out.join(" "):null}
+function i18nDur(d){return d.replace(/(\d+) days?/,"$1 दिन").replace(/(\d+) h\b/,"$1 घण्टा").replace(/(\d+) m\b/,"$1 मिनेट").replace(/(\d+) min\b/,"$1 मिनेट")}
+function i18nWord(s){const k=s.trim();return(i18n.D&&i18n.D[k])||NE[k]||k}
+const I18N_C=new Map();
+function i18nTr(raw){const k=raw.replace(/\s+/g," ").trim();if(!k||!/[A-Za-z]/.test(k))return null;if(i18n.D&&I18N_C.has(k))return I18N_C.get(k);const r=i18nTr0(k);if(i18n.D)I18N_C.set(k,r);return r}
+function i18nTr0(k){const D=i18n.D||{};
+  let v=D[k]||NE[k];if(v)return v;
+  for(const[rx,to]of I18N_RX){if(rx.test(k))return k.replace(rx,to)}
+  if(i18n.T){const ks=k.match(I18N_KS);if(ks){const t=i18n.T.get(k.replace(I18N_KS,"\u0001"));if(t){let out=t.parts[0];ks.forEach((s,i)=>{const ty=i18nSlot(s);out+=(ty==="m"?I18N_MO[s]:ty==="w"?I18N_WD[s]:t.dev[i]?i18nDev(s):s)+t.parts[i+1]});return out}}}
+  return i18nSent(k)}
+const I18N_SKIP="script,style,svg,code,pre,textarea,.pg-ed,.pg-out,[translate=no],[contenteditable=true]";
+function i18nNode(n,ne){const pe=n.parentElement;if(!pe||pe.closest(I18N_SKIP))return;
+  if(ne){const cur=n.nodeValue;if(i18n.tr.get(n)===cur)return;const v=i18nTr(cur);if(v==null){i18n.orig.delete(n);i18n.tr.delete(n);return}
+    const lead=cur.match(/^\s*/)[0],trail=cur.match(/\s*$/)[0],nv=lead+v+trail;i18n.orig.set(n,cur);i18n.tr.set(n,nv);if(cur!==nv)n.nodeValue=nv}
+  else if(i18n.orig.has(n)){const o=i18n.orig.get(n);i18n.orig.delete(n);if(i18n.tr.get(n)===n.nodeValue)n.nodeValue=o;i18n.tr.delete(n)}}
+const I18N_ATTRS=["placeholder","aria-label","title"];
+function i18nEl(el,ne){if(el.closest(I18N_SKIP.replace("textarea,","")))return;let st=i18n.attr.get(el);
+  I18N_ATTRS.forEach(a=>{if(!el.hasAttribute(a))return;const cur=el.getAttribute(a);
+    if(ne){if(st&&st[a]&&st[a][1]===cur)return;const v=i18nTr(cur);if(v==null)return;if(!st){st={};i18n.attr.set(el,st)}st[a]=[cur,v];el.setAttribute(a,v)}
+    else if(st&&st[a]){if(st[a][1]===cur)el.setAttribute(a,st[a][0]);delete st[a]}})}
+function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,ne);return}if(root.nodeType!==1)return;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
+  i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
+function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=23";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
+    i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
+  else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
+let i18nTitle=null;
+function i18nApply(){const ne=i18n.lang==="ne";
+  const fin=()=>{if(ne!==(i18n.lang==="ne"))return;i18nWalk(document.body,ne);i18nObserve(ne);
+    if(ne){const t=document.title,sep=t.includes(" | ")?" | ":" · ",parts=t.split(sep);const nt=parts.map(p=>i18nTr(p)||p).join(sep);if(nt!==t){i18nTitle=t;document.title=nt}}
+    if(!ne&&i18nTitle){document.title=i18nTitle;i18nTitle=null}document.documentElement.lang=ne?"ne":"en";const b=$("#langBtn");if(b){b.textContent=ne?"EN":"ने";b.setAttribute("aria-label",ne?"Switch to English":"नेपालीमा हेर्नुस् (Switch to Nepali)")}};
+  if(ne&&!i18n.D){i18nLoad().then(fin)}else fin()}
 i18n.lang=i18nPick();
 document.addEventListener("click",e=>{if(!e.target.closest("#langBtn,[data-langtg]"))return;i18n.lang=i18n.lang==="ne"?"en":"ne";store.set("lang",i18n.lang);i18nApply();toast(i18n.lang==="ne"?"नेपाली भाषामा देखाइयो":"Showing English")});
 
