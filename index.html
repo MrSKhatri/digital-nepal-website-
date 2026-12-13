@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DIGITAL NEPAL - Digital subscriptions, game top-ups and courses in Nepal</title>
+<title>DIGITAL NEPAL - Shop, learn, build and earn, paid in rupees</title>
 <meta name="claude:search" content="Multi-page black, red and gold storefront for a Nepal digital products shop. A 3D scene of a phone running a game, a laptop with an AI chat, a controller, headphones and a streaming screen opens the home page; visitors search and filter the shop, open product pages with plan pickers and validated ID or email fields, and send the order on WhatsApp to pay by eSewa or Khalti QR. Includes a two-panel checkout, light and dark themes, quick-view price grids, live official sales, a web and app studio with demo templates, subscription terms, six short brand videos on the home page and a Videos page, how-it-works, payment, help with searchable FAQ and refunds, and a contact form.">
-<meta name="description" content="Buy Netflix, Spotify, YouTube Premium, ChatGPT Plus, Canva Pro, PUBG UC and Free Fire diamonds in Nepal without a dollar card. Pay with eSewa or Khalti, on your own account, in about 20 minutes.">
+<meta name="description" content="Nepal's digital home: subscriptions and game top-ups paid with eSewa or Khalti, live online courses, websites and automation, e-consultancy, creator work and DN Coins rewards.">
 <meta name="theme-color" content="#09090a">
 <script>(function(){var h=document.documentElement,p="auto";try{p=JSON.parse(localStorage.getItem("dn.theme"))||"auto"}catch(e){}var d=p==="light"||p==="dark"?p:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");h.dataset.theme=d;h.dataset.themePref=p})()</script>
 <link rel="icon" href="favicon.png">
@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://digitalnepal.store/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DIGITAL NEPAL">
-<meta property="og:title" content="DIGITAL NEPAL - Digital subscriptions in Nepal">
+<meta property="og:title" content="DIGITAL NEPAL - Shop, learn, build and earn">
 <meta property="og:description" content="Netflix, Spotify, ChatGPT Plus, Canva Pro, game top-ups and more. Pay in rupees with eSewa or Khalti.">
 <meta property="og:url" content="https://digitalnepal.store/">
 <meta property="og:image" content="https://digitalnepal.store/logo.jpg">
@@ -1516,6 +1516,239 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 
 @media(max-width:600px){.thwrap{display:none}}
 .qvi .appi{width:100%}
+/* ===== v17 ECOSYSTEM: hub tiles, Earn, Work, Rider, Agent ===== */
+.hero .eco-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.eco-pills a{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:99px;border:1px solid var(--line2);background:color-mix(in srgb,var(--card) 80%,transparent);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600;transition:border-color .2s,transform .2s}
+.eco-pills a:hover{border-color:var(--gold);transform:translateY(-2px)}
+.eco-pills i{width:8px;height:8px;border-radius:50%;background:var(--k,#d0142f);box-shadow:0 0 10px var(--k,#d0142f)}
+.eco-pills small{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.eco{position:relative}
+.ecog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(230px,auto);gap:16px}
+.ecot{--k:#d0142f;--mx:50%;--my:50%;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:24px;border-radius:26px;text-decoration:none;color:#f5f1ec;text-align:left;font:inherit;cursor:pointer;
+  background:radial-gradient(420px circle at var(--mx) var(--my),color-mix(in srgb,var(--k) 30%,transparent),transparent 60%),linear-gradient(160deg,color-mix(in srgb,var(--k) 22%,#0d0c0f),#0b0a0c 70%);border:1px solid color-mix(in srgb,var(--k) 35%,#2a262d);box-shadow:0 30px 60px -36px #000;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .35s}
+.ecot:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--k) 70%,#fff0);box-shadow:0 40px 70px -34px color-mix(in srgb,var(--k) 60%,#000)}
+.ecot::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(80% 70% at 70% 20%,#000,transparent)}
+.ecot .eno{position:absolute;top:20px;left:24px;font:600 12px Inter,sans-serif;letter-spacing:.16em;color:color-mix(in srgb,var(--k) 60%,#fff)}
+.ecot .soon{position:absolute;top:16px;right:16px;font:700 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:#ffffff14;border:1px solid #ffffff26;color:#efcf8b}
+.ecot h3{font-size:clamp(22px,2.2vw,30px);color:#fff;letter-spacing:-.03em}
+.ecot h3 em{font-family:Instrument Serif,serif;font-style:italic;font-weight:400;color:#efcf8b}
+.ecot p{margin:0;color:#cfc8c2;font-size:15px;max-width:42ch}
+.ecot .go{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-weight:600;font-size:14px;color:#fff}
+.ecot .go svg{transition:transform .25s}.ecot:hover .go svg{transform:translateX(5px)}
+.ecot .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ecot .chips span{font-size:12px;padding:4px 9px;border-radius:99px;background:#ffffff10;border:1px solid #ffffff1c;color:#e9e3dd}
+.ecot .art{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ecot.big{grid-column:span 2;grid-row:span 2;padding:32px}
+.ecot.wide{grid-column:span 2}
+.ecot.big h3{font-size:clamp(30px,3.4vw,46px)}
+.e-shop{--k:#d0142f}.e-learn{--k:#3b82f6}.e-build{--k:#a855f7}.e-earn{--k:#d6ab57}.e-work{--k:#10b981}.e-ride{--k:#f97316}.e-agent{--k:#ec4899}
+/* shop tile art: orbiting service icons */
+.e-shop .eorb{position:absolute;right:-60px;top:-60px;width:420px;height:420px;border-radius:50%;border:1px dashed #ffffff1f;animation:spin 40s linear infinite}
+.e-shop .eorb.o2{width:290px;height:290px;right:5px;top:5px;animation-duration:28s;animation-direction:reverse}
+.e-shop .eorb b{position:absolute;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font:800 18px Bricolage Grotesque,sans-serif;color:#fff;box-shadow:0 14px 30px -10px #000;animation:spin 40s linear infinite reverse}
+.e-shop .o2 b{animation-duration:28s;animation-direction:normal}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* coin */
+.coin3d{width:var(--cs,92px);height:var(--cs,92px);position:relative;transform-style:preserve-3d;animation:coinspin 4.5s cubic-bezier(.5,0,.5,1) infinite}
+.coin3d i{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;font:800 calc(var(--cs,92px)*.3) Bricolage Grotesque,sans-serif;color:#6b4a12;background:radial-gradient(circle at 35% 30%,#fff3c4,#f2cf72 35%,#c9952f 70%,#8a611a);box-shadow:inset 0 0 0 calc(var(--cs,92px)*.06) #e8bd5a,inset 0 0 0 calc(var(--cs,92px)*.09) #a87a26;backface-visibility:hidden}
+.coin3d i:last-child{transform:rotateY(180deg)}
+.coin3d::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:calc(var(--cs,92px)*.08);transform:translateX(-50%) rotateY(90deg);background:linear-gradient(#b07f22,#e8bd5a,#8a611a);border-radius:4px}
+@keyframes coinspin{0%{transform:rotateY(0)}45%,55%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.e-earn .coin3d{position:absolute;right:22px;top:22px;--cs:84px}
+/* ride tile: route */
+.e-ride svg.rt{position:absolute;right:0;top:0;width:62%;height:100%;opacity:.9}
+.rt .road{fill:none;stroke:#ffffff1a;stroke-width:10;stroke-linecap:round}
+.rt .path{fill:none;stroke:#f97316;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 8;animation:dash 1.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-28}}
+/* agent tile: chat bubbles */
+.e-agent .bub{position:absolute;right:22px;top:22px;display:flex;flex-direction:column;gap:8px;align-items:flex-end;width:min(250px,52%)}
+.e-agent .bub span{padding:9px 13px;border-radius:16px 16px 4px 16px;background:#ffffff14;border:1px solid #ffffff22;font-size:13px;color:#fff;opacity:0;transform:translateY(8px);animation:bubin 6s infinite}
+.e-agent .bub span.me{align-self:flex-start;border-radius:16px 16px 16px 4px;background:#ec489933;border-color:#ec489966}
+.e-agent .bub span:nth-child(2){animation-delay:.9s}.e-agent .bub span:nth-child(3){animation-delay:1.8s}
+@keyframes bubin{0%{opacity:0;transform:translateY(8px)}8%,80%{opacity:1;transform:none}92%,100%{opacity:0}}
+.e-learn .gl{position:absolute;right:20px;top:18px;font:800 54px Bricolage Grotesque,sans-serif;color:#3b82f633;letter-spacing:-.04em;line-height:.9;text-align:right}
+.e-build .gl{position:absolute;right:18px;top:16px;font:500 13px ui-monospace,monospace;color:#c4b5fd99;line-height:1.5;white-space:pre}
+.e-work .gl{position:absolute;right:20px;top:20px;display:flex}
+.e-work .gl b{width:40px;height:40px;border-radius:50%;border:2px solid #0b0a0c;margin-left:-10px;display:grid;place-items:center;font:700 14px Inter,sans-serif;color:#fff}
+@media(max-width:1000px){.ecog{grid-template-columns:1fr 1fr}.ecot.big{grid-row:span 1}.ecot.big,.ecot.wide{grid-column:span 2}}
+@media(max-width:600px){.ecog{grid-template-columns:1fr;grid-auto-rows:minmax(200px,auto)}.ecot.big,.ecot.wide{grid-column:auto}.ecot.big{min-height:320px}.e-shop .eorb{width:300px;height:300px;right:-90px;top:-90px}.e-shop .eorb.o2{width:190px;height:190px;right:-25px;top:-25px}.e-agent .bub{display:none}}
+@media(prefers-reduced-motion:reduce){.e-shop .eorb,.e-shop .eorb b,.coin3d,.rt .path,.e-agent .bub span{animation:none!important;opacity:1;transform:none}}
+
+/* shared sub-page pieces */
+.xhero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.xhero .xg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center}
+.xhero h1 em{font-family:Instrument Serif,serif;font-style:italic;font-weight:400;color:var(--gold)}
+.xnote{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:14px;border:1px solid var(--line2);background:var(--card);font-size:14px;color:var(--soft);margin-top:18px;max-width:62ch}
+.xnote b{color:var(--ink)}
+.xnote::before{content:"i";flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 13px Inter,sans-serif;background:var(--gold);color:#111}
+.xcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.xcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.xcard .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--k,#d0142f) 16%,transparent);color:var(--k,#d0142f);margin-bottom:6px}
+.xcard h3{font-size:20px}
+.xcard p{margin:0;color:var(--soft);font-size:15px}
+.xcard .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:99px;border:1px solid var(--line2);color:var(--slate)}
+.xcard .tag.live{color:#16a34a;border-color:#16a34a55}
+.xcard .tag.soon{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.xcard ul{margin:6px 0 0;padding-left:18px;color:var(--soft);font-size:14.5px}
+.xsteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:xs;list-style:none;padding:0;margin:0}
+.xsteps li{counter-increment:xs;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.xsteps li::before{content:"0" counter(xs);display:block;font:700 13px Inter,sans-serif;letter-spacing:.14em;color:var(--gold);margin-bottom:8px}
+.xsteps b{display:block;font:600 17px Bricolage Grotesque,sans-serif;margin-bottom:4px}
+.xsteps span{color:var(--soft);font-size:14.5px}
+.xrules{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;padding:0;margin:0;list-style:none}
+.xrules li{position:relative;padding-left:28px;color:var(--soft);font-size:15px}
+.xrules li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:5px;background:var(--red);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5 9.5 17 19 7' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.xform .xrow{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.xform .consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px;color:var(--soft)}
+.xform .consent input{margin-top:4px;width:18px;height:18px;accent-color:var(--red)}
+.xmsg{min-height:22px;margin:12px 0 0;font-size:14.5px}
+.xmsg.ok{color:#16a34a}.xmsg.bad{color:#ef4444}
+@media(max-width:900px){.xhero .xg{grid-template-columns:1fr}.xcards{grid-template-columns:1fr 1fr}.xsteps{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.xcards,.xsteps,.xrules,.xform .xrow{grid-template-columns:1fr}}
+
+/* EARN */
+.wallet{position:relative;border-radius:28px;padding:28px;color:#f5f1ec;background:radial-gradient(120% 90% at 100% 0,#d6ab5740,transparent 60%),linear-gradient(150deg,#1d1608,#0c0b0d 65%);border:1px solid #d6ab5755;box-shadow:0 40px 80px -40px #000,inset 0 1px 0 #ffffff14;overflow:hidden}
+.wallet .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.wallet small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#d6ab57}
+.wallet .bal{font:700 clamp(46px,6vw,64px)/1 Bricolage Grotesque,sans-serif;letter-spacing:-.04em;margin:10px 0 4px;color:#fff}
+.wallet .bal span{font-size:18px;color:#cfc8c2;font-weight:500;letter-spacing:0;margin-left:6px}
+.wallet .meter{height:10px;border-radius:99px;background:#ffffff14;overflow:hidden;margin:18px 0 8px}
+.wallet .meter i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#d6ab57,#fff0b8);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.wallet .row{display:flex;justify-content:space-between;font-size:13.5px;color:#cfc8c2;gap:10px;flex-wrap:wrap}
+.wallet .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.wallet .pilot{margin-top:16px;font-size:12.5px;color:#a8a0a8}
+.wallet .btn.ghost{background:#ffffff10;color:#fff;border-color:#ffffff26}
+.coinpop{position:fixed;z-index:120;pointer-events:none;font:800 22px Bricolage Grotesque,sans-serif;color:#f2cf72;text-shadow:0 2px 10px #000;animation:cpop 1.4s ease-out forwards}
+@keyframes cpop{0%{opacity:0;transform:translate(-50%,0) scale(.6)}15%{opacity:1;transform:translate(-50%,-10px) scale(1.1)}100%{opacity:0;transform:translate(-50%,-90px) scale(1)}}
+.wvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wv{position:relative;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);text-align:left;padding:0;cursor:pointer;color:var(--ink);font:inherit}
+.wv .th{position:relative;aspect-ratio:16/10;background:#000;overflow:hidden}
+.wv .th img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.wv:hover .th img{transform:scale(1.05)}
+.wv .th .pl{position:absolute;inset:0;display:grid;place-items:center}
+.wv .th .pl i{width:56px;height:56px;border-radius:50%;background:#000a;border:1px solid #ffffff40;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.wv .cb{position:absolute;top:10px;right:10px;font:700 13px Inter,sans-serif;padding:6px 10px;border-radius:99px;background:linear-gradient(180deg,#f2cf72,#c9952f);color:#3b2a08}
+.wv.done .cb{background:#16a34a;color:#fff}
+.wv .bd{padding:14px 16px}
+.wv .bd b{display:block;font:600 16px Bricolage Grotesque,sans-serif}
+.wv .bd small{color:var(--slate)}
+.wplayer{position:fixed;inset:0;z-index:95;display:none;place-items:center;background:#000d;backdrop-filter:blur(6px);padding:16px}
+.wplayer.on{display:grid}
+.wplayer .box{width:min(420px,100%);background:#0c0b0d;border:1px solid #2a262d;border-radius:22px;overflow:hidden;color:#f5f1ec}
+.wplayer video{display:block;width:100%;max-height:70vh;background:#000}
+.wplayer .pb{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.wplayer .prog{height:8px;border-radius:99px;background:#ffffff14;overflow:hidden}
+.wplayer .prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d6ab57,#fff0b8)}
+.wplayer .pr{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13.5px;color:#cfc8c2}
+.wplayer .wpx{background:#ffffff14;border:1px solid #ffffff26;color:#fff;border-radius:10px;min-height:38px;padding:0 14px;cursor:pointer;font:600 14px Inter,sans-serif}
+.waytbl{display:grid;gap:10px}
+.way{display:grid;grid-template-columns:52px 1fr auto auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.way .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--gold)}
+.way b{display:block;font:600 17px Bricolage Grotesque,sans-serif}
+.way small{color:var(--slate);font-size:13.5px}
+.way .amt{font:700 18px Bricolage Grotesque,sans-serif;color:var(--gold);white-space:nowrap}
+.way .st{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:99px;border:1px solid var(--line2);color:var(--slate);white-space:nowrap}
+.way .st.live{color:#16a34a;border-color:#16a34a55}
+@media(max-width:700px){.way{grid-template-columns:44px 1fr;row-gap:8px}.way .ic{width:44px;height:44px}.way .amt,.way .st{grid-column:2;justify-self:start}.wvg{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.wvg{grid-template-columns:1fr}}
+.rwds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rwd{border-radius:20px;padding:20px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.rwd b{font:700 26px Bricolage Grotesque,sans-serif;letter-spacing:-.03em}
+.rwd span{color:var(--soft);font-size:14.5px}
+.rwd small{color:var(--gold);font-weight:700;font-size:13px}
+@media(max-width:900px){.rwds{grid-template-columns:1fr 1fr}}
+.refbox{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.refbox code{flex:1 1 260px;font:500 14px ui-monospace,monospace;padding:14px 16px;border-radius:12px;border:1px dashed var(--line2);background:var(--bg2);color:var(--ink);overflow-wrap:anywhere}
+
+/* RIDER mock phone */
+.rphone{position:relative;width:min(300px,78vw);aspect-ratio:9/18.5;margin:0 auto;border-radius:44px;padding:12px;background:linear-gradient(160deg,#2a262d,#0c0b0d);box-shadow:0 50px 90px -40px #000,inset 0 0 0 2px #3a353e}
+.rphone .scr{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:#131216}
+.rphone svg{position:absolute;inset:0;width:100%;height:100%}
+.rphone .rcard{position:absolute;left:10px;right:10px;bottom:10px;border-radius:20px;padding:14px;background:#0c0b0dee;border:1px solid #ffffff1a;color:#f5f1ec;backdrop-filter:blur(8px)}
+.rphone .rcard small{color:#f97316;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px}
+.rphone .rcard b{display:block;font:600 16px Bricolage Grotesque,sans-serif;margin:2px 0}
+.rphone .rcard .bar2{height:6px;border-radius:9px;background:#ffffff14;overflow:hidden;margin-top:10px}
+.rphone .rcard .bar2 i{display:block;height:100%;width:60%;background:#f97316;animation:rbar 6s ease-in-out infinite}
+@keyframes rbar{0%{width:8%}100%{width:100%}}
+.rphone .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:99px;background:#000;z-index:2}
+
+/* AGENT */
+.agfab{position:fixed;right:22px;bottom:92px;z-index:31;display:flex;align-items:center;gap:10px;padding:0 18px 0 6px;height:52px;border-radius:99px;border:1px solid #ffffff22;cursor:pointer;color:#fff;font:600 14.5px Inter,sans-serif;background:linear-gradient(135deg,#d0142f,#7e0b1f 60%,#3a0a14);box-shadow:0 18px 40px -12px #d0142fa0,inset 0 1px 0 #ffffff33;transition:transform .25s}
+.agfab:hover{transform:translateY(-2px)}
+.agfab .agav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#0c0b0d;border:1px solid #d6ab5766;position:relative}
+.agfab .agav::after{content:"";position:absolute;right:1px;bottom:1px;width:10px;height:10px;border-radius:50%;background:#22c55e;border:2px solid #0c0b0d}
+.agfab .lb{white-space:nowrap}
+.agfab.min .lb{display:none}.agfab.min{padding:0 6px}
+.agent{position:fixed;right:18px;bottom:18px;z-index:96;width:min(400px,calc(100vw - 24px));height:min(640px,calc(100dvh - 36px));display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:var(--bg);border:1px solid var(--line2);box-shadow:0 40px 100px -30px #000;transform-origin:bottom right;transform:scale(.9) translateY(20px);opacity:0;visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility .3s}
+.agent.on{transform:none;opacity:1;visibility:visible}
+.agent .ah{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:linear-gradient(135deg,#1a0609,#0b0b0c 70%);color:#f5f1ec;border-bottom:1px solid #2a262d}
+.agent .ah .agav{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:#0c0b0d;border:1px solid #d6ab5766;flex:none}
+.agent .ah b{display:block;font:700 16px Bricolage Grotesque,sans-serif}
+.agent .ah small{display:block;font-size:12px;color:#a8a0a8}
+.agent .ah .x{margin-left:auto;background:#ffffff10;border:1px solid #ffffff22;color:#fff;width:38px;height:38px;border-radius:12px;cursor:pointer;font-size:20px;line-height:1}
+.agent .am{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.agent .msg{max-width:88%;padding:11px 14px;border-radius:18px;font-size:14.5px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere}
+.agent .msg.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px;color:var(--ink)}
+.agent .msg.me{align-self:flex-end;background:linear-gradient(180deg,#e21c38,#b80f27);color:#fff;border-bottom-right-radius:6px}
+.agent .msg .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;white-space:normal}
+.agent .msg .acts a,.agent .msg .acts button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.agent .msg .acts .wa{background:#1fa855;border-color:#1fa855;color:#fff}
+.agent .msg .acts .pri{background:var(--red);border-color:var(--red);color:#fff}
+.agent .agpc{display:grid;grid-template-columns:1fr auto;gap:2px 10px;margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--bg2);border:1px solid var(--line)}
+.agent .agpc b{font-size:14px}.agent .agpc small{color:var(--slate);font-size:12.5px}.agent .agpc em{font-style:normal;font-weight:700;color:var(--gold);font-size:13px;grid-row:span 2;align-self:center}
+.agent .typing{display:inline-flex;gap:4px;padding:14px}
+.agent .typing i{width:7px;height:7px;border-radius:50%;background:var(--slate);animation:tdot 1s infinite}
+.agent .typing i:nth-child(2){animation-delay:.15s}.agent .typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.agent .aq{display:flex;gap:6px;overflow-x:auto;padding:0 14px 10px;scrollbar-width:none}
+.agent .aq button{flex:none;min-height:34px;padding:0 12px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font:500 13px Inter,sans-serif;cursor:pointer}
+.agent .aq button:hover{border-color:var(--gold)}
+.agent form{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--line);background:var(--bg2)}
+.agent form input{flex:1;min-height:46px;border-radius:14px;border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:0 14px;font:15px Inter,sans-serif}
+.agent form input:focus{outline:none;border-color:var(--gold)}
+.agent form button{width:46px;height:46px;border-radius:14px;border:0;background:linear-gradient(180deg,#e21c38,#b80f27);color:#fff;cursor:pointer;display:grid;place-items:center}
+.agent .af{padding:0 14px 10px;font-size:11.5px;color:var(--slate);background:var(--bg2);margin:0}
+@media(max-width:600px){.agfab{bottom:88px;right:16px}.agfab .lb{display:none}.agfab{padding:0 6px}.agent{right:0;bottom:0;width:100vw;height:100dvh;border-radius:0}}
+/* CONSULT liaison avatar */
+.liaison{position:relative;display:grid;place-items:center;gap:18px;padding:20px}
+.lsc{position:relative;width:min(320px,70vw);aspect-ratio:1;perspective:900px;display:grid;place-items:center}
+.lsc .lring{position:absolute;inset:0;border-radius:50%;border:1.5px solid #ec489955;transform-style:preserve-3d}
+.lsc .r1{animation:rg1 9s linear infinite}.lsc .r2{inset:8%;border-color:#d6ab5766;animation:rg2 12s linear infinite}.lsc .r3{inset:16%;border-color:#d0142f66;animation:rg3 7s linear infinite}
+@keyframes rg1{from{transform:rotateX(70deg) rotateZ(0)}to{transform:rotateX(70deg) rotateZ(360deg)}}
+@keyframes rg2{from{transform:rotateY(65deg) rotateZ(0)}to{transform:rotateY(65deg) rotateZ(360deg)}}
+@keyframes rg3{from{transform:rotateX(-55deg) rotateY(25deg) rotateZ(0)}to{transform:rotateX(-55deg) rotateY(25deg) rotateZ(-360deg)}}
+.head3{position:relative;width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8aa0,#d0142f 40%,#5a0716 80%);box-shadow:0 0 60px #d0142f88,inset -18px -22px 40px #00000088,inset 10px 12px 30px #ffffff30;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.head3 .eye{position:absolute;top:40%;width:12%;height:16%;border-radius:50%;background:#fff;box-shadow:0 0 14px #fff;animation:blink 5s infinite}
+.head3 .e1{left:30%}.head3 .e2{right:30%}
+.head3 .mouth{position:absolute;left:50%;bottom:24%;width:26%;height:7%;transform:translateX(-50%);border-radius:0 0 20px 20px;background:#ffffffcc;animation:talk 1.6s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes talk{50%{height:3%}}
+.lcap{max-width:360px;text-align:center;padding:16px 18px;border-radius:18px;border:1px solid var(--line2);background:var(--card)}
+.lcap small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ec4899}
+.lcap b{display:block;font:600 18px Bricolage Grotesque,sans-serif;margin:2px 0 4px}
+.lcap span{font-size:14px;color:var(--soft)}
+.shield{display:grid;place-items:center}.shield svg{width:min(240px,55vw);filter:drop-shadow(0 30px 50px #d0142f55);animation:bob 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.lsc .lring,.head3,.head3 *,.shield svg{animation:none!important}}
+.e-consult{--k:#06b6d4}
+.ecot.full{grid-column:1/-1;min-height:220px}
+@media(max-width:600px){.ecot.full{grid-column:auto}.e-consult .art{display:none!important}}
+.e-consult h3,.e-consult p{max-width:62%}
+@media(max-width:600px){.e-consult h3,.e-consult p{max-width:none}}
+/* v17 fixes */
+.hero h1{font-size:clamp(38px,4.6vw,62px)}
+@media(max-width:600px){.hero .eco-pills{order:3;margin-top:4px}}
+.ecot{padding-top:60px}
+.ecot .eno{white-space:nowrap}
+.ecot h3,.ecot p,.ecot .go,.ecot .chips{position:relative;z-index:1}
+.ecot h3,.ecot p{text-shadow:0 2px 18px #000a}
+.e-shop .eorb{width:340px;height:340px;right:-150px;top:-30px;opacity:.85}
+.e-shop .eorb.o2{width:200px;height:200px;right:-40px;top:70px}
+.ecot.big h3,.ecot.big p{max-width:62%}
+.e-learn .gl{color:#3b82f61f}
+.e-work .gl{top:auto;bottom:22px;right:22px}
+@media(max-width:600px){.ecot.big h3,.ecot.big p{max-width:none}.e-shop .eorb{right:-160px;top:-40px}.e-shop .eorb.o2{right:-90px;top:20px}}
+@media(max-width:600px){.e-shop .art,.e-work .gl,.e-learn .gl{display:none}.e-earn .coin3d{--cs:60px;top:18px;right:18px}}
 </style>
 </head>
 <body>
@@ -1549,11 +1782,11 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <a href="#home" data-nav="home">Home</a>
       <a href="#shop" data-nav="shop">Shop</a>
       <a href="#deals" data-nav="deals">Deals</a>
+      <a href="#courses" data-nav="courses">Learn</a>
       <a href="#studio" data-nav="studio">Studio</a>
-      <a href="#courses" data-nav="courses">Courses</a>
-      <a href="#how" data-nav="how">How it works</a>
-      <a href="#reviews" data-nav="reviews">Reviews</a>
-      <a href="#contact" data-nav="contact">Contact</a>
+      <a href="#consult" data-nav="consult">e-Consult</a>
+      <a href="#earn" data-nav="earn">Earn</a>
+      <a href="#work" data-nav="work">Work</a>
     </nav>
     <div class="thwrap"><button class="thbtn" type="button" id="thBtn" aria-haspopup="true" aria-expanded="false" aria-controls="thMenu" aria-label="Change theme"></button><div class="thmenu" id="thMenu" role="menu" aria-label="Theme"><button type="button" role="menuitemradio" data-th="auto" aria-checked="false"><span><b style="font-weight:600">Auto</b><small>Match my device</small></span></button><button type="button" role="menuitemradio" data-th="light" aria-checked="false"><span><b style="font-weight:600">Light</b><small>Bright and clean</small></span></button><button type="button" role="menuitemradio" data-th="dark" aria-checked="false"><span><b style="font-weight:600">Dark</b><small>Black, red and gold</small></span></button></div></div>
     <button class="acctbtn" type="button" id="acctBtn" aria-label="Sign in or register"><svg width="22" height="22" aria-hidden="true"><use href="#user"/></svg></button>
@@ -1564,7 +1797,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
 <div class="drawer" id="drawer"><nav aria-label="Menu">
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Earn coins</a><a href="#work">Work with us</a><a href="#rider">Rider app (soon)</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -1574,9 +1807,10 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
   <div class="band heroband" style="padding-block:0"><div class="hwm" id="hwm" aria-hidden="true"></div>
     <div class="wrap hero">
       <div class="copy">
-        <h1>Everything digital. <em class="shine">Paid in rupees.</em></h1>
-        <p class="lead">Game top-ups, streaming, AI and creative tools, set up on your own account in about 20 minutes.</p>
-        <p class="np" lang="ne">eSewa र Khalti बाट भुक्तानी, २४ घण्टा सेवा</p>
+        <h1>Nepal's digital home. <em class="shine">Shop, learn, build, earn.</em></h1>
+        <p class="lead">Subscriptions and game top-ups paid in rupees, live courses, websites and automation, creator work and coins for every visit. One trusted brand, open 24 hours.</p>
+        <p class="np" lang="ne">किन्नुस्, सिक्नुस्, बनाउनुस्, कमाउनुस्। eSewa र Khalti बाट भुक्तानी।</p>
+        <nav class="eco-pills" aria-label="Explore DIGITAL NEPAL"><a href="#shop" style="--k:#d0142f"><i></i>Shop</a><a href="#courses" style="--k:#3b82f6"><i></i>Learn</a><a href="#studio" style="--k:#a855f7"><i></i>Build</a><a href="#consult" style="--k:#06b6d4"><i></i>e-Consult</a><a href="#earn" style="--k:#d6ab57"><i></i>Earn coins</a><a href="#work" style="--k:#10b981"><i></i>Work</a><a href="#rider" style="--k:#f97316"><i></i>Rider <small>Soon</small></a></nav>
         <div class="searchwrap">
           <div class="search" id="combo">
             <svg width="20" height="20" aria-hidden="true"><use href="#srch"/></svg>
@@ -1587,7 +1821,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
         </div>
         <div class="cta">
           <a class="btn" href="#shop">Shop all products <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a>
-          <a class="btn ghost" data-wa href="#"><svg width="18" height="18" style="color:#25c062" aria-hidden="true"><use href="#wa"/></svg>Chat with us</a>
+          <button class="btn ghost" type="button" data-agent-open><img src="logo-icon.png" alt="" width="20" height="20" style="border-radius:6px">Ask DN Agent</button>
         </div>
         <div class="trust">
           <div><b>24/7</b><span>Open every day</span></div>
@@ -1603,6 +1837,35 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     </div>
   </div>
   <div class="marquee" aria-label="Popular services"><div class="track" id="mq"></div><div class="track rev" id="mq2"></div></div>
+  <div class="band eco" id="eco"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Seven ways to grow.</em></h2><p class="lead" style="margin:0">Shop the world's digital services in rupees, learn a new skill, get your business online, hand us the busywork, work with us and earn coins along the way.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
+    <div class="ecog" id="ecog">
+      <a class="ecot big e-shop" href="#shop"><span class="eno">01 · SHOP</span>
+        <div class="art" aria-hidden="true"><div class="eorb"><b style="left:50%;top:-27px;background:#e50914">N</b><b style="left:-27px;top:50%;background:#10a37f">✦</b><b style="right:-27px;top:50%;background:#1db954">S</b><b style="left:50%;bottom:-27px;background:#7d2ae8">C</b></div><div class="eorb o2"><b style="left:20px;top:20px;background:#d97757">✳</b><b style="right:20px;bottom:20px;background:#f2a900">UC</b></div></div>
+        <h3>Everything digital. <em>Paid in rupees.</em></h3><p>Streaming, AI tools, creative software and game top-ups, set up on your own account in about 20 minutes. Pay with eSewa or Khalti.</p>
+        <div class="chips"><span>AI tools</span><span>Streaming</span><span>Game top-ups</span><span>Design</span></div>
+        <span class="go">Shop all products <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot e-learn" href="#courses"><span class="eno">02 · LEARN</span><div class="gl" aria-hidden="true">IELTS<br>N5<br>Biz</div>
+        <h3>Learn <em>live.</em></h3><p>IELTS, languages, entrepreneurship, communication and psychology.</p><span class="go">See programmes <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot e-build" href="#studio"><span class="eno">03 · BUILD</span><div class="gl" aria-hidden="true">&lt;site&gt;
+  &lt;app/&gt;
+&lt;/site&gt;</div>
+        <h3>Build <em>online.</em></h3><p>Websites, apps, dashboards and video ads for your business.</p><span class="go">Open the studio <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot e-earn" href="#earn"><span class="eno">04 · EARN</span><div class="coin3d" aria-hidden="true"><i>DN</i><i>DN</i></div>
+        <h3>Hernus, <em>coin kamaunus.</em></h3><p>Watch, check in and invite friends to collect DN Coins.</p><span class="go">Start earning <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot e-work" href="#work"><span class="eno">05 · WORK</span><div class="gl" aria-hidden="true"><b style="background:#10b981">✎</b><b style="background:#0ea5e9">▶</b><b style="background:#8b5cf6">&lt;/&gt;</b></div>
+        <h3>Create and <em>freelance.</em></h3><p>Join our creator and freelancer pool. Paid work, never a joining fee.</p><span class="go">Apply now <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot wide e-ride" href="#rider"><span class="eno">06 · RIDE</span><span class="soon">Coming soon</span>
+        <svg class="rt" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="road" d="M30 170 C 90 160, 80 90, 150 90 S 230 30, 280 40"/><path class="path" d="M30 170 C 90 160, 80 90, 150 90 S 230 30, 280 40"/><circle r="7" fill="#f97316"><animateMotion dur="5s" repeatCount="indefinite" path="M30 170 C 90 160, 80 90, 150 90 S 230 30, 280 40"/></circle><circle cx="280" cy="40" r="10" fill="none" stroke="#fff" stroke-width="2"/></svg>
+        <h3>Rider app, <em>for your business.</em></h3><p>A ready-made ride and delivery app package: customer app, rider app and admin dashboard. Join the waitlist.</p><span class="go">Join the waitlist <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <a class="ecot wide e-consult" href="#consult"><span class="eno">07 · CONSULT</span>
+        <div class="art" aria-hidden="true" style="display:grid;place-items:center end;padding-right:24px"><div class="lsc" style="width:150px"><div class="lring r1"></div><div class="lring r2"></div><div class="head3"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div></div></div>
+        <h3>e-Consult: <em>you upload, we automate.</em></h3><p>Spreadsheets, records, invoices and reports turned into automatic systems. A small fixed fee per service.</p><span class="go">Send a brief <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
+      <button class="ecot full e-agent" type="button" data-agent-open><span class="eno">08 · ASK</span>
+        <div class="bub" aria-hidden="true"><span class="me">Canva Pro kati ho?</span><span>Canva Pro is on our shop. Here's the price and an order button.</span><span class="me">Open it</span></div>
+        <h3>Digital Nepal <em>Agent.</em></h3><p>Ask about any product, price, course or payment. It answers from this site and can open pages or start a WhatsApp order.</p><span class="go">Ask a question <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></button>
+    </div>
+  </div></div>
 
   <div class="story" id="story" aria-label="What the DIGITAL NEPAL mark means">
     <div class="pin">
@@ -1674,7 +1937,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
       <div class="dmock" data-dmock aria-hidden="true"></div>
     </a>
     <a class="crsban" href="#courses">
-      <div><p class="eyebrow">New · DIGITAL NEPAL Courses</p><h2>Pass the test. <em>Start your next chapter.</em></h2><p class="lead" style="margin:0">Live online classes for IELTS, PTE, Japanese, Korean, German, spoken English and cadet entrance. Small batches, weekly practice tests, paid in rupees.</p><span class="btn">See all courses <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
+      <div><p class="eyebrow">New · DIGITAL NEPAL Courses</p><h2>Pass the test. <em>Start your next chapter.</em></h2><p class="lead" style="margin:0">Live online classes for IELTS, PTE, languages, cadet entrance, and new programmes in entrepreneurship, communication and behavioural psychology. Small batches, weekly practice tests, paid in rupees.</p><span class="btn">See all courses <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></div>
       <div class="hcrsg" id="homeCrs"></div>
     </a>
     <a class="crban" href="#creators">
@@ -2036,7 +2299,7 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     <div class="board" aria-hidden="true"><div class="bd3"><span class="gl g1">あ</span><span class="gl g2">한</span><span class="gl g3">IELTS</span><span class="gl g4">Ä</span><span class="gl g5">PTE</span><span class="gl g6">★</span><span class="gl g7">N5</span><span class="gl g8">Band 7</span><div class="paper"><b>Weekly mock test</b><i></i><i></i><i style="width:60%"></i><span class="score">7.0</span></div></div></div>
   </div></div></div>
   <div class="band" id="crs-list" style="padding-top:28px"><div class="wrap">
-    <div class="seg cseg" role="group" aria-label="Filter courses"><button type="button" data-cf="all" aria-pressed="true">All</button><button type="button" data-cf="test" aria-pressed="false">English tests</button><button type="button" data-cf="lang" aria-pressed="false">Languages</button><button type="button" data-cf="career" aria-pressed="false">Careers</button></div>
+    <div class="seg cseg" role="group" aria-label="Filter courses"><button type="button" data-cf="all" aria-pressed="true">All</button><button type="button" data-cf="test" aria-pressed="false">English tests</button><button type="button" data-cf="lang" aria-pressed="false">Languages</button><button type="button" data-cf="career" aria-pressed="false">Careers</button><button type="button" data-cf="biz" aria-pressed="false">Business and mind</button></div>
     <div class="crsgrid" id="crsGrid"></div>
   </div></div>
   <div class="band"><div class="wrap"><div class="head"><div><p class="eyebrow">Distance learning packages</p><h2>Learn from <em>anywhere.</em></h2><p class="lead" style="margin:0">Self-paced, live online, or live with 1-to-1 coaching. Available for every course.</p></div></div><div id="crsDist"></div></div></div>
@@ -2118,6 +2381,225 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
     </div>
   </div></div>
 </section>
+<section class="page" data-page="earn">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Earn coins</span></div>
+      <p class="eyebrow">DN Coins · Pilot</p>
+      <h1 class="ptitle" style="max-width:14ch">Hernus, <em>coin kamaunus.</em></h1>
+      <p class="np" lang="ne" style="color:var(--slate);font-size:18px;margin:-2px 0 14px">हेर्नुस्, सिक्नुस्, कोइन कमाउनुस्</p>
+      <p class="lead">Collect DN Coins for the time you spend with us: watch our short videos to the end, check in each day and invite friends. Coins will turn into discounts on your orders.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#earn" data-tgo="wv-sec">Watch and earn <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#earn" data-tgo="coin-rules">How coins work</a></div>
+      <p class="xnote"><span><b>This is a pilot.</b> Coins you earn now are saved in this browser only. Spending coins opens with member accounts, and we will publish the final rates before then. Coins have no cash value.</span></p>
+    </div>
+    <div class="wallet" id="cwal" aria-live="polite"></div>
+  </div></div></div>
+  <div class="band" id="wv-sec"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Hernus · Watch</p><h2>Watch to the end, <em>earn coins.</em></h2><p class="lead" style="margin:0" id="wvLead"></p></div></div>
+    <div class="wvg" id="wvg"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Ways to earn</p><h2>More ways to <em>collect coins.</em></h2><p class="lead" style="margin:0">Some work on this device today. The rest are added by us from real orders once member accounts launch.</p></div></div>
+    <div class="waytbl" id="ways"></div>
+    <div class="formcard" style="margin-top:18px"><h3>Your invite link</h3><p class="muted small" style="margin:6px 0 0">Share it with friends. When a friend's first order is delivered, we note your code on that order. Invite coins are added when accounts launch.</p>
+      <div class="refbox"><code id="refLink"></code><button class="btn sm" type="button" id="refCopy">Copy link</button><a class="btn wa sm" id="refWa" href="#" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Share on WhatsApp</a></div></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Planned rewards · Draft</p><h2>What coins <em>will unlock.</em></h2><p class="lead" style="margin:0">A preview of the rewards we plan. Rates may change before launch.</p></div></div>
+    <div class="rwds" id="rwds"></div>
+  </div></div>
+  <div class="band alt" id="coin-rules"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Fair play</p><h2>Simple rules, <em>no tricks.</em></h2></div></div>
+    <ul class="xrules">
+      <li>Coins are a loyalty reward. They have no cash value and can't be sold, swapped or withdrawn.</li>
+      <li>You never pay to earn coins, and we never ask for your password or OTP.</li>
+      <li>One person, one account. Coins from bots, fake accounts or skipped videos are removed.</li>
+      <li>Watching coins count only when a video plays to the end, once per video each day, up to a daily limit.</li>
+      <li>Invite and order coins come from real, delivered orders checked by us.</li>
+      <li>We will publish the final rates and expiry rules before coins can be spent, and give 30 days' notice of any later change.</li>
+    </ul>
+  </div></div>
+  <div class="wplayer" id="wplayer" role="dialog" aria-modal="true" aria-label="Watch and earn"><div class="box"><video id="wpv" playsinline preload="metadata"></video><div class="pb"><b id="wpT"></b><div class="prog"><i id="wpP"></i></div><div class="pr"><span id="wpS">Watch to the end to earn coins</span><button class="wpx" type="button" id="wpX">Close</button></div></div></div></div>
+</section>
+
+<section class="page" data-page="work">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Work with us</span></div>
+      <p class="eyebrow">DIGITAL NEPAL Creators and Freelancers</p>
+      <h1 class="ptitle" style="max-width:15ch">Create. Freelance. <em>Earn from your skills.</em></h1>
+      <p class="lead">We are building a pool of Nepali creators, editors, designers, developers and tutors. Join it to be first in line when we hire, when client projects come in, and when paid tasks open.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#work" data-tgo="wk-apply">Apply now <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#work" data-tgo="wk-roles">See the roles</a></div>
+      <p class="xnote"><span><b>We never charge a joining fee.</b> Every paid task and project is paid in rupees to your eSewa or Khalti. Anyone asking you to pay to work for DIGITAL NEPAL is not us.</span></p>
+    </div>
+    <div class="xcards" style="grid-template-columns:1fr;gap:12px">
+      <div class="xcard" style="--k:#10b981"><span class="tag">Track 1</span><h3>We hire</h3><p>Part-time and project roles in content, design, video, tech, teaching and support.</p></div>
+      <div class="xcard" style="--k:#0ea5e9"><span class="tag">Track 2</span><h3>You freelance</h3><p>We pass you studio and video-ad projects that match your skills. You keep most of the fee.</p></div>
+      <div class="xcard" style="--k:#d6ab57"><span class="tag soon">Track 3 · Opening soon</span><h3>Need money? Complete tasks</h3><p>Short, real tasks like subtitles, translation and app testing, paid per approved task.</p></div>
+    </div>
+  </div></div></div>
+  <div class="band" id="wk-roles"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Roles we hire for</p><h2>Find your <em>place.</em></h2><p class="lead" style="margin:0" id="wkLead"></p></div></div>
+    <div class="xcards" id="wkRoles"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Earn with tasks · Opening soon</p><h2>Small tasks, <em>real pay.</em></h2><p class="lead" style="margin:0">Honest work only. We will never pay for fake reviews, fake followers, likes or views.</p></div></div>
+    <div class="xcards" id="wkTasks"></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2>From application <em>to first payment.</em></h2></div></div>
+    <ol class="xsteps"><li><b>Apply</b><span>Tell us your skills and send a few samples. Two minutes.</span></li><li><b>Skill check</b><span>A short chat or a small test so we match you well.</span></li><li><b>Paid trial</b><span>Your first real task, paid at the agreed rate.</span></li><li><b>Regular work</b><span>More projects as they come, paid to eSewa or Khalti.</span></li></ol>
+  </div></div>
+  <div class="band alt" id="wk-apply"><div class="wrap two">
+    <div><p class="eyebrow">Apply</p><h2>Join the <em>talent pool.</em></h2><p class="lead">We save your application and reply on WhatsApp when there's a match. Nothing to pay, ever.</p><p class="muted small">We use your details only to contact you about work with DIGITAL NEPAL, and delete them if you ask.</p></div>
+    <form class="formcard xform" id="wkForm" novalidate>
+      <div class="field"><select id="wkTrack"><option value="hire">Track 1: I want a role with you</option><option value="freelance">Track 2: Send me freelance projects</option><option value="tasks">Track 3: I want paid tasks</option></select><label for="wkTrack" class="up">What are you looking for?</label></div>
+      <div class="field"><select id="wkRole"></select><label for="wkRole" class="up">Main skill</label></div>
+      <div class="xrow"><div class="field"><input id="wkName" placeholder=" " maxlength="60" autocomplete="name" required><label for="wkName">Full name</label></div><div class="field"><input id="wkPhone" type="tel" inputmode="tel" placeholder=" " maxlength="16" autocomplete="tel" required><label for="wkPhone">WhatsApp number</label></div></div>
+      <div class="xrow"><div class="field"><input id="wkEmail" type="email" placeholder=" " maxlength="80" autocomplete="email"><label for="wkEmail">Email (optional)</label></div><div class="field"><input id="wkCity" placeholder=" " maxlength="40" autocomplete="address-level2"><label for="wkCity">City</label></div></div>
+      <div class="field"><input id="wkLink" type="url" placeholder=" " maxlength="200"><label for="wkLink">Portfolio, TikTok, GitHub or Drive link</label></div>
+      <div class="field"><select id="wkHours"><option>Up to 10 hours a week</option><option>10 to 20 hours a week</option><option>20+ hours a week</option><option>Full time</option></select><label for="wkHours" class="up">Time you can give</label></div>
+      <div class="field"><textarea id="wkNote" placeholder=" " maxlength="500" style="min-height:90px"></textarea><label for="wkNote">Tell us about your experience</label></div>
+      <input id="wkHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <label class="consent"><input type="checkbox" id="wkOk"><span>I agree that DIGITAL NEPAL can contact me on WhatsApp or email about work.</span></label>
+      <button class="btn" type="submit" style="width:100%;margin-top:14px">Send application <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button>
+      <p class="xmsg" id="wkMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="rider">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Rider app</span></div>
+      <p class="eyebrow"><i class="livedot"></i>Coming soon · DIGITAL NEPAL Rider</p>
+      <h1 class="ptitle" style="max-width:14ch">Your own rider app. <em>Ready to launch.</em></h1>
+      <p class="lead">A ready-made ride and delivery app package for Nepali businesses: a customer app, a rider app and an admin dashboard, under your own brand. It is in development now.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#rider" data-tgo="rd-join">Join the waitlist <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#rider" data-tgo="rd-apps">What's inside</a></div>
+      <p class="xnote"><span><b>Not live yet.</b> Features below are planned. Waitlist members hear about the launch, pricing and demo first.</span></p>
+    </div>
+    <div class="rphone" aria-hidden="true"><span class="notch"></span><div class="scr">
+      <svg viewBox="0 0 200 400" preserveAspectRatio="xMidYMid slice"><defs><pattern id="rgrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff0d"/></pattern></defs><rect width="200" height="400" fill="url(#rgrid)"/>
+        <path d="M-10 120 L210 90 M-10 220 L210 250 M60 -10 L80 410 M150 -10 L130 410" stroke="#ffffff14" stroke-width="12"/>
+        <path d="M40 300 C 70 260, 60 200, 100 180 S 150 120, 160 70" fill="none" stroke="#f9731655" stroke-width="10" stroke-linecap="round"/>
+        <path d="M40 300 C 70 260, 60 200, 100 180 S 150 120, 160 70" fill="none" stroke="#f97316" stroke-width="3" stroke-dasharray="5 6" class="rdash"/>
+        <circle cx="160" cy="70" r="9" fill="#fff"/><circle cx="160" cy="70" r="4" fill="#d0142f"/>
+        <g><circle r="9" fill="#f97316" stroke="#fff" stroke-width="2"><animateMotion dur="6s" repeatCount="indefinite" path="M40 300 C 70 260, 60 200, 100 180 S 150 120, 160 70"/></circle></g></svg>
+      <div class="rcard"><small>Sample screen</small><b>Rider is on the way</b><span style="font-size:12.5px;color:#a8a0a8">Live tracking · Cash, eSewa or Khalti</span><div class="bar2"><i></i></div></div>
+    </div></div>
+  </div></div></div>
+  <div class="band" id="rd-apps"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Planned package</p><h2>Three apps, <em>one system.</em></h2></div></div>
+    <div class="xcards">
+      <div class="xcard" style="--k:#f97316"><span class="tag soon">Planned</span><h3>Customer app</h3><ul><li>Book a ride or a delivery</li><li>Live rider tracking on a map</li><li>Pay by cash, eSewa or Khalti</li><li>Order history and ratings</li></ul></div>
+      <div class="xcard" style="--k:#d0142f"><span class="tag soon">Planned</span><h3>Rider app</h3><ul><li>Accept or decline jobs</li><li>Turn-by-turn route to pickup and drop</li><li>Daily earnings summary</li><li>Proof of delivery photo</li></ul></div>
+      <div class="xcard" style="--k:#d6ab57"><span class="tag soon">Planned</span><h3>Admin dashboard</h3><ul><li>Live map of riders and orders</li><li>Prices, zones and rider payouts</li><li>Reports in Google Sheets</li><li>Your brand, logo and colours</li></ul></div>
+    </div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Who it's for</p><h2>Built for <em>local businesses.</em></h2></div></div>
+    <div class="xcards">
+      <div class="xcard" style="--k:#10b981"><h3>Restaurants and cloud kitchens</h3><p>Run your own delivery without a marketplace commission on every order.</p></div>
+      <div class="xcard" style="--k:#3b82f6"><h3>Couriers, pharmacies and grocers</h3><p>Parcels, medicine and grocery runs with tracking your customers can see.</p></div>
+      <div class="xcard" style="--k:#a855f7"><h3>Ride and taxi operators</h3><p>Passenger services need the right government approvals in Nepal. We build the app; the licence stays with you.</p></div>
+    </div>
+  </div></div>
+  <div class="band" id="rd-join"><div class="wrap two">
+    <div><p class="eyebrow">Waitlist</p><h2>Be first <em>to launch.</em></h2><p class="lead">Tell us about your business. We'll share the demo, launch pricing and timeline with the waitlist first.</p></div>
+    <form class="formcard xform" id="rdForm" novalidate>
+      <div class="field"><select id="rdType"><option value="business">A business that wants its own rider app</option><option value="rider">A rider looking for work</option><option value="customer">A customer, just curious</option></select><label for="rdType" class="up">I am</label></div>
+      <div class="xrow"><div class="field"><input id="rdName" placeholder=" " maxlength="60" autocomplete="name" required><label for="rdName">Your name</label></div><div class="field"><input id="rdPhone" type="tel" inputmode="tel" placeholder=" " maxlength="16" autocomplete="tel" required><label for="rdPhone">WhatsApp number</label></div></div>
+      <div class="xrow"><div class="field"><input id="rdBiz" placeholder=" " maxlength="60"><label for="rdBiz">Business name (optional)</label></div><div class="field"><input id="rdCity" placeholder=" " maxlength="40"><label for="rdCity">City</label></div></div>
+      <div class="field"><textarea id="rdNote" placeholder=" " maxlength="400" style="min-height:80px"></textarea><label for="rdNote">What would you use it for?</label></div>
+      <input id="rdHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn" type="submit" style="width:100%;margin-top:14px">Join the waitlist <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button>
+      <p class="xmsg" id="rdMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+<section class="page" data-page="consult">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>e-Consultancy</span></div>
+      <p class="eyebrow">DIGITAL NEPAL e-Consult</p>
+      <h1 class="ptitle" style="max-width:15ch">You upload. We automate. <em>You pay for the service only.</em></h1>
+      <p class="lead">Send us the work that eats your time: messy spreadsheets, paper records, invoices, reports, social pages. We turn it into a clean, automatic system for a small fixed fee, agreed before we start.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#consult" data-tgo="cs-brief">Send your brief <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#consult" data-tgo="cs-svc">See services</a></div>
+      <div class="hstats" style="margin-top:26px"><div><b>No retainer</b><small>Pay per service</small></div><div><b>Fixed quote</b><small>Before any work</small></div><div><b>Online</b><small>Anywhere in Nepal</small></div></div>
+    </div>
+    <div class="liaison" aria-hidden="true">
+      <div class="lsc"><div class="lring r1"></div><div class="lring r2"></div><div class="lring r3"></div><div class="head3"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div></div>
+      <div class="lcap"><small>Coming next</small><b>Your AI 3D liaison</b><span>A 3D assistant that greets you, reads your brief and keeps you updated. Today, a real person on our team does this.</span></div>
+    </div>
+  </div></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2>Four steps, <em>one small fee.</em></h2></div></div>
+    <ol class="xsteps"><li><b>Upload</b><span>Share your files by Drive link, WhatsApp or email, with a short note on what you need.</span></li><li><b>Fixed quote</b><span>We review it and send a fixed price and delivery date. Nothing to pay yet.</span></li><li><b>We automate</b><span>We clean, build and test the system, then show you the result.</span></li><li><b>Pay for the service</b><span>You pay only the agreed fee, by eSewa or Khalti. No subscription, no hidden costs.</span></li></ol>
+  </div></div>
+  <div class="band alt" id="cs-svc"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Services</p><h2>What we can <em>take off your plate.</em></h2><p class="lead" style="margin:0">Every service is quoted at a nominal fixed fee based on the size of the job.</p></div></div>
+    <div class="xcards" id="csSvc"></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Roadmap</p><h2>From people today <em>to an AI liaison tomorrow.</em></h2></div></div>
+    <div class="xcards">
+      <div class="xcard" style="--k:#16a34a"><span class="tag live">Now</span><h3>Real consultants</h3><p>A person reads every brief, quotes and delivers. The Digital Nepal Agent answers quick questions any time.</p></div>
+      <div class="xcard" style="--k:#d6ab57"><span class="tag soon">Next</span><h3>Secure upload portal</h3><p>Sign in, upload files privately, approve quotes and download results in one place.</p></div>
+      <div class="xcard" style="--k:#ec4899"><span class="tag soon">Planned</span><h3>AI 3D liaison</h3><p>A 3D assistant that talks you through your brief, explains the quote and gives live progress updates, with our team behind it.</p></div>
+    </div>
+  </div></div>
+  <div class="band alt" id="cs-brief"><div class="wrap two">
+    <div><p class="eyebrow">Send your brief</p><h2>Tell us what <em>to automate.</em></h2><p class="lead">We reply on WhatsApp with a fixed quote, usually within one working day.</p>
+      <p class="xnote"><span><b>Keep files private.</b> Share a Google Drive link set to "anyone with the link can view", or send files to us on WhatsApp. Please don't upload passwords or bank PINs. We delete your files within 30 days of delivery unless you ask us to keep them. <a href="#security">Our privacy promise</a>.</span></p></div>
+    <form class="formcard xform" id="csForm" novalidate>
+      <div class="field"><select id="csSvcSel"></select><label for="csSvcSel" class="up">Service</label></div>
+      <div class="field"><textarea id="csNote" placeholder=" " maxlength="600" style="min-height:100px" required></textarea><label for="csNote">What do you need done?</label></div>
+      <div class="field"><input id="csLink" type="url" placeholder=" " maxlength="300"><label for="csLink">Google Drive or file link (optional)</label></div>
+      <div class="xrow"><div class="field"><input id="csName" placeholder=" " maxlength="60" autocomplete="name" required><label for="csName">Your name</label></div><div class="field"><input id="csPhone" type="tel" inputmode="tel" placeholder=" " maxlength="16" autocomplete="tel" required><label for="csPhone">WhatsApp number</label></div></div>
+      <div class="xrow"><div class="field"><input id="csEmail" type="email" placeholder=" " maxlength="80" autocomplete="email"><label for="csEmail">Email (optional)</label></div><div class="field"><select id="csWhen"><option>No rush</option><option>Within a week</option><option>Within 3 days</option><option>Urgent</option></select><label for="csWhen" class="up">When do you need it?</label></div></div>
+      <input id="csHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn" type="submit" style="width:100%;margin-top:14px">Get my fixed quote <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button>
+      <p class="xmsg" id="csMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="security">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Security and privacy</span></div>
+      <p class="eyebrow">Security and privacy</p>
+      <h1 class="ptitle" style="max-width:14ch">Your data, <em>kept safe.</em></h1>
+      <p class="lead">How we protect your information, how to check you are really talking to us, and what we will never ask you for.</p>
+    </div>
+    <div class="shield" aria-hidden="true"><svg viewBox="0 0 200 220"><defs><linearGradient id="shG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ea2844"/><stop offset="1" stop-color="#6b0a1a"/></linearGradient></defs><path d="M100 8 182 40v62c0 52-36 92-82 110C54 194 18 154 18 102V40z" fill="url(#shG)" stroke="#d6ab57" stroke-width="3"/><path d="M64 110l26 26 48-54" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Is it really us?</p><h2>Our only <em>official channels.</em></h2><p class="lead" style="margin:0">If someone contacts you from anywhere else and says they are DIGITAL NEPAL, don't pay. Check with us first.</p></div></div>
+    <div class="xcards" id="secOfficial"></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Website and domain security</p><h2>Protected <em>by design.</em></h2></div></div>
+    <div class="xcards">
+      <div class="xcard" style="--k:#16a34a"><h3>Encrypted connection</h3><p>Every page loads over HTTPS with an SSL certificate. Plain http and www addresses redirect to the secure site automatically.</p></div>
+      <div class="xcard" style="--k:#3b82f6"><h3>Email that can't be faked easily</h3><p>Our @digitalnepal.store email uses SPF, DKIM and DMARC records, which help mail providers reject messages that pretend to be from us.</p></div>
+      <div class="xcard" style="--k:#a855f7"><h3>Hardened browser settings</h3><p>Security headers stop other sites from framing our pages, block file-type tricks and switch off camera, microphone and location access.</p></div>
+      <div class="xcard" style="--k:#d6ab57"><h3>No card or wallet details</h3><p>You pay by scanning our eSewa or Khalti QR in your own app. We never see your PIN, card number or login.</p></div>
+      <div class="xcard" style="--k:#ec4899"><h3>Your own account, always</h3><p>We set up services on your own email or game ID. We never sell shared logins, which get blocked and expose your data.</p></div>
+      <div class="xcard" style="--k:#0ea5e9"><h3>Kept in your browser</h3><p>Your cart, theme and DN Coins are saved only in your own browser. Clearing your browser data removes them.</p></div>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap two">
+    <div><p class="eyebrow">Your privacy</p><h2>What we keep, <em>and why.</em></h2><p class="lead">We ask only for what an order needs, and we never sell or share it for marketing.</p></div>
+    <div class="formcard"><ul class="xrules" style="grid-template-columns:1fr">
+      <li><b>What:</b> your name, WhatsApp number, email, and the account email or player ID an order needs.</li>
+      <li><b>Why:</b> to deliver your order, send receipts and give support. Offer emails only if you subscribe.</li>
+      <li><b>Where:</b> in our order records, with access limited to our team.</li>
+      <li><b>How long:</b> order records are kept for our accounts. Files sent for consultancy are deleted within 30 days of delivery.</li>
+      <li><b>Your rights:</b> ask us any time to see, correct or delete your details.</li>
+    </ul></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">We will never ask</p><h2>If anyone asks for these, <em>it is not us.</em></h2></div></div>
+    <ul class="xrules"><li>Your password for any account.</li><li>A one-time code (OTP) sent to your phone.</li><li>Your eSewa, Khalti or bank PIN.</li><li>Your card number or CVV.</li><li>To install a remote-access app on your phone or computer.</li><li>A "joining fee" to work for us or to earn coins.</li></ul>
+    <div class="cta" style="margin-top:28px"><a class="btn wa" id="secReport" href="#" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Report a suspicious message</a><a class="btn ghost" href="#terms">Subscription terms</a></div>
+  </div></div>
+</section>
 <section class="page" data-page="terms">
   <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscription terms</span></div>
     <h1 class="ptitle">Subscription terms</h1><p class="lead">The agreement between you and us when you order a subscription, top-up or other digital product. Plain words, no tricks.</p>
@@ -2169,8 +2651,8 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
   <div class="wrap">
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
-      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a></div>
-      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#contact">Contact</a></div>
+      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a></div>
+      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#security">Security and privacy</a><a href="#earn">Earn coins</a><a href="#work">Work with us</a><a href="#rider">Rider app</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
     <div class="legal"><span>© <span id="yr"></span> <span class="brandTxt"></span>, Kathmandu. Independent private business, not a government service. Product names, logos and trademarks belong to their owners and are shown only to identify the services. We are not an official partner of any of them.</span><span id="credits"></span></div>
@@ -2183,6 +2665,14 @@ html[data-vibe=ielts] .btn:not(.ghost):not(.wa),html[data-vibe=pte] .btn:not(.gh
   <div class="totbar" id="cartTot" hidden></div><div class="pf"><a class="btn" href="#checkout" id="toCheckout" data-close>Checkout <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#shop" data-close>Keep shopping</a></div>
 </div></div>
 <a class="fab" data-wa href="#" aria-label="Chat on WhatsApp"><svg width="30" height="30" aria-hidden="true"><use href="#wa"/></svg></a>
+<button class="agfab" type="button" id="agFab" data-agent-open aria-haspopup="dialog" aria-controls="agent"><span class="agav"><img src="logo-icon.png" alt="" width="26" height="26"></span><span class="lb">Ask DN Agent</span></button>
+<div class="agent" id="agent" role="dialog" aria-modal="false" aria-labelledby="agT" aria-hidden="true">
+  <div class="ah"><span class="agav"><img src="logo-icon.png" alt="" width="28" height="28"></span><div><b id="agT">Digital Nepal Agent</b><small>Instant answers from this site · People on WhatsApp</small></div><button class="x" type="button" id="agX" aria-label="Close chat">&times;</button></div>
+  <div class="am" id="agM" aria-live="polite"></div>
+  <div class="aq" id="agQ"></div>
+  <form id="agF" autocomplete="off"><input id="agI" maxlength="300" placeholder="Ask about a product, price or course…" aria-label="Your question"><button type="submit" aria-label="Send"><svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></button></form>
+  <p class="af">Automatic answers from our website. Prices are confirmed on WhatsApp before you pay.</p>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="icons.js"></script>
@@ -2702,7 +3192,16 @@ const COURSES=[
    facts:"Eligibility, dates and tests are set by each force. Always read the official vacancy notice before you apply.",src:null},
   {id:"computer",n:"Computer and coding basics",g:"career",glyph:"</>",c:"#0891b2",fee:null,line:"Office skills, then your first web page.",lvl:"Beginner",dur:"6 weeks",mode:"Live on Zoom, 5 days a week",
    learn:["Word, Excel and Google Sheets","Email, files and online safety","HTML and CSS: build your first page","A small project to show employers"],
-   facts:"No exam needed. You finish with a small project you can show.",src:null}
+   facts:"No exam needed. You finish with a small project you can show.",src:null},
+  {id:"entrepreneur",n:"Entrepreneurship",g:"biz",glyph:"↗",c:"#ea580c",fee:null,line:"Turn an idea into a small, profitable business in Nepal.",lvl:"Beginner, no business experience needed",dur:"6 weeks",mode:"Live on Zoom, 5 days a week",
+   learn:["Find a real problem and test your idea cheaply","Pricing, costs and your break-even point","Selling online with Facebook, TikTok and WhatsApp","A one-page business plan you present at the end"],
+   facts:"Practical, not academic. Rules for registering a business and paying tax change, so we point you to the official offices and advisers for those steps.",src:null},
+  {id:"communication",n:"Presentation and communication",g:"biz",glyph:"◉",c:"#db2777",fee:null,line:"Speak clearly, present with confidence and write like a professional.",lvl:"All levels",dur:"4 weeks",mode:"Live on Zoom, 5 days a week",
+   learn:["Structure any talk in three parts","Voice, body language and handling nerves","Slides that support you, not distract","Interviews, meetings and professional email"],
+   facts:"Every week you present on camera and get feedback from the teacher and the group.",src:null},
+  {id:"psychology",n:"Behavioural psychology",g:"biz",glyph:"Ψ",c:"#7c3aed",fee:null,line:"Why people decide, buy and build habits the way they do.",lvl:"Beginner",dur:"6 weeks",mode:"Live on Zoom, 5 days a week",
+   learn:["How habits form and how to change them","Biases behind everyday decisions","Motivation, persuasion and ethics","Using it at work, in sales and in study"],
+   facts:"An introductory skills course, not a clinical or counselling qualification.",src:null}
 ];
 /* Class delivery for every course. days = the five class days (change per batch if needed).
    discord = your Discord invite for enrolled students ("" hides the button).
@@ -3160,7 +3659,7 @@ function ckValidate(show){
 }
 /* Optional: send the order to the Apps Script web app, which logs it in Google Sheets and emails a receipt from the business Gmail */
 function sendOrderHook(ref){if(!SITE.orderHook)return;const c=cart.get(),[q,u]=sumQuote(c);
-  const body={ref,at:new Date().toISOString(),name:$("#kn").value.trim(),phone:$("#kp").value.trim(),email:$("#ke").value.trim(),wallet:$("input[name=kw]:checked")?.value||"eSewa",note:$("#knote").value.trim(),
+  const body={ref,at:new Date().toISOString(),name:$("#kn").value.trim(),phone:$("#kp").value.trim(),email:$("#ke").value.trim(),wallet:$("input[name=kw]:checked")?.value||"eSewa",note:$("#knote").value.trim()+(store.get("refBy")?` [Invited by ${store.get("refBy")}]`:""),
     items:c.map(it=>({name:it.name,choice:it.choice,ids:it.ids,est:it.q?it.q.v:null,kind:it.q?it.q.kind:null})),total:q?q.v:null,totalKind:q?q.kind:null,unpriced:u,site:location.href.split("#")[0],hp:""};
   try{fetch(SITE.orderHook,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)}).catch(()=>{})}catch(e){}}
 $("#ckForm").addEventListener("input",()=>{ckValidate(true);ckUpdate()});$("#ckForm").addEventListener("change",ckUpdate);$("#ckForm").addEventListener("submit",e=>e.preventDefault());
@@ -3918,14 +4417,14 @@ function codeStart(){if(codeDone||!$("#codeTxt"))return;const total=CODE.reduce(
 
 /* ---------- online courses ---------- */
 let crsF="all",crsI=0,crsLast=null;
-function courseCard(c,i){return `<a class="crs" href="${hubHref(c)}" style="--c:${c.c}" data-g="${c.g}"><span class="cg" aria-hidden="true">${esc(c.glyph)}</span><span class="ct"><small>${esc({test:"English test",lang:"Language",career:"Career"}[c.g])}</small><b>${esc(c.n)}</b><span>${esc(c.line)}</span></span><span class="cm"><span>${esc(c.lvl)}</span><span>${esc(c.dur)}</span><span>${esc(c.mode)}</span></span><span class="cf"><b>${c.fee?rs(c.fee):"Fee on WhatsApp"}</b><em>Open course <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></em></span></a>`}
+function courseCard(c,i){return `<a class="crs" href="${hubHref(c)}" style="--c:${c.c}" data-g="${c.g}"><span class="cg" aria-hidden="true">${esc(c.glyph)}</span><span class="ct"><small>${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])}</small><b>${esc(c.n)}</b><span>${esc(c.line)}</span></span><span class="cm"><span>${esc(c.lvl)}</span><span>${esc(c.dur)}</span><span>${esc(c.mode)}</span></span><span class="cf"><b>${c.fee?rs(c.fee):"Fee on WhatsApp"}</b><em>Open course <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></em></span></a>`}
 function renderCourses(){$("#crsGrid").innerHTML=COURSES.map(courseCard).join("");$("#crsDist").innerHTML=distHtml("");
   $("#crsInst").innerHTML=INSTRUCTORS.map(instrCard).join("")+`<div class="inst"><span class="iav">DN</span><div><b>Course helpline</b><small>All courses, every day</small><span class="iph">+${esc(SITE.whatsapp.slice(0,3))} ${esc(SITE.whatsapp.slice(3))}</span></div><div class="iact"><a class="btn sm wa" href="${esc(waLink(`Hello ${brand}, I have a question about your courses.`))}" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div></div>`;crsFilter(crsF);
   $("#cqCourse").innerHTML=COURSES.map(c=>`<option>${esc(c.n)}</option>`).join("");cqUpdate()}
 function crsFilter(f){crsF=f;$$("[data-cf]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cf===f)));$$("#crsGrid .crs").forEach(c=>c.hidden=f!=="all"&&c.dataset.g!==f)}
 function crsOpen(i){crsI=i;crsLast=document.activeElement;const c=COURSES[i];
   $("#cmBox").style.setProperty("--c",c.c);
-  $("#cmBox").innerHTML=`<button type="button" class="qvx" data-cmx aria-label="Close">&times;</button><div class="cmh"><span class="cg">${esc(c.glyph)}</span><div><small>${esc({test:"English test",lang:"Language",career:"Career"}[c.g])}</small><h2 id="cmTitle">${esc(c.n)}</h2><p>${esc(c.line)}</p></div></div>
+  $("#cmBox").innerHTML=`<button type="button" class="qvx" data-cmx aria-label="Close">&times;</button><div class="cmh"><span class="cg">${esc(c.glyph)}</span><div><small>${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])}</small><h2 id="cmTitle">${esc(c.n)}</h2><p>${esc(c.line)}</p></div></div>
     <div class="facts"><div><span>Level</span><b>${esc(c.lvl)}</b></div><div><span>Length</span><b>${esc(c.dur)}</b></div><div><span>Classes</span><b>${esc(c.mode)}</b></div></div>
     <h3>What you'll learn</h3><ul class="ticks">${c.learn.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>
     <h3>About the ${c.g==="career"?"entrance":"exam"}</h3><p class="cfact">${esc(c.facts)}${c.src?` <a href="${esc(c.src.u)}" target="_blank" rel="noopener">Source: ${esc(c.src.t)}</a>`:""}</p>
@@ -4006,7 +4505,7 @@ function renderHub(id){const c=COURSES.find(x=>x.id===id);if(!c){location.replac
   const nav=[X&&["hb-format","Exam format"],P.length&&["hb-plan","Syllabus"],["hb-live","Live classes"],["hb-batch","Weekly batches"],["hb-pack","Packages"],tools&&["hb-tools","Practice tools"],["hb-join","Join"]].filter(Boolean);
   el.innerHTML=`<div class="hubhero"><div class="phead" style="padding-bottom:clamp(30px,4vw,56px)"><div class="wrap hgrid">
       <div><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#courses">Online courses</a><span>/</span><span>${esc(c.n)}</span></div>
-        <p class="eyebrow">${esc({test:"English test",lang:"Language",career:"Career"}[c.g])} · DIGITAL NEPAL Courses</p>
+        <p class="eyebrow">${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])} · DIGITAL NEPAL Courses</p>
         <h1 class="ptitle" style="max-width:15ch">${esc(c.n)}. <em>${esc(c.id==="ielts"?"Your band, step by step.":c.id==="pte"?"Every task, timed and practised.":"Live, with a real teacher.")}</em></h1>
         <p class="lead">${esc(c.line)} ${esc(c.lvl)}.</p>
         <div class="hstats"><div><b>${esc(c.dur)}</b><small>Course length</small></div><div><b>5 a week</b><small>Live Zoom classes</small></div><div><b>${c.fee?rs(c.fee):"On WhatsApp"}</b><small>Fee</small></div></div>
@@ -4163,7 +4662,181 @@ document.addEventListener("click",e=>{const d=e.target.closest("[data-dpk]");if(
     msg.textContent="Thanks! You're on the list. You can unsubscribe any time by replying to any of our emails.";msg.className="submsg ok";f.reset();store.set("subscribed",em)}
   else{location.href=`mailto:${SITE.email}?subject=${encodeURIComponent("Subscribe me to DIGITAL NEPAL offers")}&body=${encodeURIComponent(`Please add me to your offers email list.\nEmail: ${em}${nm?`\nName: ${nm}`:""}${ints?`\nInterested in: ${ints}`:""}`)}`;
     msg.textContent="Your email app opened with a ready message. Press send and we'll add you.";msg.className="submsg ok"}})})();
-const TITLES={creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+
+/* ===== v17 ECOSYSTEM ===== */
+/* DN Coins (PILOT). Saved in the visitor's browser only, so they can't be redeemed yet. Rates are DRAFT: set them before launch. */
+const COINS={watch:10,checkin:5,dailyCap:60,
+  ways:[["watch","Watch a video to the end","Once per video each day","+10","live"],["checkin","Daily check-in","Tap check in once a day","+5","live"],
+    ["invite","Invite a friend","When their first order is delivered","+100","soon"],["order","Every order","For each Rs 100 you pay","+1","soon"],
+    ["review","Honest review after an order","Good or bad, as long as it's real","+20","soon"],["course","Finish a course","Complete a DIGITAL NEPAL course","+200","soon"]],
+  rewards:[[500,"Rs 25 off","any order over Rs 500"],[1000,"Rs 60 off","any order over Rs 1,000"],[2000,"Rs 150 off","any course fee"],[3000,"Rs 250 off","a website or video-ad package"]]};
+/* Work with us. open:true shows "Hiring now" on a role. Keep false unless you really have the vacancy. */
+const WORK={roles:[
+  {k:"creator",n:"Content creator",d:"Short videos for TikTok, Reels and Shorts about the products and courses you actually use.",open:false,ic:"▶",c:"#ec4899"},
+  {k:"editor",n:"Video editor",d:"Edit, caption and colour short ads for our clients' video packages.",open:false,ic:"✂",c:"#0ea5e9"},
+  {k:"designer",n:"Graphic designer",d:"Social posts, thumbnails and brand kits for studio clients.",open:false,ic:"✎",c:"#a855f7"},
+  {k:"developer",n:"Web or app developer",d:"Build websites, dashboards and automations from our studio briefs.",open:false,ic:"</>",c:"#10b981"},
+  {k:"tutor",n:"Tutor or instructor",d:"Teach live classes: languages, test prep, business or soft skills.",open:false,ic:"✦",c:"#3b82f6"},
+  {k:"support",n:"Customer support",d:"Answer customers on WhatsApp in Nepali and English, in shifts.",open:false,ic:"☎",c:"#d6ab57"}],
+  tasks:[["Subtitles and translation","Nepali and English captions for short videos.","#0ea5e9"],["Website and app testing","Try new features and report what breaks.","#10b981"],
+    ["Honest product explainers","Short videos about products you have really bought and used.","#ec4899"],["Catalogue data checks","Check prices and details against official sources.","#d6ab57"],
+    ["Refer a business","Introduce a business that needs a website. A referral fee is agreed in writing first.","#a855f7"],["Survey and feedback calls","Join short paid calls to help us design new services.","#3b82f6"]]};
+/* e-Consultancy services. fee: null shows "Fixed quote". Put a number (rupees) to show "From Rs ...". */
+const CONSULT=[
+  {n:"Spreadsheet clean-up and automation",d:"Messy Excel or Google Sheets turned into clean, formula-driven sheets that update themselves.",fee:null,c:"#16a34a"},
+  {n:"Paper records to digital",d:"Registers, forms and receipts typed or scanned into searchable Sheets and PDFs.",fee:null,c:"#0ea5e9"},
+  {n:"Invoices and receipts",d:"Branded invoice templates that fill, number and email themselves.",fee:null,c:"#d6ab57"},
+  {n:"Reports and dashboards",d:"Your sales, stock or student data as a one-screen dashboard.",fee:null,c:"#a855f7"},
+  {n:"Social and WhatsApp Business setup",d:"Pages, profiles, catalogues, quick replies and a posting plan, set up for you.",fee:null,c:"#ec4899"},
+  {n:"Workflow automation",d:"Forms, orders and bookings that flow into a Sheet and alert you automatically.",fee:null,c:"#d0142f"},
+  {n:"Documents and CVs",d:"Professional CVs, cover letters, proposals and company profiles, formatted and print-ready.",fee:null,c:"#3b82f6"},
+  {n:"Something else",d:"Tell us the task. If we can automate it, we'll quote it.",fee:null,c:"#64748b"}];
+
+/* eco tile spotlight */
+document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest(".ecot");if(!t)return;const r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px")},{passive:true});
+
+/* shared lead sender: logs to the order Sheet web app (if set) and opens WhatsApp with the same details */
+const ymd=()=>{const d=new Date(Date.now()+20700000);return d.toISOString().slice(0,10)};  // Nepal date (UTC+5:45)
+function sendLead(kind,data,waText){
+  if(SITE.orderHook){try{fetch(SITE.orderHook,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({...data,type:"lead",kind,source:route.page||"site",at:new Date().toISOString()})}).catch(()=>{})}catch(e){}}
+  window.open(waLink(waText),"_blank","noopener")}
+function formCheck(fields,msg){for(const [sel,ok,txt] of fields){const el=$(sel);if(!ok(el.value.trim())){el.setAttribute("aria-invalid","true");el.focus();msg.textContent=txt;msg.className="xmsg bad";return false}el.removeAttribute("aria-invalid")}return true}
+const need=v=>v.length>=2;
+
+/* ---- COINS ---- */
+const coins={get(){const c=store.get("coins")||{};c.bal=c.bal||0;c.log=c.log||[];c.w=c.w||{};c.day=c.day||{d:"",n:0};if(c.day.d!==ymd())c.day={d:ymd(),n:0};return c},
+  add(n,why,el){const c=this.get();const room=COINS.dailyCap-c.day.n;n=Math.min(n,room);if(n<=0){toast("Daily coin limit reached. Come back tomorrow.");return 0}
+    c.bal+=n;c.day.n+=n;c.log.unshift({t:Date.now(),n,why});c.log=c.log.slice(0,30);store.set("coins",c);coinPop(n,el);renderWallet();return n}};
+function coinPop(n,el){const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};const s=document.createElement("span");s.className="coinpop";s.textContent=`+${n} coins`;s.style.left=(r.left+r.width/2)+"px";s.style.top=(r.top)+"px";document.body.appendChild(s);setTimeout(()=>s.remove(),1500)}
+function renderWallet(){const el=$("#cwal");if(!el)return;const c=coins.get(),ci=store.get("checkin")===ymd(),pct=Math.round(c.day.n/COINS.dailyCap*100);
+  el.innerHTML=`<div class="top"><div><small>Your DN Coins</small><div class="bal">${c.bal.toLocaleString("en-IN")}<span>coins</span></div></div><div class="coin3d" style="--cs:76px" aria-hidden="true"><i>DN</i><i>DN</i></div></div>
+    <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div><div class="row"><span>Today: ${c.day.n} of ${COINS.dailyCap}</span><span>${c.log[0]?"Last: +"+c.log[0].n+" "+esc(c.log[0].why):"Start by watching a video"}</span></div>
+    <div class="acts"><button class="btn sm" type="button" id="ckIn" ${ci?'aria-disabled="true"':""}>${ci?"Checked in today ✓":`Check in · +${COINS.checkin}`}</button><a class="btn ghost sm" href="#earn" data-tgo="wv-sec">Watch and earn</a></div>
+    <p class="pilot">Pilot · saved in this browser only · no cash value</p>`;
+  const b=$("#ckIn");if(b&&!ci)b.addEventListener("click",()=>{if(store.get("checkin")===ymd())return;if(coins.add(COINS.checkin,"daily check-in",b))store.set("checkin",ymd());renderWallet()});
+  $$("[data-coinbal]").forEach(x=>x.textContent=c.bal.toLocaleString("en-IN"))}
+function renderEarn(){const c=coins.get(),today=(c.w[ymd()]||{});
+  $("#wvLead").textContent=`Each video pays ${COINS.watch} coins when it plays to the end, once a day. Skipping ahead doesn't count.`;
+  $("#wvg").innerHTML=VIDEOS.map(v=>{const d=today[v.id];return `<button type="button" class="wv${d?" done":""}" data-wv="${esc(v.id)}"><div class="th"><img src="videos/${esc(v.id)}.jpg" alt="" loading="lazy"><span class="pl"><i><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></i></span><span class="cb">${d?"Earned ✓":"+"+COINS.watch+" coins"}</span></div><div class="bd"><b>${esc(v.title)}</b><small>${esc(v.topic)} · ${v.sec} sec</small></div></button>`}).join("");
+  $("#ways").innerHTML=COINS.ways.map(([k,n,d,a,s])=>`<div class="way"><span class="ic" aria-hidden="true">${{watch:"▶",checkin:"✓",invite:"♥",order:"◎",review:"★",course:"✎"}[k]}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><span class="amt">${esc(a)}</span><span class="st${s==="live"?" live":""}">${s==="live"?"Live now":"At account launch"}</span></div>`).join("");
+  $("#rwds").innerHTML=COINS.rewards.map(([n,t,d])=>`<div class="rwd"><small>${n.toLocaleString("en-IN")} coins</small><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join("");
+  const link=`https://digitalnepal.store/?ref=${myRef()}`;$("#refLink").textContent=link;
+  $("#refWa").href=`https://wa.me/?text=${encodeURIComponent(`I buy digital subscriptions, courses and more from ${brand}, paid in rupees. Take a look: ${link}`)}`;
+  renderWallet()}
+function myRef(){let r=store.get("myRef");if(!r){r="DN"+Math.random().toString(36).slice(2,7).toUpperCase();store.set("myRef",r)}return r}
+(function(){const m=/[?&]ref=(DN[A-Z0-9]{5})\b/.exec(location.search);if(m&&m[1]!==store.get("myRef")&&!store.get("refBy"))store.set("refBy",m[1])})();
+document.addEventListener("click",e=>{const r=e.target.closest("#refCopy");if(!r)return;const t=$("#refLink").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Invite link copied"),()=>toast("Select the link and copy it"))});
+/* watch-and-earn player: coins only for real playback to the end */
+(function(){let cur=null,played=0,last=0;const P=$("#wplayer"),V=$("#wpv");if(!P)return;
+  const close=()=>{V.pause();V.removeAttribute("src");V.load();P.classList.remove("on");cur=null};
+  document.addEventListener("click",e=>{const b=e.target.closest("[data-wv]");if(!b)return;const v=VIDEOS.find(x=>x.id===b.dataset.wv);if(!v)return;cur=v;played=0;last=0;
+    $("#wpT").textContent=v.title;$("#wpP").style.width="0";const done=(coins.get().w[ymd()]||{})[v.id];$("#wpS").textContent=done?"Already earned today. Enjoy the video.":`Watch to the end to earn ${COINS.watch} coins`;
+    V.src=`videos/${v.id}.mp4`;V.poster=`videos/${v.id}.jpg`;P.classList.add("on");const p=V.play();if(p&&p.catch)p.catch(()=>{});V.controls=true;$("#wpX").focus()});
+  $("#wpX").addEventListener("click",close);P.addEventListener("click",e=>{if(e.target===P)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&P.classList.contains("on"))close()});
+  V.addEventListener("seeking",()=>{last=V.currentTime});
+  V.addEventListener("timeupdate",()=>{const t=V.currentTime,d=t-last;if(!V.seeking&&d>0&&d<1.2)played+=d;last=t;const dur=V.duration||cur&&cur.sec||15;$("#wpP").style.width=Math.min(100,played/dur*100)+"%"});
+  V.addEventListener("ended",()=>{if(!cur)return;const dur=V.duration||cur.sec;const c=coins.get();c.w={[ymd()]:c.w[ymd()]||{}};
+    if(c.w[ymd()][cur.id]){$("#wpS").textContent="Already earned today.";return}
+    if(played<dur*.9){$("#wpS").textContent="Skipped parts don't count. Watch it through to earn.";return}
+    c.w[ymd()][cur.id]=1;store.set("coins",c);const n=coins.add(COINS.watch,"video watched",$("#wpS"));$("#wpS").textContent=n?`+${n} coins added. Nice!`:"Daily limit reached. Come back tomorrow.";renderEarn()})})();
+
+/* ---- WORK ---- */
+function renderWork(){const open=WORK.roles.filter(r=>r.open).length;
+  $("#wkLead").textContent=open?`${open} role${open>1?"s":""} open now. Others take applications for our talent pool.`:"No vacancies are open today. Apply to the talent pool and we contact you first when a role opens.";
+  $("#wkRoles").innerHTML=WORK.roles.map(r=>`<div class="xcard" style="--k:${r.c}"><span class="ic" aria-hidden="true" style="font:700 18px Inter,sans-serif">${esc(r.ic)}</span><span class="tag${r.open?" live":""}">${r.open?"Hiring now":"Talent pool"}</span><h3>${esc(r.n)}</h3><p>${esc(r.d)}</p><a class="link" href="#work" data-tgo="wk-apply" data-wkrole="${r.k}" style="margin-top:auto">Apply for this <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div>`).join("");
+  $("#wkTasks").innerHTML=WORK.tasks.map(([n,d,c])=>`<div class="xcard" style="--k:${c}"><span class="tag soon">Opening soon</span><h3>${esc(n)}</h3><p>${esc(d)}</p></div>`).join("");
+  const s=$("#wkRole");if(!s.options.length)s.innerHTML=WORK.roles.map(r=>`<option value="${r.k}">${esc(r.n)}</option>`).join("")+`<option value="other">Something else</option>`}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-wkrole]");if(a){const s=$("#wkRole");if(s)s.value=a.dataset.wkrole}});
+(function(){const f=$("#wkForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#wkMsg");if($("#wkHp").value)return;
+  if(!formCheck([["#wkName",need,"Please type your name."],["#wkPhone",phoneOk,"Please type a valid WhatsApp number."]],m))return;
+  if(!$("#wkOk").checked){m.textContent="Please tick the box so we can contact you.";m.className="xmsg bad";return}
+  const tr=$("#wkTrack").selectedOptions[0].text,ro=$("#wkRole").selectedOptions[0].text,d={name:$("#wkName").value.trim(),phone:$("#wkPhone").value.trim(),email:$("#wkEmail").value.trim(),city:$("#wkCity").value.trim(),track:tr,role:ro,link:$("#wkLink").value.trim(),hours:$("#wkHours").value,note:$("#wkNote").value.trim()};
+  sendLead("work",d,`Hello ${brand}, I'd like to work with you.\nTrack: ${tr}\nSkill: ${ro}\nName: ${d.name}\nCity: ${d.city||"-"}\nTime: ${d.hours}${d.link?`\nSamples: ${d.link}`:""}${d.note?`\nAbout me: ${d.note}`:""}`);
+  m.textContent="Application ready. WhatsApp has opened with your details: press send so we can reply.";m.className="xmsg ok";f.reset()})})();
+
+/* ---- RIDER ---- */
+(function(){const f=$("#rdForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#rdMsg");if($("#rdHp").value)return;
+  if(!formCheck([["#rdName",need,"Please type your name."],["#rdPhone",phoneOk,"Please type a valid WhatsApp number."]],m))return;
+  const ty=$("#rdType").selectedOptions[0].text,d={name:$("#rdName").value.trim(),phone:$("#rdPhone").value.trim(),iam:ty,business:$("#rdBiz").value.trim(),city:$("#rdCity").value.trim(),note:$("#rdNote").value.trim()};
+  sendLead("rider",d,`Hello ${brand}, please add me to the Rider app waitlist.\nI am: ${ty}\nName: ${d.name}${d.business?`\nBusiness: ${d.business}`:""}\nCity: ${d.city||"-"}${d.note?`\nUse: ${d.note}`:""}`);
+  m.textContent="You're nearly on the list. WhatsApp has opened: press send to confirm.";m.className="xmsg ok";f.reset()})})();
+
+/* ---- CONSULT ---- */
+function renderConsult(){$("#csSvc").innerHTML=CONSULT.map(s=>`<div class="xcard" style="--k:${s.c}"><span class="tag">${s.fee?"From "+rs(s.fee):"Fixed quote"}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p><a class="link" href="#consult" data-tgo="cs-brief" data-cssvc="${esc(s.n)}" style="margin-top:auto">Get a quote <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div>`).join("");
+  const s=$("#csSvcSel");if(!s.options.length)s.innerHTML=CONSULT.map(x=>`<option>${esc(x.n)}</option>`).join("")}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-cssvc]");if(a){const s=$("#csSvcSel");if(s)s.value=a.dataset.cssvc}});
+(function(){const f=$("#csForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#csMsg");if($("#csHp").value)return;
+  if(!formCheck([["#csNote",v=>v.length>=10,"Please describe the job in a sentence or two."],["#csName",need,"Please type your name."],["#csPhone",phoneOk,"Please type a valid WhatsApp number."]],m))return;
+  const l=$("#csLink").value.trim();if(l&&!/^https:\/\//i.test(l)){$("#csLink").setAttribute("aria-invalid","true");m.textContent="File links should start with https://";m.className="xmsg bad";return}
+  const d={service:$("#csSvcSel").value,note:$("#csNote").value.trim(),link:l,name:$("#csName").value.trim(),phone:$("#csPhone").value.trim(),email:$("#csEmail").value.trim(),when:$("#csWhen").value};
+  sendLead("consult",d,`Hello ${brand}, I'd like a quote from e-Consult.\nService: ${d.service}\nJob: ${d.note}${l?`\nFiles: ${l}`:""}\nNeeded: ${d.when}\nName: ${d.name}`);
+  m.textContent="Brief ready. WhatsApp has opened: press send and we'll reply with a fixed quote.";m.className="xmsg ok";f.reset()})})();
+
+/* ---- SECURITY ---- */
+function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store","Check the padlock and the exact spelling in your address bar.","#16a34a"],["Email","@digitalnepal.store",SITE.email,"#3b82f6"],["WhatsApp","+977 "+SITE.whatsapp.slice(3),"Our one business WhatsApp number.","#1fa855"],["Social pages",SITE.handle,"Facebook, Instagram and TikTok, linked from this site's footer.","#ec4899"]];
+  $("#secOfficial").innerHTML=o.map(([n,v,d,c])=>`<div class="xcard" style="--k:${c}"><span class="tag live">Official</span><h3>${esc(n)}</h3><p><b style="color:var(--ink)">${esc(v)}</b><br>${esc(d)}</p></div>`).join("");
+  $("#secReport").href=waLink(`Hello ${brand}, I got a suspicious message that says it is from you. Here are the details:`)}
+
+/* ---- DIGITAL NEPAL AGENT ----
+   Rule-based: it answers only from this page's own data (products, prices, courses, FAQ, policies) and never sends anything anywhere.
+   To upgrade to an AI model later, send the question to your own server, which keeps the API key secret. Never put a key in this file. */
+(function(){const A=$("#agent"),M=$("#agM"),I=$("#agI");if(!A)return;let opened=false,hist=[];
+  const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[^\w\sऀ-ॿ+]/g," ").replace(/\s+/g," ").trim();
+  const STOP=new Set("i a an the is are do does can you me my to for of in on and or with what how much price cost please want need buy get kati ho cha chha ko lai garna gareko".split(" "));
+  const toks=s=>norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w));
+  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Earn coins","coin earn reward point hernus kamaunus loyalty"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
+  const add=(h,who)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
+  const btns=a=>a&&a.length?`<div class="acts">${a.map(([l,h,c])=>h.startsWith("act:")?`<button type="button" class="${c||""}" data-agact="${esc(h.slice(4))}">${esc(l)}</button>`:`<a class="${c||""}" href="${esc(h)}"${/^https?:/.test(h)?' target="_blank" rel="noopener"':""}>${esc(l)}</a>`).join("")}</div>`:"";
+  const say=(t,a,extra)=>{const ty=add(`<span class="typing"><i></i><i></i><i></i></span>`,"bot");setTimeout(()=>{ty.innerHTML=esc(t)+(extra||"")+btns(a);M.scrollTop=M.scrollHeight},reduced()?0:450)};
+  const wa=t=>["Ask on WhatsApp",waLink(t),"wa"];
+  const pcard=p=>{const f=fromPrice(p);return `<div class="agpc"><b>${esc(p.name)}</b><em>${esc(f[0])}</em><small>${esc(p.kind)} · ${esc(f[1])}</small></div>`};
+  const GEN=new Set("pro plus premium max ultra app apps plan plans gift card cards top up topup subscription wallet account the and for basic standard family student go team business".split(" "));
+  const findProducts=q=>{const n=" "+norm(q)+" ";let sc=PRODUCTS.map(p=>{const nm=norm(p.name);let s=n.includes(" "+nm+" ")?10:0;
+      nm.split(" ").forEach(w=>{if(w.length>2&&!GEN.has(w)&&n.includes(" "+w+" "))s+=3});norm(`${p.id} ${p.tags||""}`).split(" ").forEach(w=>{if(w.length>2&&!GEN.has(w)&&n.includes(" "+w+" "))s+=1});return [s,p]}).filter(x=>x[0]>0);
+    if(!sc.length)return[];const top=Math.max(...sc.map(x=>x[0]));return sc.filter(x=>x[0]>=Math.max(1,top-2)).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).slice(0,3)};
+  const findCourse=q=>{const n=norm(q);return COURSES.find(c=>n.includes(c.id)||n.includes(norm(c.n).split(" ")[0])&&norm(c.n).split(" ")[0].length>3)};
+  const has=(q,re)=>re.test(norm(q));
+  function answer(q){const n=norm(q);if(!n)return;
+    if(has(q,/^(hi|hello|hey|namaste|namaskar|hlo|k cha|kasto cha)\b/))return say(`Namaste! I'm the Digital Nepal Agent. Ask me about a product, a price, a course, payment, or any part of ${brand}.`,[["Shop","#shop"],["Courses","#courses"],["Earn coins","#earn"]]);
+    if(has(q,/\b(human|person|agent sanga|real person|talk to|staff|manche)\b/))return say("Sure. A person on our team replies on WhatsApp, usually within minutes, 24 hours a day.",[wa(`Hello ${brand}, I'd like to talk to a person.`)]);
+    if(has(q,/\b(dark|light) (mode|theme)\b|\btheme\b/)){const m=/light/.test(n)?"light":/dark/.test(n)?"dark":"auto";return say(`Switching the theme. You can change it any time with the button at the top.`,[["Dark","act:theme:dark"],["Light","act:theme:light"],["Auto","act:theme:auto"]])}
+    if(has(q,/\b(cart|basket|checkout)\b/))return say("Here's your cart. Checkout sends your order to us and we confirm the total before you pay.",[["Open cart","act:cart","pri"],["Checkout","#checkout"]]);
+    if(has(q,/\b(coins?|balance|hernus|kamaunus|points?|reward)\b/)){const c=coins.get();return say(`You have ${c.bal} DN Coins in this browser. Watch our videos to the end (+${COINS.watch} each), check in daily (+${COINS.checkin}) and invite friends. It's a pilot: spending coins opens with member accounts.`,[["Open Earn coins","#earn","pri"]])}
+    const pr=findProducts(q);
+    if(pr.length){const p=pr[0];const s=p.status==="soon"?" We're still verifying a supplier for this one, so ask us before ordering.":"";
+      return say(pr.length>1?`I found ${pr.length} matches:`:`Here's ${p.name}.${s}`,[["Open "+p.name,"#p-"+p.id,"pri"],...pr.slice(1).map(x=>["Open "+x.name,"#p-"+x.id]),wa(`Hello ${brand}, I'd like ${p.name}. What's today's price?`)],pr.map(pcard).join(""))}
+    const c=findCourse(q);
+    if(c)return say(`${c.n}: ${c.line} ${c.dur}, ${c.mode}. Fee: ${c.fee?rs(c.fee):"confirmed on WhatsApp"}.`,[["Open "+c.n,hubHref(c),"pri"],wa(`Hello ${brand}, I'd like to join ${c.n}. When is the next batch?`)]);
+    if(has(q,/\b(pay|payment|esewa|khalti|qr|bhuktani|tirne|fonepay|bank)\b/))return say("We confirm your total first. Then you scan our eSewa or Khalti QR and send the transaction ID from the Pay page. We never ask for your PIN or OTP.",[["Go to Pay","#pay","pri"],["Security","#security"]]);
+    if(has(q,/\b(how long|time|fast|minute|deliver|delivery|kati samaya|kahile|kati chito)\b/))return say("Most orders are done in about 20 minutes after your payment is confirmed. We're open 24 hours, every day.",[["How it works","#how"]]);
+    if(has(q,/\b(refund|money back|cancel|firta)\b/))return say("If we can't deliver, you get a refund to your wallet within 3 working days. Full details are on the Help page.",[["Refund policy","#help","pri"],["Terms","#terms"]]);
+    if(has(q,/\b(shared|share account|password|otp|safe|scam|fake|trust|legit|real)\b/))return say("Everything goes on your own account. We never sell shared logins and never ask for passwords, OTPs or PINs. Our only official channels are on the Security page.",[["Security and privacy","#security","pri"]]);
+    if(has(q,/\b(open|hours|closed|24)\b/))return say(`${SITE.hours}. WhatsApp is the fastest way to reach us.`,[wa(`Hello ${brand}, I have a question.`)]);
+    if(has(q,/\b(contact|number|phone|whatsapp|email|mail|call)\b/))return say(`WhatsApp: +977 ${SITE.whatsapp.slice(3)}\nEmail: ${SITE.email}`,[wa(`Hello ${brand}, I have a question.`),["Email us","mailto:"+SITE.email]]);
+    if(has(q,/\b(entrepreneur|business course|startup|presentation|communication|public speaking|psychology|behaviou?r)\b/)){const b=COURSES.filter(x=>x.g==="biz");return say("Our business and mind programmes:",[...b.map(x=>[x.n,hubHref(x)]),["All courses","#courses"]])}
+    for(const [id,name,kw] of PAGES){if(kw.split(" ").some(w=>(" "+n+" ").includes(" "+w+" ")))return say(`That's on our ${name} page.`,[["Open "+name,"#"+id,"pri"],wa(`Hello ${brand}, a question about ${name}: ${q}`)])}
+    const qt=toks(q);let best=null,bs=0;for(const f of FAQ){const ft=new Set(toks(f[0]+" "+f[2]));const s=qt.filter(w=>ft.has(w)).length/Math.max(3,qt.length);if(s>bs){bs=s;best=f}}
+    if(best&&bs>=.34)return say(best[1],[["More answers","#help"]]);
+    return say("I couldn't find that on our site. A person can answer on WhatsApp, and I'll pass your question along as you typed it.",[wa(`Hello ${brand}, ${q}`),["Browse the shop","#shop"]])}
+  const QUICK=["What's popular?","How do I pay?","Courses","Earn coins","Work with you","Talk to a person"];
+  function open(){A.classList.add("on");A.setAttribute("aria-hidden","false");$("#agFab").setAttribute("aria-expanded","true");
+    if(!opened){opened=true;say(`Namaste! I'm the Digital Nepal Agent. I can find products and prices, explain payment and refunds, and open any page. What do you need?`,null);
+      $("#agQ").innerHTML=QUICK.map(t=>`<button type="button">${esc(t)}</button>`).join("")}setTimeout(()=>I.focus(),250)}
+  function close(){A.classList.remove("on");A.setAttribute("aria-hidden","true");$("#agFab").setAttribute("aria-expanded","false");$("#agFab").focus()}
+  function ask(q){q=q.trim().slice(0,300);if(!q)return;add(esc(q),"me");hist.push(q);
+    if(q==="What's popular?"){const t=PRODUCTS.filter(p=>p.status!=="soon").sort((a,b)=>(a.pop||99)-(b.pop||99)).slice(0,4);return say("These are among the most asked for:",t.map(p=>["Open "+p.name,"#p-"+p.id]),t.map(pcard).join(""))}
+    if(q==="Courses")return say("Live online classes, 5 days a week. Pick a programme:",[["IELTS","#ielts"],["PTE","#pte"],...COURSES.filter(x=>x.g==="biz").map(x=>[x.n,hubHref(x)]),["All courses","#courses","pri"]]);
+    if(q==="Work with you")return say("We hire, pass freelance projects to our talent pool, and will soon open paid tasks. No joining fee, ever.",[["Apply","#work","pri"]]);
+    answer(q)}
+  document.addEventListener("click",e=>{if(e.target.closest("[data-agent-open]")){e.preventDefault();open();return}
+    const a=e.target.closest("[data-agact]");if(a){const v=a.dataset.agact;if(v.startsWith("theme:")){const b=document.querySelector(`[data-th="${v.slice(6)}"]`);if(b)b.click()}else if(v==="cart"){close();$("#cartBtn").click()}return}
+    if(e.target.closest("#agent .msg a[href^='#']")&&innerWidth<600)close();
+    const qb=e.target.closest("#agQ button");if(qb)ask(qb.textContent)});
+  $("#agX").addEventListener("click",close);document.addEventListener("keydown",e=>{if(e.key==="Escape"&&A.classList.contains("on"))close()});
+  $("#agF").addEventListener("submit",e=>{e.preventDefault();ask(I.value);I.value=""});
+  let lastY=0;addEventListener("scroll",()=>{const y=scrollY;$("#agFab").classList.toggle("min",y>lastY&&y>400);lastY=y},{passive:true})})();
+
+const TITLES={earn:"Earn coins",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
 function go(){
   const h=(location.hash||"#home").slice(1);let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
@@ -4181,6 +4854,7 @@ function go(){
   if(page==="checkout"){$("#ckDone").hidden=true;renderCheckout()}
   if(page==="account"){if(changed&&atab!=="new")atab="mobile";renderAccount()}
   if(page==="reviews")renderReviews();
+  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();
   if(page==="studio")requestAnimationFrame(renderStudio);
   if(page==="deals"||page==="home")renderSales();
   qvClose();tpvClose();
