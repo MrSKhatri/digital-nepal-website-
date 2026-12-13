@@ -2076,6 +2076,118 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
 .si-empty{padding:24px;text-align:center;color:var(--slate);font-size:14px}
 @media(max-width:1100px){.si-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px){.si-grid{grid-template-columns:1fr}.si-kpis{grid-template-columns:1fr 1fr}}
+/* v21 */
+/* ---- v21: brands, For you, global partners, artists, tech club, DN Horoscope, Python projects, rider ads ---- */
+.br-band{overflow:hidden}
+.br-row{display:flex;gap:14px;width:max-content;animation:brscroll 60s linear infinite}
+.br-band:hover .br-row{animation-play-state:paused}
+@keyframes brscroll{to{transform:translateX(-50%)}}
+.br-row a{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font:600 14px Inter,sans-serif;white-space:nowrap}
+.br-row a .ic3,.br-row a .appi{width:34px;height:34px}
+.br-note{margin-top:14px;font-size:12.5px;color:var(--slate)}
+@media(prefers-reduced-motion:reduce){.br-row{animation:none;flex-wrap:wrap;width:auto}.br-row .dup{display:none}}
+.fy-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fy-c{position:relative;display:flex;flex-direction:column;gap:6px;min-height:190px;padding:18px;border-radius:22px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;overflow:hidden;transition:transform .2s,border-color .2s}
+.fy-c:hover{transform:translateY(-3px);border-color:var(--c)}
+.fy-c::before{content:"";position:absolute;inset:auto -40px -60px auto;width:160px;height:160px;border-radius:50%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.3}
+.fy-c .why{font:600 11.5px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.fy-c i{font-style:normal;font-size:30px}.fy-c b{font-size:17px}.fy-c span.d{color:var(--soft);font-size:14px}
+.fy-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--slate)}
+.fy-tools button{background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;font:inherit}
+@media(max-width:1000px){.fy-row{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fy-row{grid-template-columns:1fr 1fr;gap:10px}.fy-c{min-height:0;padding:14px;gap:4px}.fy-c .d{display:none}.fy-c b{font-size:15px}.fy-c i{font-size:24px}.fy-c .why{font-size:10.5px}}
+.gx-pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gx-pk>div{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.gx-pk h3{margin:0}.gx-pk p{margin:0;color:var(--soft);font-size:15px}
+.gx-pk ul{margin:4px 0 0;padding-left:18px;color:var(--soft);font-size:14.5px}
+.gx-pk .pr{margin-top:auto;font:700 16px Inter,sans-serif;color:var(--ink)}
+.gx-flags{display:flex;gap:6px;font-size:22px;flex-wrap:wrap}
+@media(max-width:900px){.gx-pk{grid-template-columns:1fr}}
+.at-cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.at-cats div{padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-align:center}
+.at-cats i{font-style:normal;font-size:30px;display:block}.at-cats b{display:block;margin-top:6px;color:var(--ink)}.at-cats small{color:var(--slate)}
+.at-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.at-card{position:relative;border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.at-card .ph{aspect-ratio:16/10;background:var(--bg2) center/cover no-repeat;position:relative}
+.at-card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#000a)}
+.at-card .ph span{position:absolute;left:14px;bottom:12px;z-index:1;color:#fff;font:700 18px Inter,sans-serif}
+.at-card .mk-badge{position:absolute;right:12px;top:12px;z-index:1;background:#000a}
+.at-card .bd{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.at-card p{margin:0;color:var(--soft);font-size:14.5px}
+.at-card .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+.at-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.at-steps div{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.at-steps b{display:block;color:var(--ink);margin:6px 0 4px}.at-steps span{color:var(--soft);font-size:14px}.at-steps i{font-style:normal;font-size:24px}
+@media(max-width:1000px){.at-cats{grid-template-columns:repeat(3,minmax(0,1fr))}.at-grid,.at-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.at-cats{grid-template-columns:1fr 1fr}.at-grid,.at-steps{grid-template-columns:1fr}}
+.tc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tc-a{display:flex;flex-direction:column;text-align:left;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);color:var(--ink);cursor:pointer;padding:0}
+.tc-a .ph{aspect-ratio:16/9;background:var(--bg2) center/cover no-repeat}
+.tc-a .bd{padding:16px;display:flex;flex-direction:column;gap:6px}
+.tc-a small{color:var(--gold);font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.tc-a b{font-size:17px;line-height:1.3}.tc-a span{color:var(--soft);font-size:14px}
+.tc-read{position:fixed;inset:0;z-index:120;background:#000b;display:none;align-items:flex-start;justify-content:center;padding:4vh 16px;overflow:auto}
+.tc-read.on{display:flex}
+.tc-read article{width:min(720px,100%);background:var(--bg);border:1px solid var(--line2);border-radius:24px;padding:clamp(20px,4vw,40px);position:relative}
+.tc-read article h2{margin:6px 0 12px}.tc-read article p,.tc-read article li{color:var(--soft);font-size:16.5px;line-height:1.65}
+.tc-read .x2{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer;font-size:18px}
+.tc-share{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:900px){.tc-grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.tc-grid{grid-template-columns:1fr}}
+.hz-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.hz-today{border-radius:26px;padding:24px;background:radial-gradient(90% 90% at 100% 0,#d6ab5740,transparent 60%),linear-gradient(150deg,#1d1608,#0c0b0d 70%);color:#f5f1ec;border:1px solid #d6ab5755}
+.hz-today small{color:#efcf8b;font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hz-today .np{font:700 clamp(30px,4vw,44px)/1.1 Mukta,sans-serif;margin:8px 0 4px}
+.hz-today .en{color:#cfc8c2;font-size:15px}
+.hz-cal{border-radius:24px;padding:18px;background:var(--card);border:1px solid var(--line)}
+.hz-cal .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.hz-cal .hd b{font:700 18px Mukta,Inter,sans-serif;color:var(--ink)}
+.hz-cal .hd button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);cursor:pointer}
+.hz-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.hz-g span{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:var(--bg2);font:700 16px Mukta,sans-serif;color:var(--ink)}
+.hz-g span small{font:500 10.5px Inter,sans-serif;color:var(--slate)}
+.hz-g span.h{background:none;min-height:24px;font:600 12px Inter,sans-serif;color:var(--slate)}
+.hz-g span.e{background:none}
+.hz-g span.sat{color:var(--red2)}
+.hz-g span.now{background:var(--gold);color:#1d1608}.hz-g span.now small{color:#1d1608}
+.hz-conv{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px;font-size:14px;color:var(--soft)}
+.hz-conv input,.hz-conv select{height:40px;border-radius:10px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);padding:0 10px;font:500 14px Inter,sans-serif}
+.hz-rashi{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.hz-rashi button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:600 13px Inter,sans-serif}
+.hz-rashi button i{font-style:normal;font-size:26px}.hz-rashi button small{font:500 13px Mukta,sans-serif;color:var(--slate)}
+.hz-rashi button[aria-pressed=true]{border-color:var(--gold);background:linear-gradient(160deg,#d6ab5722,transparent),var(--card)}
+.hz-read{margin-top:16px;padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.hz-read h3{margin:0 0 4px}.hz-read p{color:var(--soft);font-size:16px;line-height:1.6;margin:8px 0}
+.hz-lucky{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.hz-lucky span{padding:6px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font:600 13px Inter,sans-serif;color:var(--soft)}
+@media(max-width:900px){.hz-top{grid-template-columns:1fr}.hz-rashi{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.hz-rashi{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pg-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
+.pg-list{display:grid;gap:8px}
+.pg-list button{display:flex;gap:12px;align-items:center;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:600 15px Inter,sans-serif}
+.pg-list button i{font-style:normal;font-size:22px}.pg-list button small{display:block;color:var(--slate);font-weight:500;font-size:13px}
+.pg-list button em{margin-left:auto;font-style:normal;font-size:12px;color:var(--ok)}
+.pg-list button[aria-current=true]{border-color:var(--gold)}
+.pg-ed{width:100%;min-height:260px;border-radius:16px;border:1px solid #23272e;background:#0b0d10;color:#e6edf3;padding:14px;font:500 14.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical;tab-size:4}
+.pg-ed:focus{outline:2px solid var(--gold)}
+.pg-out{margin-top:10px;min-height:90px;max-height:260px;overflow:auto;border-radius:14px;background:#050607;border:1px solid #1f2329;padding:12px 14px;font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#7ee787;white-space:pre-wrap}
+.pg-out .er{color:#ff7b72}.pg-out .ok{color:#d6ab57}
+.pg-steps{margin:8px 0 12px;padding-left:20px;color:var(--soft);font-size:15px}
+.pg-pass{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.pg-pass span{padding:10px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);font:600 12.5px Inter,sans-serif;color:var(--slate);text-align:center}
+.pg-pass span.ok{color:var(--ok);border-color:currentColor}
+@media(max-width:900px){.pg-wrap{grid-template-columns:1fr}.pg-pass{grid-template-columns:1fr 1fr}}
+.ra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ra-ad{display:flex;flex-direction:column;gap:10px}
+.ra-art{aspect-ratio:4/5;border-radius:22px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden;background:var(--bg-ad)}
+.ra-art small{font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.ra-art b{font:800 clamp(24px,2.6vw,32px)/1.05 Bricolage Grotesque,sans-serif;letter-spacing:-.02em}
+.ra-art span{font-size:14px;opacity:.9}
+.ra-art .go{text-decoration:none;align-self:flex-start;font-style:normal;font:700 14px Inter,sans-serif;padding:10px 14px;border-radius:12px;background:#fff;color:#111}
+.ra-art::after{content:"🛵";position:absolute;right:-10px;bottom:60px;font-size:110px;opacity:.18;transform:rotate(-8deg)}
+.ra-cap{font-size:14px;color:var(--soft);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;white-space:pre-wrap}
+@media(max-width:900px){.ra-grid{grid-template-columns:1fr}}
+
+@media(max-width:600px){.ar-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ar-tabs button{flex-direction:column;gap:2px;font-size:13px;padding:10px 4px;text-align:center}}
+.at-tags{display:flex;gap:6px;flex-wrap:wrap}.at-tags span{font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:99px;border:1px solid var(--line2);color:var(--soft)}
 </style>
 </head>
 <body>
@@ -2126,7 +2238,7 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
 <div class="drawer" id="drawer"><nav aria-label="Menu">
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -2174,6 +2286,11 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <p class="muted small" style="margin-top:12px">Pilot: coins have no cash value yet. Spending opens with member accounts.</p></div>
     <div class="hwv" id="hwvg" aria-label="Videos that earn coins"></div>
   </div></div>
+  <div class="band" id="foryou"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">For you</p><h2 id="fyH">Picked <em>for you.</em></h2><p class="lead" style="margin:0" id="fyLead">The more you explore, the better these picks get. They learn from what you open on this device only.</p></div></div>
+    <div class="fy-row" id="fyRow"></div>
+    <div class="fy-tools"><span>🔒 Your interests stay in this browser.</span><button type="button" id="fyClear">Reset my picks</button></div>
+  </div></div>
   <div class="band eco" id="eco"><div class="wrap">
     <div class="head"><div><p class="eyebrow">The DIGITAL NEPAL ecosystem</p><h2>One trusted brand. <em>Eight ways to grow.</em></h2><p class="lead" style="margin:0">Shop the world's digital services in rupees, learn a new skill, get your business online, hand us the busywork, work with us and earn coins along the way.</p></div><button class="link" type="button" data-agent-open style="background:none;border:0;cursor:pointer;font:inherit;font-weight:600">Not sure where to start? Ask our agent <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>
     <div class="ecog" id="ecog">
@@ -2207,6 +2324,11 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
     </div>
   </div></div>
 
+  <div class="band br-band" id="brands"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Brands we bring to Nepal</p><h2>The world's best apps, <em>paid in rupees.</em></h2><p class="lead" style="margin:0">Official plans, codes and top-ups from these brands, set up on your own account.</p></div><a class="btn ghost sm" href="#shop">Shop all</a></div>
+  </div>
+    <div class="br-row" id="brRow"></div>
+  <div class="wrap"><p class="br-note">Trademarks belong to their owners. DIGITAL NEPAL buys through official and authorised channels and is not affiliated with or endorsed by these brands unless a page says so. Want your brand here as a partner? <a href="#global">Talk to DN Global</a>.</p></div></div>
   <div class="band socband" id="social"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Join the movement</p><h2>Follow us. <em>Never miss a drop.</em></h2><p class="lead" style="margin:0">New offers, tech tips and founder lessons every week. DM "DIGITAL" on any of them and we reply fast.</p></div></div>
     <div class="socg" id="socg"></div>
@@ -2838,16 +2960,130 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
   </div></div>
 </section>
 
+<section class="page" data-page="global">
+  <div class="xhero mk-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Global</span></div>
+    <p class="eyebrow">DN Global · International vendors and collabs</p>
+    <h1 class="ptitle" style="max-width:18ch">Bring your idea to Nepal. <em>We open the door.</em></h1>
+    <p class="lead" style="max-width:62ch">For software companies, creators, hosting providers and brands outside Nepal: sell to Nepali customers in rupees, get business websites hosted and run, and launch collaborations with a local team that knows the market.</p>
+    <div class="gx-flags" aria-hidden="true">🇳🇵 🇮🇳 🇺🇸 🇬🇧 🇦🇺 🇦🇪 🇯🇵 🇰🇷 🇩🇪</div>
+    <div class="cta" style="margin-top:20px"><a class="btn" href="#global" data-tgo="gx-apply">Start a conversation <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#global" data-tgo="gx-ways">Ways to work with us</a></div>
+    <p class="xnote"><span><b>Official routes only.</b> We resell only through authorised reseller, affiliate or partner programmes, with written terms. Foreign payments follow Nepal Rastra Bank rules, so some products need a local agreement first.</span></p>
+  </div></div></div>
+  <div class="band" id="gx-ways"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Three ways in</p><h2>Sell, host <em>or collaborate.</em></h2></div></div>
+    <div class="gx-pk">
+      <div><span class="mk-badge" style="align-self:flex-start;color:var(--ok);border-color:currentColor;background:none">Open now</span><h3>Sell to Nepal</h3><p>List your app, course, template or digital service on DIGITAL NEPAL. Customers pay in rupees by eSewa or Khalti QR, and we handle support in Nepali and English.</p><ul><li>Authorised reseller or affiliate terms</li><li>Rupee pricing and local checkout</li><li>Monthly sales report from Seller insights</li></ul><a class="btn ghost sm" href="#global" data-tgo="gx-apply" style="margin-top:auto">Apply to sell</a></div>
+      <div><span class="mk-badge" style="align-self:flex-start;color:var(--ok);border-color:currentColor;background:none">Open now</span><h3>Business sites, hosted for you</h3><p>We build and host websites for businesses here and abroad, on the client's own hosting account, with domain, SSL, email and backups set up properly.</p><ul><li>Hosting on reputable providers, in your name</li><li>Domain, SSL and business email</li><li>Updates, backups and security checks</li></ul><a class="btn ghost sm" href="#studio" style="margin-top:auto">See the studio</a></div>
+      <div><span class="mk-badge" style="align-self:flex-start;color:var(--ok);border-color:currentColor;background:none">Open now</span><h3>Collabs and promotion</h3><p>Launch campaigns, co-created videos and creator collabs for a Nepali audience on TikTok, Instagram and Facebook. Every paid post is labelled as an ad.</p><ul><li>Product launches and giveaways with clear rules</li><li>Creator and artist collaborations</li><li>Honest reviews only of products we've tried</li></ul><a class="btn ghost sm" href="#global" data-tgo="gx-apply" style="margin-top:auto">Pitch a collab</a></div>
+    </div>
+  </div></div>
+  <div class="band alt" id="gx-apply"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Get in touch</p><h2>Tell us <em>about your idea.</em></h2><p class="lead" style="margin:0">We reply by email or WhatsApp within two working days (Nepal time, UTC+5:45).</p></div></div>
+    <form class="formcard xform" id="gxForm" novalidate>
+      <div class="xrow"><div class="field"><select id="gxType"><option>Sell my product in Nepal</option><option>Host or build a business website</option><option>Collaboration or promotion</option><option>Creative digital idea</option></select><label for="gxType">I'd like to</label></div><div class="field"><input id="gxCo" placeholder=" " maxlength="60" autocomplete="organization"><label for="gxCo">Company or brand</label></div></div>
+      <div class="xrow"><div class="field"><input id="gxName" placeholder=" " maxlength="60" autocomplete="name"><label for="gxName">Your name</label></div><div class="field"><input id="gxCountry" placeholder=" " maxlength="40" autocomplete="country-name"><label for="gxCountry">Country</label></div></div>
+      <div class="xrow"><div class="field"><input id="gxEmail" type="email" placeholder=" " maxlength="80" autocomplete="email"><label for="gxEmail">Email</label></div><div class="field"><input id="gxPhone" placeholder=" " inputmode="tel" maxlength="18" autocomplete="tel"><label for="gxPhone">WhatsApp with country code</label></div></div>
+      <div class="field"><input id="gxLink" type="url" placeholder=" " maxlength="200"><label for="gxLink">Website or product link</label></div>
+      <div class="field"><textarea id="gxNote" placeholder=" " maxlength="500" style="min-height:90px"></textarea><label for="gxNote">Your idea in a few lines</label></div>
+      <input type="text" id="gxHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <div class="cta" style="margin-top:14px"><button class="btn" type="submit">Send</button></div>
+      <p class="xmsg" id="gxMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="artists">
+  <div class="xhero" style="background:radial-gradient(70% 100% at 100% 0,#ec489926,transparent 60%)"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Artists</span></div>
+    <p class="eyebrow">DN Artists · Opening soon</p>
+    <h1 class="ptitle" style="max-width:17ch">Your talent, <em>seen by Nepal.</em></h1>
+    <p class="lead" style="max-width:62ch">A stage for Nepali singers, painters, dancers, photographers, writers and comedians. We feature artists on our TikTok, Instagram and Facebook, help them build a profile and connect them with paid gigs and brand collabs.</p>
+    <div class="cta" style="margin-top:20px"><a class="btn" href="#artists" data-tgo="at-apply">Join as an artist <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#artists" data-tgo="at-show">See sample profiles</a></div>
+    <p class="xnote"><span><b>Free to join.</b> We never charge artists to be featured, and we never buy views or followers. Growth comes from real content.</span></p>
+  </div></div></div>
+  <div class="band"><div class="wrap"><div class="at-cats" id="atCats"></div></div></div>
+  <div class="band alt" id="at-show"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Sample profiles</p><h2>How an artist page <em>will look.</em></h2><p class="lead" style="margin:0">These are examples, not real artists yet. Real profiles appear here once artists join and agree to be featured.</p></div></div>
+    <div class="at-grid" id="atGrid"></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Career boost</p><h2>From first post <em>to paid work.</em></h2></div></div>
+    <div class="at-steps"><div><i>🎤</i><b>Get featured</b><span>A short reel of your work on DIGITAL NEPAL socials, credited to you.</span></div><div><i>🪪</i><b>Your profile</b><span>A page with your work, links and booking button.</span></div><div><i>🤝</i><b>Gigs and collabs</b><span>Events, brand videos and studio projects that need your skill.</span></div><div><i>🎓</i><b>Grow</b><span>Courses in communication, business and video, with DN Coins rewards.</span></div></div>
+  </div></div>
+  <div class="band alt" id="at-apply"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Apply</p><h2>Show us <em>your work.</em></h2></div></div>
+    <form class="formcard xform" id="atForm" novalidate>
+      <div class="xrow"><div class="field"><input id="atName" placeholder=" " maxlength="60" autocomplete="name"><label for="atName">Your name or stage name</label></div><div class="field"><select id="atArt"></select><label for="atArt">Your art</label></div></div>
+      <div class="xrow"><div class="field"><input id="atPhone" placeholder=" " inputmode="tel" maxlength="16" autocomplete="tel"><label for="atPhone">WhatsApp number</label></div><div class="field"><input id="atCity" placeholder=" " maxlength="40"><label for="atCity">City</label></div></div>
+      <div class="field"><input id="atLink" type="url" placeholder=" " maxlength="200"><label for="atLink">Link to your best work (TikTok, YouTube, Instagram, portfolio)</label></div>
+      <div class="field"><textarea id="atNote" placeholder=" " maxlength="400" style="min-height:84px"></textarea><label for="atNote">What do you want to achieve?</label></div>
+      <input type="text" id="atHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <label class="check"><input type="checkbox" id="atOk"><span>The work I share is my own, and I agree that DIGITAL NEPAL may contact me about featuring it.</span></label>
+      <div class="cta" style="margin-top:14px"><button class="btn wa" type="submit"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Send my application</button></div>
+      <p class="xmsg" id="atMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
+<section class="page" data-page="club">
+  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Tech Club</span></div>
+    <p class="eyebrow">DN Tech Club · For readers and builders</p>
+    <h1 class="ptitle" style="max-width:18ch">Read it. Discuss it. <em>Build it.</em></h1>
+    <p class="lead" style="max-width:62ch">Short, honest guides on apps, AI, money safety and building things in Nepal, plus a place for our customers and subscribers to share inventions and ideas.</p>
+    <div class="cta" style="margin-top:20px"><a class="btn" href="#club" data-tgo="tc-read-sec">Start reading</a><a class="btn ghost" href="#club" data-tgo="tc-ideas">Share an invention</a><a class="btn wa" id="tcJoin" href="#" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Join the discussion</a></div>
+  </div></div></div>
+  <div class="band" id="tc-read-sec"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Latest guides</p><h2>Six reads <em>worth your time.</em></h2></div></div>
+    <div class="tc-grid" id="tcGrid"></div>
+  </div></div>
+  <div class="band alt" id="tc-ideas"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Inventions and ideas</p><h2>Got an idea? <em>Tell the club.</em></h2><p class="lead" style="margin:0">Apps, gadgets, school projects or business ideas. Every month we pick ideas to discuss with the community and, with your permission, feature them.</p></div></div>
+    <form class="formcard xform" id="tcForm" novalidate>
+      <div class="xrow"><div class="field"><input id="tcName" placeholder=" " maxlength="60" autocomplete="name"><label for="tcName">Your name</label></div><div class="field"><input id="tcPhone" placeholder=" " inputmode="tel" maxlength="16" autocomplete="tel"><label for="tcPhone">WhatsApp number</label></div></div>
+      <div class="field"><input id="tcTitle" placeholder=" " maxlength="80"><label for="tcTitle">Name of your idea</label></div>
+      <div class="field"><textarea id="tcNote" placeholder=" " maxlength="500" style="min-height:100px"></textarea><label for="tcNote">What problem does it solve, and how?</label></div>
+      <input type="text" id="tcHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <label class="check"><input type="checkbox" id="tcOk"><span>You may share my idea with the DN Tech Club. I keep the rights to it.</span></label>
+      <div class="cta" style="margin-top:14px"><button class="btn" type="submit">Share my idea</button></div>
+      <p class="xmsg" id="tcMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+  <div class="tc-read" id="tcRead" role="dialog" aria-modal="true" aria-labelledby="tcRT"><article><button class="x2" type="button" id="tcX" aria-label="Close">✕</button><div id="tcBody"></div></article></div>
+</section>
+
+<section class="page" data-page="horoscope">
+  <div class="xhero" style="background:radial-gradient(70% 100% at 100% 0,#d6ab5730,transparent 60%)"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Horoscope</span></div>
+    <p class="eyebrow">DN Horoscope · DN Patro</p>
+    <h1 class="ptitle" style="max-width:18ch">Today's date, <em>today's rashifal.</em></h1>
+    <p class="lead" style="max-width:60ch">The Bikram Sambat calendar with English dates side by side, a date converter, and a light-hearted daily reading for all 12 rashi.</p>
+  </div></div></div>
+  <div class="band" style="padding-top:clamp(20px,3vw,32px)"><div class="wrap">
+    <div class="hz-top"><div><div class="hz-today" id="hzToday" aria-live="polite"></div>
+      <div class="hz-conv"><label for="hzAd">English date</label><input type="date" id="hzAd"><span id="hzAdOut"></span></div>
+      <div class="hz-conv"><label for="hzBy">Nepali date</label><input type="number" id="hzBy" min="2000" max="2099" style="width:84px" aria-label="Year (BS)"><select id="hzBm" aria-label="Month (BS)"></select><input type="number" id="hzBd" min="1" max="32" style="width:64px" aria-label="Day (BS)"><button class="btn ghost sm" type="button" id="hzBgo">Convert</button><span id="hzBsOut"></span></div></div>
+      <div class="hz-cal"><div class="hd"><button type="button" id="hzPrev" aria-label="Previous month">‹</button><b id="hzMon"></b><button type="button" id="hzNext" aria-label="Next month">›</button></div><div class="hz-g" id="hzGrid"></div></div></div>
+  </div></div>
+  <div class="band alt"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Daily rashifal</p><h2>Pick your <em>rashi.</em></h2><p class="lead" style="margin:0" id="hzLead"></p></div></div>
+    <div class="hz-rashi" id="hzRashi" role="group" aria-label="Choose your rashi"></div>
+    <div class="hz-read" id="hzRead" aria-live="polite"></div>
+    <p class="muted small" style="margin-top:12px">For fun only. Readings are written by DIGITAL NEPAL, not by an astrologer, and change every day. For important decisions, talk to people you trust. Calendar conversion uses the open-source nepali-date-converter data (MIT licence).</p>
+  </div></div>
+</section>
+
 <section class="page" data-page="arena">
   <div class="xhero ar-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Skill Arena</span></div>
     <p class="eyebrow">Skill Arena · Play and learn</p>
     <h1 class="ptitle" style="max-width:18ch">Play the game. <em>Prove the skill.</em></h1>
-    <p class="lead" style="max-width:60ch">Two short games that check what you really know: read Python code like a programmer, then make the calls an app developer makes. Clear a level to earn DN Coins for your wallet.</p>
+    <p class="lead" style="max-width:60ch">Two short games and five real Python projects that check what you really know: read code like a programmer, make the calls an app developer makes, then write Python that runs in your browser. Clear a level to earn DN Coins for your wallet.</p>
     <p class="xnote"><span><b>Free, no sign-up.</b> Your scores stay in this browser. Each level pays coins once a day, inside the daily coin limit.</span></p>
   </div></div></div>
   <div class="band"><div class="wrap">
-    <div class="ar-tabs" role="tablist" aria-label="Choose a game"><button type="button" role="tab" id="arTabPy" aria-controls="arPy" data-artab="python">🐍 Python Quest</button><button type="button" role="tab" id="arTabApp" aria-controls="arApp" data-artab="app">📱 App Builder</button></div>
+    <div class="ar-tabs" role="tablist" aria-label="Choose a game"><button type="button" role="tab" id="arTabPy" aria-controls="arPy" data-artab="python">🐍 Python Quest</button><button type="button" role="tab" id="arTabApp" aria-controls="arApp" data-artab="app">📱 App Builder</button><button type="button" role="tab" id="arTabPj" aria-controls="arPj" data-artab="projects">🧪 Projects</button></div>
     <div id="arPy" role="tabpanel" aria-labelledby="arTabPy">
       <div class="ar-game"><div class="ar-card" id="pyCard" aria-live="polite"></div>
         <aside class="ar-side"><div class="ar-stat"><div><b id="pyScore">0</b><small>Points</small></div><div><b id="pyStreak">0</b><small>Streak</small></div><div><b id="pyBest">0</b><small>Best</small></div></div>
@@ -2859,6 +3095,16 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
         <aside class="ar-side"><div class="ar-stat"><div><b id="apScore">0</b><small>Points</small></div><div><b id="apRound">1/6</b><small>Round</small></div><div><b id="apBest">0</b><small>Best</small></div></div>
           <div class="formcard" style="padding:18px"><b>The brief</b><p class="muted small" style="margin:6px 0 0">Momo Express, a momo shop in Kathmandu, wants customers to order from their phones. You are the developer. Make six calls, from planning to launch.</p></div>
           <div class="formcard" style="padding:18px"><b>Have a real app idea?</b><p class="muted small" style="margin:6px 0 12px">Our studio builds websites and apps by the hour, or from a ready template.</p><a class="btn ghost sm" href="#studio">Web and app studio</a></div></aside></div>
+    </div>
+    <div id="arPj" role="tabpanel" aria-labelledby="arTabPj" hidden>
+      <div class="pg-wrap"><aside class="ar-side"><div class="pg-list" id="pgList"></div>
+          <div class="formcard" style="padding:18px"><b>Skill passport</b><p class="muted small" style="margin:6px 0 0">Everything you clear in the Arena, in one card.</p><div class="pg-pass" id="pgPass"></div>
+            <div class="cta" style="margin-top:12px"><button class="btn ghost sm" type="button" id="pgShare">Share my passport</button><a class="btn ghost sm" href="#work" id="pgApply">Apply with it</a></div></div></aside>
+        <div class="ar-card" id="pgCard"><div class="ar-top"><span class="ar-lvl" id="pgLvl">Python playground</span><span class="muted small" id="pgState">Real Python, running in your browser</span></div>
+          <h3 id="pgT" style="margin:0 0 4px"></h3><p class="muted" id="pgD" style="margin:0"></p><ol class="pg-steps" id="pgS"></ol>
+          <label class="sr" for="pgEd">Python code</label><textarea class="pg-ed" id="pgEd" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+          <div class="iv-ctl"><button class="btn sm" type="button" id="pgRun">▶ Run</button><button class="btn ghost sm" type="button" id="pgCheck">✓ Check my project</button><button class="btn ghost sm" type="button" id="pgReset">Reset code</button><span class="iv-meta">Ctrl + Enter runs · Esc then Tab leaves the editor</span></div>
+          <div class="pg-out" id="pgOut" role="log" aria-live="polite">Output appears here.</div></div></div>
     </div>
   </div></div>
   <div class="band alt"><div class="wrap">
@@ -3076,6 +3322,11 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
       <p class="xmsg" id="rdMsg" role="status" aria-live="polite"></p>
     </form>
   </div></div>
+  <div class="band alt" id="rd-ads"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Advert studio · Rider app</p><h2>Ready-made ads <em>for your launch.</em></h2><p class="lead" style="margin:0">Launch ads for DN Rider, and for businesses that order a rider app from us. Copy a caption, or share it from your own page. New drafts are prepared every day and reviewed by our team before anything is posted.</p></div></div>
+    <div class="ra-grid" id="raGrid"></div>
+    <p class="muted small" style="margin-top:14px">We don't auto-post into groups or other people's pages: that breaks platform rules and gets accounts banned. Ads go out from your own page, or as paid ads you approve.</p>
+  </div></div>
 </section>
 <section class="page" data-page="founder">
   <div class="fhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap fg">
@@ -3247,8 +3498,8 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
   <div class="wrap">
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
-      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a></div>
-      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#contact">Contact</a></div>
+      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a></div>
+      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
     <div class="legal"><span>© <span id="yr"></span> <span class="brandTxt"></span>, Kathmandu. Independent private business, not a government service. Product names, logos and trademarks belong to their owners and are shown only to identify the services. We are not an official partner of any of them.</span><span id="credits"></span></div>
@@ -5540,7 +5791,7 @@ const PYQ=[
 const PYK=/("[^"]*"|'[^']*')|(#.*$)|\b(def|return|for|in|if|elif|else|while|and|or|not|True|False|None)\b|\b(print|range|len|sum|input|int|str)\b(?=\()|\b(\d+)\b/g;
 const pyHl=s=>{let o="",i=0;s.replace(PYK,(m,st,cm,kw,fn,nm,off)=>{o+=esc(s.slice(i,off))+`<span class="${st?"s":cm?"c":kw?"k":fn?"f":"n"}">${esc(m)}</span>`;i=off+m.length;return m});return o+esc(s.slice(i))};
 const arStore={get:()=>{const a=store.get("arena")||{};a.day=a.day&&a.day.d===ymd()?a.day:{d:ymd(),got:{}};return a},set:a=>store.set("arena",a)};
-function arPay(key,label,el){const a=arStore.get();if(a.day.got[key])return 0;const n=coins.add(ARENA_COINS,label,el);if(n>0){a.day.got[key]=1;arStore.set(a)}return n}
+function arPay(key,label,el){const a=arStore.get();a.pass=a.pass||{};if(!a.pass[key]){a.pass[key]=1;arStore.set(a)}if(a.day.got[key])return 0;const n=coins.add(ARENA_COINS,label,el);if(n>0){a.day.got[key]=1;arStore.set(a)}return n}
 function arBest(k,v){const a=arStore.get();a.best=a.best||{};if(v>(a.best[k]||0)){a.best[k]=v;arStore.set(a)}return a.best[k]||0}
 const shuffle=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const py={lv:0,i:0,score:0,streak:0,right:0,done:false,res:[]};
@@ -5606,8 +5857,8 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-apseq],[da
   if(t.dataset.apreset!=null){ap.seq=[];apRender();return}
   if(t.dataset.apseq!=null){ap.seq.push(+t.dataset.apseq);if(ap.seq.length===q.items.length){const c=ap.seq.filter((k,p)=>k===p).length;apMark(c>=4,c*20)}else apRender();return}
   ap.pick=+t.dataset.apo;apMark(ap.pick===q.a,ap.pick===q.a?100:0)});
-function renderArena(arg){const k=arg==="app"?"app":"python";$("#arTabPy").setAttribute("aria-selected",String(k==="python"));$("#arTabApp").setAttribute("aria-selected",String(k==="app"));
-  $("#arPy").hidden=k!=="python";$("#arApp").hidden=k!=="app";if(k==="python")pyRender();else apRender()}
+function renderArena(arg){const k=arg==="app"||arg==="projects"?arg:"python";$("#arTabPy").setAttribute("aria-selected",String(k==="python"));$("#arTabApp").setAttribute("aria-selected",String(k==="app"));$("#arTabPj").setAttribute("aria-selected",String(k==="projects"));
+  $("#arPy").hidden=k!=="python";$("#arApp").hidden=k!=="app";$("#arPj").hidden=k!=="projects";if(k==="python")pyRender();else if(k==="app")apRender();else renderProjects()}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-artab]");if(!t)return;history.replaceState(null,"","#arena-"+t.dataset.artab);renderArena(t.dataset.artab)});
 /* ---- INTERVIEW ROOM: Aasha, an animated interviewer. Speaks with the browser's speech synthesis, listens with its
    speech recognition when available, and gives simple rule-based feedback. Nothing is sent unless the user presses Send. ---- */
@@ -5687,7 +5938,7 @@ function ivRender(){const P=$("#ivPanel");if(!P)return;
       <div class="ar-next"><button class="btn sm" type="button" id="ivNext">${iv.i<iv.t.qs.length-1?"Next question":"See my summary"} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></button></div>`:""}`;
     if(!fb)ivMeta();return}
   const all=iv.ans.map(x=>x.fb),avgW=Math.round(all.reduce((a,f)=>a+f.w,0)/all.length),good=all.filter(f=>f.good).length,tips=[...new Set(all.flatMap(f=>f.tips))].slice(0,4);
-  P.innerHTML=`<p class="eyebrow" style="margin:0 0 6px">Summary</p><h3 style="margin:0 0 6px">${good===all.length?"Strong practice round.":good>=all.length/2?"Good round. A few things to sharpen.":"Good start. Practice will make this easier."}</h3>
+  store.set("ivDone",1);P.innerHTML=`<p class="eyebrow" style="margin:0 0 6px">Summary</p><h3 style="margin:0 0 6px">${good===all.length?"Strong practice round.":good>=all.length/2?"Good round. A few things to sharpen.":"Good start. Practice will make this easier."}</h3>
     <p class="muted small" style="margin:0 0 12px">${all.length} answers · about ${avgW} words each · ${good} met the simple checks. These are automatic checks, not a score from a person.</p>
     <div class="iv-sum">${iv.t.qs.map((q,k)=>`<div><b>${k+1}. ${esc(q.q)}</b><div class="iv-chips">${all[k].chips.map(([t,c])=>`<span class="${c}">${esc(t)}</span>`).join("")}</div></div>`).join("")}</div>
     ${tips.length?`<div class="iv-fb"><b>Work on next</b><ul>${tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}
@@ -5775,7 +6026,7 @@ function renderSecurity(){const so=SITE.social,o=[["Website","digitalnepal.store
   const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[^\w\sऀ-ॿ+]/g," ").replace(/\s+/g," ").trim();
   const STOP=new Set("i a an the is are do does can you me my to for of in on and or with what how much price cost please want need buy get kati ho cha chha ko lai garna gareko".split(" "));
   const toks=s=>norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w));
-  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["market","Marketplace","marketplace market vendor seller shop store pasal local buy sample delivery"],["sell","Become a vendor","sell vendor seller open store list my products bechna merchant partner"],["insights","Seller insights","insights analytics dashboard inventory stock data report buyers sales analysis"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
+  const PAGES=[["shop","Shop","shop products store buy kinnu"],["deals","Deals","deal offer discount sale sasto cheap"],["courses","Courses","course class learn study padhai sikna training programme program"],["studio","Web and app studio","website web app develop design dashboard banaunu"],["creators","Video ads","video ad reel tiktok marketing promote"],["earn","Watch and earn, DN Wallet","coin earn reward point hernus kamaunus loyalty watch wallet discount redeem"],["market","Marketplace","marketplace market vendor seller shop store pasal local buy sample delivery"],["sell","Become a vendor","sell vendor seller open store list my products bechna merchant partner"],["insights","Seller insights","insights analytics dashboard inventory stock data report buyers sales analysis"],["arena","Skill Arena","game python code coding quiz skill test play app developer challenge project playground passport"],["global","DN Global","international foreign vendor brand partner collab collaboration hosting abroad overseas global"],["artists","DN Artists","artist singer music painter dance dancer photographer writer poet comedy talent gig kalakar"],["club","DN Tech Club","tech club read article guide blog discussion invention idea readers community"],["horoscope","DN Horoscope","horoscope rashifal rashi patro calendar nepali date bs ad convert tithi patro"],["interview","Interview room","interview practice mock speaking ielts avatar aasha prepare job"],["founder","Our founder","founder ceo owner sonik story journey who about"],["work","Work with us","job work hire freelance kaam career vacancy task earn money paisa kamaune"],["rider","Rider app","rider ride delivery bike taxi pathao app driver"],["consult","e-Consultancy","consult automate automation upload excel spreadsheet document invoice paper record report busywork"],["security","Security and privacy","security privacy safe scam fake data hack domain ssl secure"],["pay","Pay","pay payment qr esewa khalti bhuktani tirne transaction"],["help","Help and refunds","refund help faq question problem firta"],["contact","Contact","contact phone number email call address samparka"],["how","How it works","how work process order step kasari"],["reviews","Reviews","review rating feedback"],["account","My account","account login sign register order history track"],["videos","Videos","video watch"]];
   const add=(h,who)=>{const d=document.createElement("div");d.className="msg "+who;d.innerHTML=h;M.appendChild(d);M.scrollTop=M.scrollHeight;return d};
   const btns=a=>a&&a.length?`<div class="acts">${a.map(([l,h,c])=>h.startsWith("act:")?`<button type="button" class="${c||""}" data-agact="${esc(h.slice(4))}">${esc(l)}</button>`:`<a class="${c||""}" href="${esc(h)}"${/^https?:/.test(h)?' target="_blank" rel="noopener"':""}>${esc(l)}</a>`).join("")}</div>`:"";
   const say=(t,a,extra)=>{const ty=add(`<span class="typing"><i></i><i></i><i></i></span>`,"bot");setTimeout(()=>{ty.innerHTML=esc(t)+(extra||"")+btns(a);M.scrollTop=M.scrollHeight},reduced()?0:450)};
@@ -5848,12 +6099,293 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-hcheck]");
   const g=e.target.closest("[data-gohome]");if(g){e.preventDefault();const id=g.dataset.gohome;location.hash="#home";setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduced()?"auto":"smooth"})},120)}});
 renderSocial();renderFounder();renderHomeWatch();
 
-const TITLES={market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+
+/* ==== v21: Notion pending list run (13 Dec 2026) ==== */
+const shareUrl=h=>`https://digitalnepal.store/${h||""}`;
+const fbShare=u=>`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`;
+const waShare=t=>`https://wa.me/?text=${encodeURIComponent(t)}`;
+async function dnShare(title,text,url){try{if(navigator.share){await navigator.share({title,text,url});return}}catch(e){if(e&&e.name==="AbortError")return}
+  window.open(waShare(text+"\n"+url),"_blank","noopener")}
+async function dnCopy(t){try{await navigator.clipboard.writeText(t);toast("Copied")}catch(e){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copied")}catch(x){toast("Select and copy the text")}a.remove()}}
+
+/* ---- BRANDS (point 2): official products we sell, shown as a moving row. Not a partner list. ---- */
+function renderBrands(){const r=$("#brRow");if(!r||r.dataset.done)return;r.dataset.done="1";
+  const ps=PRODUCTS.filter(p=>p.status!=="hidden").slice().sort((a,b)=>(b.pop||0)-(a.pop||0)).slice(0,18);
+  const one=dup=>ps.map(p=>`<a href="#p-${esc(p.id)}"${dup?' class="dup" tabindex="-1" aria-hidden="true"':""}>${icon(p,"ic3")}${esc(p.name)}</a>`).join("");
+  r.innerHTML=one(0)+one(1)}
+
+/* ---- FOR YOU (point 10): on-device interest feed. Learns from pages opened in this browser only. ---- */
+const FY=[
+  {h:"#shop-gaming",i:"🎮",n:"Game top-ups",d:"Free Fire, PUBG UC, Steam Wallet and more, paid in rupees.",c:"#7c3aed",t:["cat:gaming","shop","deals","earn"]},
+  {h:"#shop-ai",i:"✨",n:"AI tools",d:"ChatGPT, Claude, Gemini and more, on your own account.",c:"#10a37f",t:["cat:ai","shop","club"]},
+  {h:"#shop-ent",i:"🎬",n:"Streaming and music",d:"Official plans for the apps you watch and listen to.",c:"#e50914",t:["cat:ent","shop","videos","deals"]},
+  {h:"#shop-design",i:"🎨",n:"Creative software",d:"Design and editing tools for creators and studios.",c:"#7d2ae8",t:["cat:design","studio","creators","artists"]},
+  {h:"#ielts",i:"🎓",n:"IELTS weekly batch",d:"Live classes on Zoom, practice tests and a tutor helpline.",c:"#0ea5e9",t:["hub","courses","interview"]},
+  {h:"#courses",i:"📚",n:"Online courses",d:"One live class a day, five days a week, with recordings.",c:"#0056d2",t:["courses","hub","club","interview"]},
+  {h:"#arena-python",i:"🐍",n:"Python Quest",d:"Three levels of real Python questions. Clear one, earn coins.",c:"#3776ab",t:["arena","club","work","courses"]},
+  {h:"#arena-projects",i:"🧪",n:"Python projects",d:"Write and run real Python in your browser. Five mini projects.",c:"#16a34a",t:["arena","club","work","courses"]},
+  {h:"#interview",i:"🎙️",n:"Interview room",d:"Practise with Aasha, our 3D interviewer, and get instant tips.",c:"#ec4899",t:["interview","work","hub","courses"]},
+  {h:"#earn",i:"🪙",n:"Watch and earn",d:"Collect DN Coins and save on games and subscriptions.",c:"#d6ab57",t:["earn","videos","deals"]},
+  {h:"#market",i:"🛍️",n:"DN Marketplace",d:"Local sellers and one trusted checkout. Preview with sample stores.",c:"#f59e0b",t:["market","shop","sell","deals"]},
+  {h:"#sell",i:"🏪",n:"Become a vendor",d:"Open your store on DIGITAL NEPAL and see your sales in one view.",c:"#ea580c",t:["sell","insights","market","global"]},
+  {h:"#studio",i:"💻",n:"Website and app studio",d:"Business websites and apps, designed and run for you.",c:"#2563eb",t:["studio","consult","global","sell"]},
+  {h:"#consult",i:"🤖",n:"e-Consultancy",d:"You upload, we automate. A small fixed fee per service.",c:"#d0142f",t:["consult","studio","security","insights"]},
+  {h:"#creators",i:"🎥",n:"Video ads",d:"Done-for-you short videos for TikTok, Reels and Facebook.",c:"#e11d48",t:["creators","artists","rider","sell"]},
+  {h:"#artists",i:"🎤",n:"DN Artists",d:"A stage for Nepali singers, painters, dancers and more.",c:"#ec4899",t:["artists","creators","videos","club"]},
+  {h:"#club",i:"💡",n:"DN Tech Club",d:"Short guides on apps, AI and money safety, plus your inventions.",c:"#facc15",t:["club","arena","security","consult"]},
+  {h:"#horoscope",i:"🪔",n:"DN Horoscope",d:"Nepali calendar, date converter and a daily rashifal.",c:"#d6ab57",t:["horoscope","artists","club"]},
+  {h:"#global",i:"🌐",n:"DN Global",d:"International brands and vendors: sell, host or collaborate in Nepal.",c:"#0891b2",t:["global","sell","studio","market"]},
+  {h:"#deals",i:"🏷️",n:"Today's deals",d:"Live sales on games and subscriptions, always above cost.",c:"#dc2626",t:["deals","shop","cat:gaming","cat:ent"]},
+  {h:"#rider",i:"🛵",n:"DN Rider",d:"Rider and delivery apps. Join the waitlist.",c:"#f97316",t:["rider","market","studio"]},
+  {h:"#work",i:"💼",n:"Work with us",d:"Freelance and part-time roles, plus a talent pool.",c:"#64748b",t:["work","interview","arena"]}];
+const FY_NEW=["#global","#artists","#club","#horoscope"];
+const fyStore={get:()=>{const f=store.get("fy");return f&&f.I?f:{I:{},n:0}},set:f=>store.set("fy",f)};
+function fyTrack(page,arg){if(["home","checkout","account","pay"].includes(page))return;const tags=[page==="hub"?"hub":page];
+  if(page==="product"){const p=PRODUCTS.find(x=>x.id===arg);if(p)tags.push("cat:"+p.cat,"shop")}
+  if(page==="shop"&&arg&&arg!=="all")tags.push("cat:"+arg);
+  const f=fyStore.get();for(const k in f.I){f.I[k]=+(f.I[k]*.9).toFixed(3);if(f.I[k]<.05)delete f.I[k]}
+  tags.forEach(t=>f.I[t]=(f.I[t]||0)+1);f.n++;fyStore.set(f)}
+function fyLabel(t){if(t.startsWith("cat:")){const c=CATS.find(x=>x.id===t.slice(4));return c?c.n:"the shop"}return t==="hub"?"courses":(TITLES[t]||t).toLowerCase().replace(/^dn /,"DN ").replace(/^ielts/,"IELTS")}
+function fyPick(){const f=fyStore.get(),I=f.I,cur=location.hash||"#home";
+  const scored=FY.filter(x=>x.h!==cur).map((x,ix)=>{let s=0,top=null,tv=0;x.t.forEach((t,k)=>{const v=(I[t]||0)*(k===0?.5:.55);s+=v;if(v>tv){tv=v;top=t}});return{x,s,top,ix}}).filter(o=>o.s>.3).sort((a,b)=>b.s-a.s||a.ix-b.ix);
+  const out=[];let back=0;for(const o of scored){if(out.length>=4)break;const own=o.top===o.x.t[0];if(own&&back>=1)continue;if(own)back++;out.push({...o.x,why:own?"Pick up where you left off":"Because you viewed "+fyLabel(o.top)})}
+  const fill=[...FY_NEW,"#arena-python","#shop-gaming","#ielts","#earn"].map(h=>FY.find(x=>x.h===h));
+  for(const x of fill){if(out.length>=4)break;if(!out.some(o=>o.h===x.h))out.push({...x,why:FY_NEW.includes(x.h)?"New on DIGITAL NEPAL":"Popular now"})}
+  return{out,learned:scored.length>0}}
+function renderForYou(){const r=$("#fyRow");if(!r)return;const{out,learned}=fyPick();
+  $("#fyH").innerHTML=learned?"Picked <em>for you.</em>":"New and <em>popular.</em>";
+  $("#fyLead").textContent=learned?"Based on what you've opened on this device. The more you explore, the better these get.":"Explore a few pages and this row starts picking things for you. It learns on this device only.";
+  r.innerHTML=out.map(x=>`<a class="fy-c" href="${esc(x.h)}" style="--c:${esc(x.c)}"><span class="why">${esc(x.why)}</span><i aria-hidden="true">${x.i}</i><b>${esc(x.n)}</b><span class="d">${esc(x.d)}</span></a>`).join("");
+  $("#fyClear").hidden=!learned}
+document.addEventListener("click",e=>{if(!e.target.closest("#fyClear"))return;store.set("fy",null);renderForYou();toast("Your picks were reset")});
+
+/* ---- DN GLOBAL (points 3, 4): international vendors, hosting, collabs ---- */
+document.addEventListener("submit",e=>{if(e.target.id!=="gxForm")return;e.preventDefault();const m=$("#gxMsg");if($("#gxHp").value)return;
+  const okUrl=v=>!v||/^https?:\/\/\S+\.\S+/.test(v),okMail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),okPh=v=>/^\+?[\d\s-]{7,18}$/.test(v);
+  if(!formCheck([["#gxCo",need,"Please enter your company or brand."],["#gxName",need,"Please enter your name."],["#gxCountry",need,"Please enter your country."],["#gxEmail",okMail,"Please check the email."],["#gxPhone",okPh,"Add a WhatsApp number with country code, like +1 555 123 4567."],["#gxLink",okUrl,"Links start with https://"],["#gxNote",v=>v.length>=10,"Tell us your idea in a few words."]],m))return;
+  const d={business:$("#gxCo").value.trim(),name:$("#gxName").value.trim(),phone:$("#gxPhone").value.trim(),email:$("#gxEmail").value.trim(),city:$("#gxCountry").value.trim(),track:$("#gxType").value,link:$("#gxLink").value.trim(),note:$("#gxNote").value.trim()};
+  sendLead("global",d,`Hello ${brand}, this is about DN Global.\nI'd like to: ${d.track}\nCompany: ${d.business}\nName: ${d.name}\nCountry: ${d.city}\nEmail: ${d.email}\nWhatsApp: ${d.phone}${d.link?"\nLink: "+d.link:""}\nIdea: ${d.note}`);
+  m.textContent="Thank you. WhatsApp is opening with your message. We also reply by email within two working days.";m.className="xmsg ok"});
+
+/* ---- DN ARTISTS (point 6) ---- */
+const AT_CATS=[["🎤","Music","Singers, bands, producers"],["🎨","Art","Painters, illustrators, crafts"],["💃","Dance","Dancers and choreographers"],["📸","Photo and film","Photographers, editors"],["✍️","Writing","Poets, writers, lyricists"],["😂","Comedy","Stand-up and skits"]];
+const AT_SAMPLES=[
+  {k:"music",cat:"Music",t:"Acoustic singer",city:"Pokhara",d:"Covers and original Nepali songs. Open for cafe gigs, weddings and brand jingles.",tags:["Live gigs","Jingles"]},
+  {k:"creative",cat:"Art",t:"Digital illustrator",city:"Lalitpur",d:"Posters, album art and social media graphics in a bold modern Nepali style.",tags:["Commissions","Brand art"]},
+  {k:"creator",cat:"Dance",t:"Dance creator",city:"Kathmandu",d:"Short-form dance videos and choreography for music launches and events.",tags:["Reels","Events"]},
+  {k:"ktm",cat:"Photo and film",t:"Street photographer",city:"Bhaktapur",d:"Heritage, food and street life. Product shoots for small businesses.",tags:["Product shoots","Prints"]},
+  {k:"study",cat:"Writing",t:"Poet and lyricist",city:"Dharan",d:"Nepali and English poetry, song lyrics and copy for campaigns.",tags:["Lyrics","Copywriting"]},
+  {k:"stream",cat:"Comedy",t:"Stand-up comic",city:"Butwal",d:"Clean, relatable comedy about everyday Nepali life. Open for corporate events.",tags:["Events","Skits"]}];
+function renderArtists(){const c=$("#atCats");if(c.dataset.done)return;c.dataset.done="1";
+  c.innerHTML=AT_CATS.map(([i,n,d])=>`<div><i aria-hidden="true">${i}</i><b>${esc(n)}</b><small>${esc(d)}</small></div>`).join("");
+  $("#atArt").innerHTML=AT_CATS.map(([,n])=>`<option>${esc(n)}</option>`).join("")+"<option>Other</option>";
+  const ch=store.get("cheers")||{};
+  $("#atGrid").innerHTML=AT_SAMPLES.map((a,ix)=>`<article class="at-card"><div class="ph" style="background-image:url('${purl(a.k,640)}')"><span>${esc(a.t)}</span></div><span class="mk-badge">Sample</span>
+    <div class="bd"><small class="muted">${esc(a.cat)} · ${esc(a.city)} · example profile</small><p>${esc(a.d)}</p><div class="at-tags">${a.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+    <div class="acts"><button class="btn ghost sm" type="button" data-atcheer="${ix}" aria-pressed="${ch[ix]?"true":"false"}">${ch[ix]?"♥ Cheered":"♡ Cheer"}</button><a class="btn ghost sm" href="${esc(waLink(`Hello ${brand}, I'd like to book an artist like the ${a.t.toLowerCase()} on your DN Artists page.`))}" target="_blank" rel="noopener">Book an artist like this</a></div></div></article>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-atcheer]");if(!b)return;const ch=store.get("cheers")||{},k=b.dataset.atcheer;ch[k]=!ch[k];store.set("cheers",ch);b.setAttribute("aria-pressed",String(!!ch[k]));b.textContent=ch[k]?"♥ Cheered":"♡ Cheer";if(ch[k])toast("Cheer saved. Real artists will see cheers when profiles open.")});
+document.addEventListener("submit",e=>{if(e.target.id!=="atForm")return;e.preventDefault();const m=$("#atMsg");if($("#atHp").value)return;
+  const okUrl=v=>/^https?:\/\/\S+\.\S+/.test(v);
+  if(!formCheck([["#atName",need,"Please enter your name or stage name."],["#atPhone",phoneOk,"Use a Nepal mobile number, like 98XXXXXXXX."],["#atCity",need,"Please enter your city."],["#atLink",okUrl,"Add a link to your work, starting with https://"]],m))return;
+  if(!$("#atOk").checked){m.textContent="Please confirm the work is your own.";m.className="xmsg bad";$("#atOk").focus();return}
+  const d={name:$("#atName").value.trim(),phone:$("#atPhone").value.trim(),city:$("#atCity").value.trim(),track:$("#atArt").value,link:$("#atLink").value.trim(),note:$("#atNote").value.trim()};
+  sendLead("artist",d,`Hello ${brand}, I'd like to join DN Artists.\nName: ${d.name}\nArt: ${d.track}\nCity: ${d.city}\nWhatsApp: ${d.phone}\nMy work: ${d.link}${d.note?"\nGoal: "+d.note:""}`);
+  m.textContent="Thank you. WhatsApp is opening with your application. We review every artist personally.";m.className="xmsg ok"});
+
+/* ---- DN TECH CLUB (point 8) ---- */
+const CLUB=[
+  {id:"pay-apps",k:"ai",tag:"Money",t:"Paying for apps without a dollar card",s:"The safe, legal ways Nepali users can pay for international apps today.",
+   b:["Many apps only take international cards, and most people in Nepal don't have one. That is the gap DIGITAL NEPAL was built to fill.","<b>1. Official gift cards and top-ups.</b> Google Play, Steam and game top-ups are sold as codes or credited to your own ID. Buy them from a seller who uses official channels and gives you a receipt.","<b>2. A bank dollar card.</b> Some Nepali banks issue prepaid or dual-currency cards for online payments, within yearly limits set by Nepal Rastra Bank. Ask your bank for its current limit and fees.","<b>3. A trusted local service.</b> We set up official plans on your own account, and you pay in rupees by eSewa or Khalti QR. Your account stays yours, with your own password.","<b>Avoid</b> anyone selling shared logins, 'lifetime' plans for a tiny price or cracked apps. They get banned, and your data is at risk."],cta:["#shop","Browse the shop"]},
+  {id:"scam-signs",k:"phone",tag:"Safety",t:"Five signs of a subscription scam",s:"How to spot a fake seller before you pay.",
+   b:["<b>1. The price is far below the official price.</b> Nobody can sell a real yearly plan for a fraction of its cost for long.","<b>2. They ask for your password or OTP.</b> A real seller never needs your OTP. Never share it, not even with us.","<b>3. Shared or 'family slot' accounts from strangers.</b> These break the app's rules and can be cut off any day.","<b>4. No receipt, no refund policy, no real contact.</b> Ask for a receipt and a written refund policy before paying.","<b>5. Pressure.</b> 'Only 2 left, pay in 5 minutes' is a sales trick. Take your time.","If something feels off, message us on WhatsApp and we'll tell you honestly what we think, even if you don't buy from us."],cta:["#security","Our security promises"]},
+  {id:"free-ai",k:"ai",tag:"AI",t:"Free AI tools every student should try",s:"Free plans that genuinely help with study, writing and coding.",
+   b:["Most big AI apps have a free plan that's enough for daily study. Start there before paying.","<b>Chat assistants</b> like ChatGPT, Claude and Gemini explain topics, quiz you and check your grammar. Ask them to explain step by step, then try the problem yourself.","<b>Writing help</b>: use AI to suggest edits, not to write your assignment. Teachers can tell, and you learn less.","<b>Coding</b>: free AI helpers can explain errors line by line. Practise the basics in our Skill Arena first.","<b>When to upgrade</b>: if you hit daily limits every day, a paid plan on your own account is worth it. Prices change, so compare the official price before you buy."],cta:["#shop-ai","See AI tools"]},
+  {id:"first-python",k:"appdev",tag:"Code",t:"Your first Python program, in 10 minutes",s:"Write and run real Python in your browser, no install needed.",
+   b:["Python is the friendliest first programming language and it's used everywhere, from data to AI.","<b>Step 1.</b> Open our Python projects in the Skill Arena. A real Python runs inside your browser.","<b>Step 2.</b> Start with the momo bill project: multiply plates by price, add 13% VAT, round it.","<b>Step 3.</b> Press Run, read the output, change one thing, run again. That loop is programming.","<b>Step 4.</b> Press Check. If all tests pass you earn DN Coins and a stamp on your skill passport."],cta:["#arena-projects","Start coding"]},
+  {id:"wallet-safe",k:"phone",tag:"Safety",t:"Keep your eSewa and Khalti safe",s:"Simple habits that protect your wallet.",
+   b:["<b>Use a strong PIN</b> that isn't your birthday or phone number, and turn on fingerprint or face unlock.","<b>Never share OTPs</b> or your MPIN. Wallet staff and sellers never need them.","<b>Pay by scanning the seller's QR</b> and check the name shown before you confirm.","<b>Keep the transaction ID.</b> It's your proof if anything goes wrong.","<b>Watch for fake 'payment received' screenshots</b> if you sell online. Check your own wallet statement before you deliver."],cta:["#pay","How paying us works"]},
+  {id:"sell-online",k:"tstore",tag:"Business",t:"Selling online in Nepal: a starter checklist",s:"What a small shop needs before going online.",
+   b:["<b>1. Clear photos and prices</b> in rupees, with delivery charges shown up front.","<b>2. One place for orders.</b> A Google Sheet or simple system beats scattered DMs.","<b>3. A payment QR</b> and a habit of checking every payment before dispatch.","<b>4. A written refund and return rule</b>, even a short one. It builds trust.","<b>5. Registration and tax.</b> Selling online in Nepal may need business registration and, at some sizes, VAT. Check with a qualified accountant.","When you're ready, DN Marketplace and Seller insights can help you grow."],cta:["#sell","Become a vendor"]}];
+function renderClub(arg){const g=$("#tcGrid");if(!g.dataset.done){g.dataset.done="1";
+  g.innerHTML=CLUB.map(a=>`<button type="button" class="tc-a" data-club="${a.id}"><div class="ph" style="background-image:url('${purl(a.k,640)}')"></div><div class="bd"><small>${esc(a.tag)}</small><b>${esc(a.t)}</b><span>${esc(a.s)}</span></div></button>`).join("");
+  $("#tcJoin").href=waLink("Hello DIGITAL NEPAL, I'd like to join the DN Tech Club discussions.")}
+  if(arg)tcOpen(arg);else tcClose(true)}
+let tcLast=null;
+function tcOpen(id){const a=CLUB.find(x=>x.id===id);if(!a)return;{const r=$("#tcRead");if(r.parentNode!==document.body)document.body.appendChild(r)}tcLast=document.activeElement;const u=shareUrl("#club-"+a.id);
+  $("#tcBody").innerHTML=`<small style="color:var(--gold);font:600 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase">DN Tech Club · ${esc(a.tag)}</small><h2 id="tcRT">${esc(a.t)}</h2>${a.b.map(p=>`<p>${p}</p>`).join("")}
+    <div class="cta" style="margin-top:14px"><a class="btn sm" href="${a.cta[0]}" data-tcgo>${esc(a.cta[1])}</a></div>
+    <div class="tc-share"><button class="btn ghost sm" type="button" data-tcshare="${a.id}">Share</button><a class="btn ghost sm" href="${esc(waShare(a.t+" · "+u))}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost sm" href="${esc(fbShare(u))}" target="_blank" rel="noopener">Facebook</a><a class="btn ghost sm" href="${esc(waLink("Hello DIGITAL NEPAL, about the article \""+a.t+"\": "))}" target="_blank" rel="noopener">Discuss with us</a></div>`;
+  $("#tcRead").classList.add("on");document.body.style.overflow="hidden";$("#tcX").focus()}
+function tcClose(silent){const r=$("#tcRead");if(!r||!r.classList.contains("on"))return;r.classList.remove("on");document.body.style.overflow="";if(!silent&&location.hash.startsWith("#club-"))history.replaceState(null,"","#club");if(tcLast&&tcLast.focus)tcLast.focus({preventScroll:true})}
+document.addEventListener("click",e=>{const c=e.target.closest("[data-club]");if(c){history.replaceState(null,"","#club-"+c.dataset.club);tcOpen(c.dataset.club);return}
+  if(e.target.closest("#tcX")||e.target.id==="tcRead"){tcClose();return}
+  if(e.target.closest("[data-tcgo]")){tcClose(true);return}
+  const s=e.target.closest("[data-tcshare]");if(s){const a=CLUB.find(x=>x.id===s.dataset.tcshare);dnShare(a.t,a.t+" · DN Tech Club",shareUrl("#club-"+a.id))}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#tcRead")&&$("#tcRead").classList.contains("on"))tcClose()});
+document.addEventListener("submit",e=>{if(e.target.id!=="tcForm")return;e.preventDefault();const m=$("#tcMsg");if($("#tcHp").value)return;
+  if(!formCheck([["#tcName",need,"Please enter your name."],["#tcPhone",phoneOk,"Use a Nepal mobile number, like 98XXXXXXXX."],["#tcTitle",need,"Give your idea a name."],["#tcNote",v=>v.length>=15,"Tell us a little more about it."]],m))return;
+  if(!$("#tcOk").checked){m.textContent="Please tick the box so we can share it with the club.";m.className="xmsg bad";$("#tcOk").focus();return}
+  const d={name:$("#tcName").value.trim(),phone:$("#tcPhone").value.trim(),track:$("#tcTitle").value.trim(),note:$("#tcNote").value.trim()};
+  sendLead("idea",d,`Hello ${brand}, I'd like to share an idea with the DN Tech Club.\nName: ${d.name}\nWhatsApp: ${d.phone}\nIdea: ${d.track}\n${d.note}`);
+  m.textContent="Thank you. WhatsApp is opening with your idea. You keep all rights to it.";m.className="xmsg ok"});
+
+/* ---- DN HOROSCOPE (point 7): BS calendar via nepali-date-converter (MIT), lazy-loaded; daily rashifal for fun ---- */
+const HZ_MON_EN=["Baisakh","Jestha","Asar","Shrawan","Bhadra","Asoj","Kartik","Mangsir","Poush","Magh","Falgun","Chaitra"];
+const HZ_MON_NP=["बैशाख","जेठ","असार","साउन","भदौ","असोज","कात्तिक","मंसिर","पुस","माघ","फागुन","चैत"];
+const HZ_DAY_NP=["आइत","सोम","मंगल","बुध","बिही","शुक्र","शनि"],HZ_DAY_EN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const npNum=n=>String(n).replace(/\d/g,d=>"०१२३४५६७८९"[d]);
+const RASHI=[["मेष","Mesh","♈"],["वृष","Brish","♉"],["मिथुन","Mithun","♊"],["कर्कट","Karkat","♋"],["सिंह","Singha","♌"],["कन्या","Kanya","♍"],["तुला","Tula","♎"],["वृश्चिक","Brischik","♏"],["धनु","Dhanu","♐"],["मकर","Makar","♑"],["कुम्भ","Kumbha","♒"],["मीन","Meen","♓"]];
+const HZP={
+  all:["A calm, steady day. Small jobs you finish today make next week easier.","Good energy for fresh starts. Begin the thing you've been putting off.","A day for listening. Someone close has useful advice.","Plans may shift a little. Stay flexible and it works out well.","Confidence is high. Speak up in a meeting or class.","A quiet day suits you best. Rest and reset.","Teamwork pays off today. Share the load.","A good day to learn something new, even for 20 minutes."],
+  work:["Organise your tasks before noon.","A message you've waited for may arrive.","Focus on one task at a time.","A good day to ask for feedback.","Help a colleague and it comes back to you.","Double-check numbers before you send.","Try a new tool to save time.","Finish old work before starting new."],
+  money:["Avoid impulse buys today.","Compare prices before you pay.","A small saving now grows over the month.","Check your wallet statement.","Good day to plan a budget.","Spend on learning, not on show.","Don't lend what you can't afford to lose.","A good deal may appear. Check it's genuine."],
+  love:["A kind word goes a long way.","Call someone you haven't spoken to in a while.","Patience helps more than winning an argument.","Plan a simple evening with family.","Listen first, then reply.","Share a meal and a laugh.","Small surprises make big smiles.","Give people space and they come closer."],
+  health:["Drink more water than usual.","A short walk clears your head.","Sleep early tonight.","Stretch after long screen time.","Eat a proper breakfast.","Take breaks from your phone.","Fresh air helps your mood.","Keep a steady routine."],
+  col:["Red","Gold","Blue","Green","White","Orange","Purple","Yellow","Pink","Sky blue"],
+  tip:[["Learn something new today","#courses"],["Practise an interview with Aasha","#interview"],["Earn DN Coins by watching a short video","#earn"],["Try a Python project","#arena-projects"],["Read a DN Tech Club guide","#club"],["Check today's deals","#deals"]]};
+const hz={ND:null,y:0,m:0,r:store.get("rashi"),loading:null};
+const hzSeed=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}};
+function hzLoad(){if(hz.ND)return Promise.resolve(hz.ND);if(hz.loading)return hz.loading;
+  hz.loading=new Promise((res,rej)=>{const s=document.createElement("script");s.src="vendor/nepali-date-converter.js";s.async=true;s.onload=()=>{const N=window.NepaliDate;hz.ND=N&&N.default?N.default:N;hz.ND?res(hz.ND):rej(new Error("no lib"))};s.onerror=()=>{hz.loading=null;rej(new Error("load failed"))};document.head.appendChild(s)});return hz.loading}
+const hzNow=()=>{const[y,m,d]=ymd().split("-").map(Number);return new Date(y,m-1,d)};
+function hzDays(y,m){const N=hz.ND;for(let n=32;n>=29;n--){try{const x=new N(y,m,n);if(x.getMonth()===m&&x.getDate()===n)return n}catch(e){}}return 30}
+function renderHoroscope(){
+  hzRashiRender();
+  hzLoad().then(N=>{const t=new N(hzNow());if(!hz.y){hz.y=t.getYear();hz.m=t.getMonth()}
+    $("#hzToday").innerHTML=`<small>Today in Nepal</small><div class="np">${npNum(t.getDate())} ${HZ_MON_NP[t.getMonth()]} ${npNum(t.getYear())}, ${HZ_DAY_NP[t.getDay()]}बार</div><div class="en">${t.getDate()} ${HZ_MON_EN[t.getMonth()]} ${t.getYear()} BS · ${HZ_DAY_EN[t.getDay()]}, ${fmtD(ymd()+"T12:00")} AD</div>`;
+    if(!$("#hzBm").options.length){$("#hzBm").innerHTML=HZ_MON_EN.map((n,i)=>`<option value="${i}">${n}</option>`).join("");$("#hzBy").value=t.getYear();$("#hzBm").value=t.getMonth();$("#hzBd").value=t.getDate();$("#hzAd").value=ymd()}
+    hzCal();hzAdConv()}).catch(()=>{$("#hzToday").innerHTML=`<small>Calendar</small><div class="en">The calendar couldn't load. Check your connection and refresh.</div>`})}
+function hzCal(){const N=hz.ND,y=hz.y,m=hz.m,first=new N(y,m,1),n=hzDays(y,m),pad=first.getDay(),t=new N(hzNow()),js=first.toJsDate();
+  const en=new Date(js.getFullYear(),js.getMonth(),js.getDate()+n-1),mo=d=>d.toLocaleDateString("en-GB",{month:"short"});
+  $("#hzMon").textContent=`${HZ_MON_NP[m]} ${npNum(y)} · ${HZ_MON_EN[m]} ${y} (${js.getFullYear()!==en.getFullYear()?`${mo(js)} ${js.getFullYear()}–${mo(en)} ${en.getFullYear()}`:`${mo(js)}${mo(js)!==mo(en)?"–"+mo(en):""} ${en.getFullYear()}`})`;
+  let h=HZ_DAY_NP.map((d,i)=>`<span class="h${i===6?" sat":""}">${d}</span>`).join("")+"<span class=\"e\"></span>".repeat(pad);
+  for(let d=1;d<=n;d++){const ad=new Date(js.getFullYear(),js.getMonth(),js.getDate()+d-1),wd=(pad+d-1)%7,now=t.getYear()===y&&t.getMonth()===m&&t.getDate()===d;
+    h+=`<span class="${wd===6?"sat":""}${now?" now":""}"${now?' aria-current="date"':""} title="${d} ${HZ_MON_EN[m]} ${y} BS = ${ad.toDateString()}">${npNum(d)}<small>${ad.getDate()}</small></span>`}
+  $("#hzGrid").innerHTML=h;$("#hzGrid").setAttribute("aria-label",`${HZ_MON_EN[m]} ${y} BS calendar`)}
+function hzAdConv(){const v=$("#hzAd").value;if(!v||!hz.ND){$("#hzAdOut").textContent="";return}const[y,m,d]=v.split("-").map(Number);try{const x=new hz.ND(new Date(y,m-1,d));$("#hzAdOut").innerHTML=`= <b>${x.getDate()} ${HZ_MON_EN[x.getMonth()]} ${x.getYear()} BS</b> (${npNum(x.getDate())} ${HZ_MON_NP[x.getMonth()]})`}catch(e){$("#hzAdOut").textContent="Out of range (BS 2000 to 2099 only)."}}
+function hzBsConv(){const y=+$("#hzBy").value,m=+$("#hzBm").value,d=+$("#hzBd").value;if(!hz.ND)return;
+  if(!(y>=2000&&y<=2099)||!(d>=1&&d<=hzDays(y,m))){$("#hzBsOut").textContent=`Pick a day from 1 to ${y>=2000&&y<=2099?hzDays(y,m):32}, year 2000 to 2099.`;return}
+  const js=new hz.ND(y,m,d).toJsDate();$("#hzBsOut").innerHTML=`= <b>${js.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}</b>`}
+function hzRashiRender(){const g=$("#hzRashi");if(!g.dataset.done){g.dataset.done="1";g.innerHTML=RASHI.map(([np,en,s],i)=>`<button type="button" data-rashi="${i}" aria-pressed="false"><i aria-hidden="true">${s}</i>${esc(en)}<small>${np}</small></button>`).join("")}
+  $$("#hzRashi [data-rashi]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.rashi===hz.r)));
+  $("#hzLead").textContent=`Readings for ${fmtD(ymd()+"T12:00")}. Your choice is remembered on this device.`;
+  const R=$("#hzRead");if(hz.r==null||!RASHI[hz.r]){R.innerHTML=`<p style="margin:0">Choose your rashi above to see today's reading.</p>`;return}
+  const[np,en,s]=RASHI[hz.r],rnd=hzSeed(ymd()+"|"+hz.r),pick=a=>a[Math.floor(rnd()*a.length)],tip=pick(HZP.tip);
+  R.innerHTML=`<h3>${s} ${esc(en)} <span style="font-family:Mukta,sans-serif">${np}</span></h3><p>${esc(pick(HZP.all))}</p>
+    <p><b>Work:</b> ${esc(pick(HZP.work))} <b>Money:</b> ${esc(pick(HZP.money))} <b>Love:</b> ${esc(pick(HZP.love))} <b>Health:</b> ${esc(pick(HZP.health))}</p>
+    <div class="hz-lucky"><span>Lucky colour: ${esc(pick(HZP.col))}</span><span>Lucky number: ${1+Math.floor(rnd()*9)}</span><a class="btn ghost sm" href="${tip[1]}">DN tip: ${esc(tip[0])}</a><button class="btn ghost sm" type="button" data-hzshare>Share</button></div>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-rashi]");if(b){hz.r=+b.dataset.rashi;store.set("rashi",hz.r);hzRashiRender();return}
+  if(e.target.closest("[data-hzshare]")){const r=RASHI[hz.r];dnShare("DN Horoscope",`My ${r[1]} (${r[0]}) rashifal today on DN Horoscope`,shareUrl("#horoscope"));return}
+  if(e.target.closest("#hzPrev")||e.target.closest("#hzNext")){if(!hz.ND)return;const dir=e.target.closest("#hzPrev")?-1:1;let m=hz.m+dir,y=hz.y;if(m<0){m=11;y--}if(m>11){m=0;y++}if(y<2001||y>2098)return;hz.y=y;hz.m=m;hzCal();return}
+  if(e.target.closest("#hzBgo"))hzBsConv()});
+document.addEventListener("change",e=>{if(e.target.id==="hzAd")hzAdConv()});
+
+/* ---- PYTHON PROJECTS (point 9): real Python (Pyodide) in a Web Worker; tests run in a fresh namespace ---- */
+const PYO="https://cdn.jsdelivr.net/pyodide/v0.29.5/full/";
+const PJ=[
+  {id:"momo",i:"🥟",t:"Momo bill with VAT",lv:"Starter",d:"A momo shop needs a bill function. Plates times price, plus 13% VAT, rounded to the nearest rupee.",
+   s:["Multiply plates by price.","Add 13% VAT (multiply by 1.13).","Round to a whole rupee with round()."],
+   code:'def bill(plates, price=180):\n    # Your code here\n    total = 0\n    return total\n\nprint(bill(2))   # should print 407\n',
+   tests:[["bill(2)","407"],["bill(3, 200)","678"],["bill(0)","0"]]},
+  {id:"usd",i:"💱",t:"Rupee to dollar converter",lv:"Starter",d:"Convert rupees to US dollars at a given rate, rounded to 2 decimals. The default rate here is a sample, not today's rate.",
+   s:["Divide rupees by the rate.","Round to 2 decimal places with round(x, 2)."],
+   code:'def to_usd(npr, rate=149.06):\n    # Your code here\n    return 0\n\nprint(to_usd(1490.6))   # should print 10.0\n',
+   tests:[["to_usd(1490.6)","10.0"],["to_usd(14906)","100.0"],["to_usd(500, 125)","4.0"]]},
+  {id:"grade",i:"📝",t:"Exam grade finder",lv:"Builder",d:"Turn marks out of 100 into a letter grade using this project's table: A+ 90+, A 80+, B+ 70+, B 60+, C+ 50+, C 40+, otherwise NG.",
+   s:["Use if, elif and else.","Check the highest grade first.","Return the grade as a string."],
+   code:'def grade(marks):\n    # Your code here\n    return "NG"\n\nprint(grade(85))   # should print A\n',
+   tests:[["grade(95)","'A+'"],["grade(80)","'A'"],["grade(72)","'B+'"],["grade(61)","'B'"],["grade(39)","'NG'"]]},
+  {id:"coins",i:"🪙",t:"DN Coins redeemer",lv:"Builder",d:"Our wallet rule: every full 100 coins is worth Rs 5, up to Rs 250 per order. Write redeem(coins) that returns the rupee discount.",
+   s:["Use // to count full hundreds.","Multiply by 5.","Use min() to cap it at 250."],
+   code:'def redeem(coins):\n    # Your code here\n    return 0\n\nprint(redeem(1240))   # should print 60\n',
+   tests:[["redeem(1240)","60"],["redeem(99)","0"],["redeem(10000)","250"]]},
+  {id:"words",i:"🔤",t:"Word counter",lv:"Pro",d:"Count how often each word appears, ignoring capitals. word_count('Momo momo chiya') gives {'momo': 2, 'chiya': 1}.",
+   s:["Lower-case the text and split it into words.","Loop and count in a dictionary.","Return the dictionary."],
+   code:'def word_count(text):\n    counts = {}\n    # Your code here\n    return counts\n\nprint(word_count("Momo momo chiya"))\n',
+   tests:[["word_count('Momo momo chiya')","{'momo': 2, 'chiya': 1}"],["word_count('')","{}"],["word_count('a A b')","{'a': 2, 'b': 1}"]]}];
+const PG_TEST=`
+import json as _j
+def _eq(a, b):
+    if isinstance(b, float) and isinstance(a, (int, float)):
+        return abs(a - b) < 0.01
+    return a == b
+_res = []
+for _e, _w in _CASES:
+    try:
+        _g = eval(_e)
+        _res.append([_e, bool(_eq(_g, eval(_w))), repr(_g), _w])
+    except Exception as _x:
+        _res.append([_e, False, type(_x).__name__ + ": " + str(_x), _w])
+_j.dumps(_res)`;
+const PG_WORKER=`let py=null;
+self.onmessage=async e=>{const{code,cases}=e.data;
+  try{if(!py){importScripts("${PYO}pyodide.js");py=await loadPyodide({indexURL:"${PYO}"});self.postMessage({ready:true})}}
+  catch(err){self.postMessage({done:true,ok:false,load:true,err:String(err&&err.message||err)});return}
+  const out=[];py.setStdout({batched:s=>out.push(s)});py.setStderr({batched:s=>out.push(s)});py.setStdin({stdin:()=>null});
+  const ns=py.globals.get("dict")();
+  try{await py.runPythonAsync(code,{globals:ns});let res=null;
+    if(cases){ns.set("_CASES",py.toPy(cases));res=JSON.parse(py.runPython(${JSON.stringify(PG_TEST)},{globals:ns}))}
+    self.postMessage({done:true,ok:true,out:out.join("\\n"),res})}
+  catch(err){let m=String(err&&err.message||err);const k=m.lastIndexOf('File "<exec>"');if(k>0)m=m.slice(k);self.postMessage({done:true,ok:false,out:out.join("\\n"),err:m})}
+  finally{ns.destroy()}};`;
+const pg={i:0,w:null,ready:false,busy:false,timer:0};
+const pgCodes={get:()=>store.get("pgcode")||{},set:(id,c)=>{const o=store.get("pgcode")||{};o[id]=c;store.set("pgcode",o)}};
+function pgDone(){const a=arStore.get();return a.pass||{}}
+function pgSel(i){pg.i=i;const p=PJ[i];$("#pgT").textContent=`${p.i} ${p.t}`;$("#pgD").textContent=p.d;$("#pgS").innerHTML=p.s.map(x=>`<li>${esc(x)}</li>`).join("");$("#pgLvl").textContent=`Project ${i+1} of ${PJ.length} · ${p.lv}`;
+  $("#pgEd").value=pgCodes.get()[p.id]||p.code;$("#pgOut").textContent="Press Run to try your code, then Check my project.";pgList()}
+function pgList(){const d=pgDone();$("#pgList").innerHTML=PJ.map((p,i)=>`<button type="button" data-pg="${i}" aria-current="${i===pg.i}"><i aria-hidden="true">${p.i}</i><span>${esc(p.t)}<small>${esc(p.lv)}</small></span>${d["pj"+p.id]?"<em>✓ Done</em>":""}</button>`).join("");pgPass()}
+function pgPass(){const d=pgDone(),n=PJ.filter(p=>d["pj"+p.id]).length,iv=!!store.get("ivDone");
+  const items=[["Python L1",d.py0],["Python L2",d.py1],["Python L3",d.py2],["App Builder",d.app],[`Projects ${n}/${PJ.length}`,n>0],["Interview",iv]];
+  $("#pgPass").innerHTML=items.map(([t,ok])=>`<span class="${ok?"ok":""}">${ok?"✓ ":""}${esc(t)}</span>`).join("");return{items,n}}
+function pgRun(check){if(pg.busy)return;const p=PJ[pg.i],code=$("#pgEd").value;pgCodes.set(p.id,code);const out=$("#pgOut");
+  if(!window.Worker){out.innerHTML=`<span class="er">Your browser can't run Python here. Try Chrome, Edge or Safari.</span>`;return}
+  if(!pg.w){const b=new Blob([PG_WORKER],{type:"text/javascript"});pg.w=new Worker(URL.createObjectURL(b));pg.ready=false}
+  pg.busy=true;$("#pgRun").disabled=$("#pgCheck").disabled=true;$("#pgState").textContent=pg.ready?"Running…":"Loading Python (first time only, about 10 MB)…";out.textContent=pg.ready?"Running…":"Loading Python…";
+  const finish=()=>{clearTimeout(pg.timer);pg.busy=false;$("#pgRun").disabled=$("#pgCheck").disabled=false;$("#pgState").textContent="Real Python, running in your browser"};
+  const arm=ms=>{clearTimeout(pg.timer);pg.timer=setTimeout(()=>{const was=pg.ready;pg.w.terminate();pg.w=null;pg.ready=false;finish();out.innerHTML=`<span class="er">${was?"Stopped after 8 seconds. Is there a loop that never ends?":"Python took too long to load. Check your connection and try again."}</span>`},ms)};
+  arm(pg.ready?8000:90000);
+  pg.w.onmessage=e=>{const r=e.data;if(r.ready){pg.ready=true;$("#pgState").textContent="Running…";arm(8000);return}if(!r.done)return;finish();
+    if(r.load){pg.w.terminate();pg.w=null;out.innerHTML=`<span class="er">Python couldn't load. Check your connection and try again.</span>`;return}
+    let h=r.out?esc(r.out)+"\n":"";if(!r.ok){out.innerHTML=h+`<span class="er">${esc(r.err)}</span>`;return}
+    if(!check){out.innerHTML=h||'<span class="ok">Ran with no output. Add print() to see results.</span>';return}
+    const res=r.res||[],pass=res.filter(x=>x[1]).length;
+    h+=res.map(([e,ok,g,w])=>`<span class="${ok?"ok":"er"}">${ok?"✓":"✗"} ${esc(e)}${ok?"":` gave ${esc(g)}, expected ${esc(w)}`}</span>`).join("\n");
+    if(pass===res.length){const n=arPay("pj"+p.id,`Python project: ${p.t}`,$("#pgCard"));h+=`\n<span class="ok">All ${res.length} checks passed. ${n?`+${n} DN Coins added. `:""}Project stamped on your skill passport.</span>`;pgList()}
+    else h+=`\n<span class="er">${pass} of ${res.length} checks passed. Read the hint steps and try again.</span>`;
+    out.innerHTML=h};
+  pg.w.onerror=()=>{finish();out.innerHTML=`<span class="er">Something went wrong. Try again.</span>`};
+  pg.w.postMessage({code,cases:check?p.tests:null})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-pg]");if(b){pgSel(+b.dataset.pg);$("#pgEd").focus({preventScroll:true});return}
+  if(e.target.closest("#pgRun"))pgRun(false);else if(e.target.closest("#pgCheck"))pgRun(true);
+  else if(e.target.closest("#pgReset")){const p=PJ[pg.i];$("#pgEd").value=p.code;pgCodes.set(p.id,p.code);toast("Code reset")}
+  else if(e.target.closest("#pgShare")){const{items}=pgPass(),got=items.filter(x=>x[1]).map(x=>x[0]);dnShare("My DN Skill passport",got.length?`My DN Skill passport: ${got.join(", ")}. Test your skills in the DN Skill Arena.`:"I'm starting the DN Skill Arena. Try it too.",shareUrl("#arena-projects"))}
+  else if(e.target.closest("#pgApply")){e.preventDefault();const{items}=pgPass(),got=items.filter(x=>x[1]).map(x=>x[0]);location.hash="#work";
+    setTimeout(()=>{const n=$("#wkNote");if(n&&got.length&&!n.value.includes("Skill passport"))n.value=(n.value?n.value+"\n":"")+"Skill passport: "+got.join(", ");const a=$("#wk-apply");if(a)a.scrollIntoView({behavior:reduced()?"auto":"smooth",block:"start"})},60)}});
+document.addEventListener("keydown",e=>{if(e.target.id!=="pgEd")return;
+  if((e.ctrlKey||e.metaKey)&&e.key==="Enter"){e.preventDefault();pgRun(false);return}
+  if(e.key==="Tab"&&!e.shiftKey&&!pg.esc){e.preventDefault();const t=e.target,s=t.selectionStart;t.setRangeText("    ",s,t.selectionEnd,"end");return}
+  pg.esc=e.key==="Escape"});
+function renderProjects(){if(!$("#pgList").children.length)pgSel(pg.i);else pgList()}
+
+/* ---- RIDER ADS (point 1): honest ad drafts; shared by the user from their own accounts ---- */
+const RA=[
+  {bg:"linear-gradient(150deg,#d0142f,#5b0613)",k:"Riders wanted · Kathmandu Valley",h:"Own a bike? Ride with DN.",s:"Flexible hours. Join the waitlist and we'll call you when the pilot opens.",cta:"Join the waitlist",go:"#rider",tg:"rd-join",
+   cap:"🛵 Own a bike in the Kathmandu Valley? DN Rider is opening soon.\nFlexible hours, fair pay, paid to your wallet. Join the waitlist and we'll call you when the pilot starts.\n👉 digitalnepal.store/#rider\n#DigitalNepal #DNRider #Kathmandu #RiderJobs"},
+  {bg:"linear-gradient(150deg,#d6ab57,#6b4f17)",k:"For shops and restaurants",h:"Deliveries, booked on WhatsApp.",s:"DN Delivery pilot for the valley. Tell us your area and order volume.",cta:"Register your shop",go:"#rider",tg:"rd-join",
+   cap:"📦 Run a shop or restaurant in the valley? DN Delivery is coming.\nBook a rider on WhatsApp, track it, pay in rupees. Register now to join the pilot.\n👉 digitalnepal.store/#rider\n#DigitalNepal #Delivery #KathmanduBusiness"},
+  {bg:"linear-gradient(150deg,#2563eb,#0b1530)",k:"Web and app studio",h:"Your own rider app.",s:"Customer, rider and admin apps for your delivery or ride business.",cta:"Plan my app",go:"#studio",tg:"",
+   cap:"📱 Want your own ride or delivery app? We design and build customer, rider and admin apps for Nepali businesses, with eSewa and Khalti QR payments.\n👉 digitalnepal.store/#studio\n#DigitalNepal #AppDevelopment #Startup"}];
+function renderRiderAds(){const g=$("#raGrid");if(!g||g.dataset.done)return;g.dataset.done="1";
+  g.innerHTML=RA.map((a,i)=>`<div class="ra-ad"><div class="ra-art" style="--bg-ad:${a.bg}"><small>${esc(a.k)}</small><div><b>${esc(a.h)}</b><span style="display:block;margin-top:8px">${esc(a.s)}</span></div><a class="go" href="${a.go}"${a.tg?` data-tgo="${a.tg}"`:""}>${esc(a.cta)} →</a></div>
+    <div class="ra-cap">${esc(a.cap)}</div><div class="cta" style="gap:8px"><button class="btn ghost sm" type="button" data-racopy="${i}">Copy caption</button><a class="btn ghost sm" href="${esc(waShare(a.cap))}" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost sm" href="${esc(fbShare(shareUrl(a.go)))}" target="_blank" rel="noopener">Facebook</a></div></div>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-racopy]");if(b)dnCopy(RA[+b.dataset.racopy].cap)});
+
+const TITLES={global:"DN Global",artists:"DN Artists",club:"DN Tech Club",horoscope:"DN Horoscope",market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
 function go(){
   const h=(location.hash||"#home").slice(1);let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
   else if(h==="shop"||h.startsWith("shop-")){page="shop";arg=h.slice(5)||"all"}
-  else if(h==="ielts"||h==="pte"){page="hub";arg=h}else if(h==="arena"||h.startsWith("arena-")){page="arena";arg=h.slice(6)}else if(h.startsWith("course-")){page="hub";arg=h.slice(7)}
+  else if(h==="ielts"||h==="pte"){page="hub";arg=h}else if(h==="arena"||h.startsWith("arena-")){page="arena";arg=h.slice(6)}else if(h==="club"||h.startsWith("club-")){page="club";arg=h.slice(5)}else if(h.startsWith("course-")){page="hub";arg=h.slice(7)}
   if(!$(`.page[data-page="${page}"]`))page="home";
   const changed=route.page!==page||page==="product"||page==="hub";route.page=page;
   $$(".page").forEach(s=>s.classList.toggle("on",s.dataset.page===page));setVibe(page,arg);if(page==="courses"&&!crsDone){crsDone=true;renderCourses()}
@@ -5866,7 +6398,7 @@ function go(){
   if(page==="checkout"){$("#ckDone").hidden=true;renderCheckout()}
   if(page==="account"){if(changed&&atab!=="new")atab="mobile";renderAccount()}
   if(page==="reviews")renderReviews();
-  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="market")renderMarket();if(page==="sell")renderSell();if(page==="insights")renderInsights();if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
+  if(page==="earn")renderEarn();if(page==="work")renderWork();if(page==="consult")renderConsult();if(page==="security")renderSecurity();if(page==="home")renderHomeWatch();if(page==="arena")renderArena(arg);if(page==="market")renderMarket();if(page==="sell")renderSell();if(page==="insights")renderInsights();if(page==="artists")renderArtists();if(page==="club")renderClub(arg);else tcClose(true);if(page==="horoscope")renderHoroscope();if(page==="rider")renderRiderAds();if(page==="home"){renderForYou();renderBrands()}try{fyTrack(page,arg)}catch(e){}if(page==="interview")renderInterview();if(page!=="interview"&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
   if(page==="studio")requestAnimationFrame(renderStudio);
   if(page==="deals"||page==="home")renderSales();
   qvClose();tpvClose();
