@@ -2457,6 +2457,89 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 .wkx-dv .sd small{color:var(--slate);font-size:12.5px;line-height:1.5}
 @media(max-width:1180px){.wkx-body{grid-template-columns:220px minmax(0,1fr)}.wkx-pro{grid-column:1/-1;position:static;display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
+
+/* v31 Studio: service marketplace */
+/* v31 real product photos */
+.pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mkx-ph,.mkx-deal .ph,.mkx-qv .ph{position:relative;overflow:hidden}
+.mkx-ph .mk-badge,.mkx-qv .ph .mk-badge{z-index:1}
+.mkx-ph .pimg{transition:transform .35s}.mkx-card:hover .mkx-ph .pimg{transform:scale(1.05)}
+.mkx-ph .em,.mkx-deal .ph .em,.mkx-qv .ph .em{font-style:normal}
+.mkx-qv .pcred{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11px;color:#fff;background:#0008;border-radius:6px;padding:2px 6px}
+.stx-art.has-ph svg,.stx-art.has-ph i{display:none}
+.stx-art .pimg{transition:transform .35s}.stx-gig:hover .stx-art .pimg{transform:scale(1.05)}
+@media (prefers-reduced-motion:reduce){.mkx-card:hover .mkx-ph .pimg,.stx-gig:hover .stx-art .pimg{transform:none}}
+
+.stx-hero .phead{padding-bottom:clamp(18px,3vw,30px)}
+.stx-pop{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:-8px 0 14px;font-size:13.5px;color:var(--soft)}
+.stx-pop button{border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:600 13px Inter,sans-serif;cursor:pointer}
+.stx-pop button:hover{border-color:#1dbf73;color:#1dbf73}
+.stx-trust{list-style:none;margin:0;padding:0;display:flex;gap:6px 18px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.stx-trust li::before{content:"✓ ";color:#1dbf73;font-weight:800}
+.band.stx{padding-top:clamp(12px,2vw,20px)}
+.stx-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:16px}
+.stx-tabs button{border:0;background:none;color:var(--soft);font:600 15px Inter,sans-serif;padding:10px 14px;border-bottom:3px solid transparent;margin-bottom:-1px;cursor:pointer}
+.stx-tabs button small{font-weight:600;color:var(--slate);margin-left:4px}
+.stx-tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:#1dbf73}
+.stx-tabs button:hover{color:var(--ink)}
+.stx-top .mkx-sort{margin-left:0}
+.stx-sel{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--soft)}
+.stx-sel select,.stx-top .mkx-sort select{border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);padding:7px 8px;font:600 13.5px Inter,sans-serif}
+.stx-top #stxCount{margin-right:auto}
+.stx-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stx-gig{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.stx-gig:hover{box-shadow:0 18px 40px -24px #0008;transform:translateY(-2px)}
+.stx-th{all:unset;cursor:pointer;display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--line)}
+.stx-th iframe{border:0;width:1280px;height:800px;transform-origin:0 0;transform:scale(var(--s,.2));pointer-events:none;background:#fff}
+.stx-art{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,var(--k),color-mix(in srgb,var(--k) 45%,#0b1020));color:#fff}
+.stx-art svg{width:34%;height:auto;opacity:.95;filter:drop-shadow(0 10px 18px #0005)}
+.stx-art i{position:absolute;left:10%;right:10%;height:8px;border-radius:9px;background:#ffffff2e}
+.stx-art i:nth-of-type(1){bottom:16%;right:40%}.stx-art i:nth-of-type(2){bottom:9%;right:22%}
+.stx-th .tag{position:absolute;left:10px;top:10px;margin:0;background:#000b;color:#fff;border:0}
+.stx-b{padding:12px 14px 4px;display:flex;flex-direction:column;gap:6px;flex:1}
+.stx-sl{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--soft)}
+.stx-av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:800 10.5px Inter,sans-serif;color:#fff;background:linear-gradient(135deg,var(--red),#d6ab57);flex:0 0 26px}
+.stx-sl b{color:var(--ink);font-weight:700}
+.stx-sl em{font-style:normal;font-size:11.5px;font-weight:700;color:#1dbf73;border:1px solid #1dbf7355;border-radius:6px;padding:1px 6px;margin-left:auto}
+.stx-gig h3{margin:0;font-size:15.5px;line-height:1.4;font-weight:600}
+.stx-gig h3 button{all:unset;cursor:pointer;color:var(--ink)}
+.stx-gig h3 button:hover,.stx-gig h3 button:focus-visible{text-decoration:underline}
+.stx-dl{font-size:12.5px;color:var(--slate)}
+.stx-f{display:flex;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--line);margin-top:8px}
+.stx-f small{margin-left:auto;font:700 11px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--slate)}
+.stx-f b{font:800 16.5px Inter,sans-serif;color:var(--ink)}
+.stx-f .mkx-heart{position:static;width:32px;height:32px;font-size:14px}
+.stx-custom{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:22px;padding:18px 22px;border:1px dashed var(--line2);border-radius:18px;background:var(--card)}
+.stx-custom div{display:flex;flex-direction:column;gap:2px}.stx-custom span{color:var(--soft);font-size:14px}
+.stx-dlg{max-width:1000px}
+.stx-dv{display:grid;grid-template-columns:minmax(0,1fr) 330px}
+.stx-dv .bd{padding:26px;border-right:1px solid var(--line);min-width:0}
+.stx-dv .bd .stx-th{border:1px solid var(--line);border-radius:14px;cursor:default;margin:12px 0 6px}
+.stx-dv h2{margin:10px 0 4px;font-size:24px;line-height:1.25}
+.stx-dv h4{margin:18px 0 8px;font-size:15px}
+.stx-dv p{color:var(--soft);line-height:1.6;margin:0 0 8px}
+.stx-dv ul.inc{margin:0;padding-left:18px;color:var(--soft);line-height:1.75;font-size:14.5px}
+.stx-dv ol{margin:0;padding-left:20px;color:var(--soft);font-size:14px;line-height:1.7}
+.stx-kit{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:13.5px;color:var(--soft)}
+.stx-kit span::before{content:"✓ ";color:#1dbf73;font-weight:800}
+.stx-pk{padding:22px 20px;display:flex;flex-direction:column;gap:10px;align-self:start;position:sticky;top:0}
+.stx-pt{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.stx-pt button{border:0;border-left:1px solid var(--line);background:var(--bg2);color:var(--soft);font:700 13.5px Inter,sans-serif;padding:11px 4px;cursor:pointer}
+.stx-pt button:first-child{border-left:0}
+.stx-pt button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:inset 0 -3px 0 #1dbf73}
+.stx-pp{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:4px}
+.stx-pp b{font:800 15px Inter,sans-serif}.stx-pp span{font:800 22px Inter,sans-serif}
+.stx-pk p{margin:0;font-size:14px;color:var(--soft)}
+.stx-pk .dl{font-size:13.5px;color:var(--ink);font-weight:600}
+.stx-pf{list-style:none;margin:0;padding:0;font-size:14px}
+.stx-pf li{display:flex;gap:8px;padding:3px 0;color:var(--ink)}.stx-pf li::before{content:"✓";color:#1dbf73;font-weight:800}
+.stx-pf li.no{color:var(--slate)}.stx-pf li.no::before{content:"–";color:var(--slate)}
+.stx-pk .btn{justify-content:center}
+.stx-pk .ghost[aria-pressed=true]{color:#fff;background:var(--red);border-color:var(--red)}
+.stx-pk small{color:var(--slate);font-size:12.5px;line-height:1.5}
+@media(max-width:1180px){.stx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.stx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stx-dv{grid-template-columns:1fr}.stx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.stx-pk{position:static}.stx-tabs{flex-wrap:nowrap;overflow-x:auto}.stx-tabs button{white-space:nowrap}}
+@media(max-width:520px){.stx-grid{grid-template-columns:1fr}.stx-kit{grid-template-columns:1fr}.stx-top{gap:8px}.stx-sel,.stx-top .mkx-sort{flex:1 1 45%}.stx-sel select,.stx-top .mkx-sort select{width:100%}}
 </style>
 </head>
 <body>
@@ -2953,26 +3036,34 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 </section>
 
 <section class="page" data-page="studio">
-  <div class="shero"><div class="bgimg"><img data-src="ktm" alt=""></div>
-    <div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap shgrid"><div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Studio</span></div>
-      <p class="eyebrow">DIGITAL NEPAL Studio</p>
-      <h1 class="ptitle" style="max-width:16ch">Websites and apps, <em>built to your idea.</em></h1>
-      <p class="lead">Fixed prices at Nepal market rates, agreed before we start. Describe your idea, see a live outline, and send it to us on WhatsApp.</p>
-      <div class="hrates"><div class="hrate"><b>Rs 15,000</b><span>websites from</span></div><div class="hrate"><b id="stRate"></b><span>an hour for changes</span></div></div>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#st-estimate">Describe my project <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#st-templates">See ready designs</a></div>
-      <nav class="stnav" aria-label="Studio sections"><a href="#st-web">Websites</a><a href="#st-kit">What's included</a><a href="#st-templates">Templates</a><a href="#st-apps">Apps</a><a href="#st-auto">Dashboards and automation</a><a href="#st-estimate">Project brief</a><a href="#creators">Video ads</a></nav>
-    </div><div class="codewin" aria-hidden="true"><div class="cbar"><i></i><i></i><i></i><span class="tab on">index.html</span><span class="tab">style.css</span><span class="tab">app.js</span></div><pre><code id="codeTxt"></code></pre><div class="term" id="codeTerm"><span>$ deploy --prod</span><b>✓ Live on your-business.com.np</b></div></div>
-    </div></div></div>
+  <div class="xhero stx-hero"><div class="phead"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Studio</span></div>
+    <div class="mkx-hl"><h1 class="ptitle">Websites, apps and dashboards, <em>built in Nepal.</em></h1><div class="mkx-links"><a href="#studio" data-tgo="st-estimate">Describe my project</a><a href="#studio" data-tgo="st-templates">Ready designs</a><a href="#creators">Video ads</a></div></div>
+    <form class="mkx-search" id="stxForm" role="search" autocomplete="off">
+      <label class="mkx-q"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="stxQ" type="search" placeholder="What do you need? Try online store, dashboard or app" aria-label="Search Studio services"></label>
+      <button class="btn" type="submit">Search</button>
+      <button type="button" class="mkx-wbtn" id="stxSBtn" aria-pressed="false"><span aria-hidden="true">♥</span> Saved <b id="stxSn">0</b></button>
+    </form>
+    <div class="stx-pop"><span>Popular:</span><button type="button" data-stxq="Website">Website</button><button type="button" data-stxq="Online store">Online store</button><button type="button" data-stxq="Portfolio">Portfolio</button><button type="button" data-stxq="App">App</button><button type="button" data-stxq="Dashboard">Dashboard</button><button type="button" data-stxq="Automation">Automation</button></div>
+    <ul class="stx-trust"><li>Fixed price in writing before we start</li><li>Deposit to start, the rest on delivery</li><li>Domain and hosting in your name</li><li>Changes at <b id="stRate"></b> an hour</li></ul>
+  </div></div></div>
 
-  <div class="band" id="st-web"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Websites</p><h2>Web design, <em>by the hour.</em></h2><p class="lead" style="margin:0">Typical hours for each kind of site. Your final hours are agreed before we start.</p></div></div>
-    <div class="pkgs" id="stWeb"></div>
+  <div class="band stx" id="st-web"><div class="wrap">
+    <div class="stx-tabs" id="stxTabs" role="group" aria-label="Kind of service"></div>
+    <div class="mkx-top stx-top"><b id="stxCount" aria-live="polite"></b>
+      <label class="stx-sel">Budget <select id="stxBud"><option value="">Any budget</option><option value="25">Under Rs 25,000</option><option value="100">Rs 25,000 to 1 lakh</option><option value="big">Over 1 lakh</option></select></label>
+      <label class="stx-sel">Delivery <select id="stxDel"><option value="">Any time</option><option value="14">Up to 2 weeks</option><option value="42">Up to 6 weeks</option></select></label>
+      <label class="mkx-sort">Sort <select id="stxSort"><option value="rec">Recommended</option><option value="lo">Lowest price</option><option value="hi">Highest price</option><option value="fast">Fastest delivery</option></select></label>
+      <div class="mkx-act" id="stxAct"></div></div>
+    <div class="stx-grid" id="stxGrid"></div>
+    <div class="stx-custom"><div><b>Need something different?</b><span>Describe it in your own words and get a price range in a minute.</span></div><a class="btn" href="#studio" data-tgo="st-estimate">Describe my project <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a></div>
   </div></div>
+  <dialog class="mkx-dlg stx-dlg" id="stxDlg" aria-label="Service details"></dialog>
 
   <div class="band alt" id="st-kit"><div class="wrap">
     <div class="head"><div><p class="eyebrow">What's included</p><h2>Every website comes <em>ready to work.</em></h2><p class="lead" style="margin:0">The parts a real business website needs, set up properly from day one.</p></div></div>
     <div class="kit" id="stKit"></div>
-    <p class="muted small" style="margin-top:16px">Domain and hosting are paid at cost, in your name, so you own them. Google Business Profile needs you to verify it with Google.</p>
+    <p class="muted small" style="margin-top:16px">Domain and hosting are paid at cost, in your name, so you own them. Google Business Profile needs you to verify it with Google. For apps, store fees are extra and paid to the store: Google Play charges a one-time developer fee and Apple charges a yearly fee.</p>
   </div></div>
 
   <div class="band" id="st-templates"><div class="wrap">
@@ -2981,23 +3072,16 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
     <p class="demo-note" style="margin-top:16px">Demo sites with sample names and content, made by us to show the style. They are not real businesses.</p>
   </div></div>
 
-  <div class="band alt" id="st-apps"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Apps</p><h2>Apps for you, <em>your studies, your company.</em></h2><p class="lead" style="margin:0">Android and iPhone apps, or web apps that install on any phone.</p></div></div>
-    <div class="pkgs" id="stApps"></div>
-    <p class="muted small" style="margin-top:16px">App store fees are extra and paid to the store: Google Play charges a one-time developer fee and Apple charges a yearly fee. Hosting and domains are paid at cost.</p>
-  </div></div>
-
-  <div class="band" id="st-auto"><div class="wrap">
+  <div class="band alt" id="st-auto"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Dashboards and automation</p><h2>Your business, <em>on one screen.</em></h2><p class="lead" style="margin:0">We connect the tools you already use, like Google Sheets, Forms and Gmail, into a dashboard and workflows that run by themselves.</p></div></div>
     <div class="autogrid">
       <ol><li><b>We map how you work</b><span>A short call about your orders, stock, staff or students, and what takes the most time.</span></li><li><b>We build your dashboard</b><span>Live totals and charts from your own data, on phone and laptop.</span></li><li><b>We automate the repeats</b><span>New orders go to a sheet, you get an alert, the customer gets a receipt.</span></li><li><b>We hand it over</b><span>A short training call, and it stays yours. Changes later are paid by the hour.</span></li></ol>
       <div class="dmock" data-dmock aria-hidden="true"></div>
     </div>
-    <div class="pkgs" id="stAuto"></div>
-    <p class="muted small" style="margin-top:16px">The dashboard above shows sample data. Paid tools some workflows need, like the WhatsApp Business API or Google Workspace, are billed at cost.</p>
+    <p class="muted small" style="margin-top:16px">The dashboard above shows sample data. Dashboard and automation prices are in the services above. Paid tools some workflows need, like the WhatsApp Business API or Google Workspace, are billed at cost.</p>
   </div></div>
 
-  <div class="band alt" id="st-estimate"><div class="wrap">
+  <div class="band" id="st-estimate"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Project brief</p><h2>Tell us your idea. <em>Watch it take shape.</em></h2><p class="lead" style="margin:0">Describe your project in your own words. The preview and outline on the right update as you go, with a price range checked against Nepal market rates.</p></div></div>
     <div class="bld">
       <form class="formcard bform" id="estForm" novalidate>
@@ -3906,7 +3990,34 @@ const PHOTO={
   iwrite:{id:"photo-1434030216411-0b793f4b4173",by:"Unseen Studio",u:"uns__nstudio"},
   ispeak:{id:"photo-1758685848226-eedca8f6bce7",by:"Vitaly Gariev",u:"silverkblack"},
   iteach:{id:"photo-1758685848174-e061c6486651",by:"Vitaly Gariev",u:"silverkblack"},
-  iexam:{id:"photo-1665979738276-e41e815df1e1",by:"Billy Albert",u:"kobilly"}
+  iexam:{id:"photo-1665979738276-e41e815df1e1",by:"Billy Albert",u:"kobilly"},
+  pxinvite:{id:"photo-1632610992723-82d7c212f6d7",by:"Fiona Murray-deGraaff",u:"fionamurrayphoto"},
+  pxpreset:{id:"photo-1604223190546-a43e4c7f29d7",by:"Sven Pieren",u:"sven_pieren"},
+  pxresume:{id:"photo-1586281380349-632531db7ed4",by:"Markus Winkler",u:"markuswinkler"},
+  pxsocial:{id:"photo-1611926653458-09294b3142bf",by:"Adem AY",u:"ademay"},
+  hwtopi:{id:"photo-1708523733907-9026615fc0e0",by:"Lisa Marie Theck",u:"lisa_marie_theck"},
+  hwshawl:{id:"photo-1539346471381-191ffce95e06",by:"Alora Griffiths",u:"aloragriffiths"},
+  hwtote:{id:"photo-1598532163257-ae3c6b2524b6",by:"Irene Kredenets",u:"ikredenets"},
+  hwfabric:{id:"photo-1630084305900-b297cff3a608",by:"Meg Pier",u:"peopleareculture"},
+  mechicken:{id:"photo-1694923450868-b432a8ee52aa",by:"kabita Darlami",u:"itskabita"},
+  mebuff:{id:"photo-1589047133481-02b4a5327d89",by:"Matthieu Joannon",u:"matt_j"},
+  meachar:{id:"photo-1617854307432-13950e24ba07",by:"Prchi Palwe",u:"prachipalwe"},
+  ggcharger:{id:"photo-1731616103600-3fe7ccdc5a59",by:"Andrey Matveev",u:"zelebb"},
+  ggcable:{id:"photo-1572721546624-05bf65ad7679",by:"Lucian Alexe",u:"lucian_alexe"},
+  ggpower:{id:"photo-1585995603413-eb35b5f4a50b",by:"Markus Winkler",u:"markuswinkler"},
+  ggbuds:{id:"photo-1590658268037-6bf12165a8df",by:"Daniel Romero",u:"rmrdnl"},
+  aatea:{id:"photo-1627435601361-ec25f5b1d0e5",by:"Laårk Boshoff",u:"laarkstudio"},
+  aaturmeric:{id:"photo-1781773338964-bc0e969d2973",by:"alishefi",u:"alishefi"},
+  aaoil:{id:"photo-1671493229066-f36e86b35841",by:"Denise Chan",u:"elchan"},
+  ssexam:{id:"photo-1606326608606-aa0b62935f2b",by:"Nguyen Dang Hoang Nhu",u:"nguyendhn"},
+  ssguide:{id:"photo-1497633762265-9d179a990aa6",by:"Kimberly Farmer",u:"kimberlyfarmer"},
+  ssvocab:{id:"photo-1517770413964-df8ca61194a6",by:"Jonas Jacobsson",u:"jonasjacobsson"},
+  stfix:{id:"photo-1498050108023-c5249f4df085",by:"Christopher Gower",u:"cgower"},
+  stclub:{id:"photo-1532356884227-66d7c0e9e4c2",by:"ROBIN WORRALL",u:"robin_rednine"},
+  stadmin:{id:"photo-1608222351212-18fe0ec7b13b",by:"path digital",u:"pathdigital"},
+  stdash:{id:"photo-1551288049-bebda4e38f71",by:"Luke Chesser",u:"lukechesser"},
+  storders:{id:"photo-1449247666642-264389f5f5b1",by:"Bench Accounting",u:"benchaccounting"},
+  stpos:{id:"photo-1556740772-1a741367b93e",by:"Blake Wisz",u:"blakewisz"}
 };
 const CATS=[
   {id:"ai",n:"AI & automation",d:"ChatGPT, Claude, Gemini, Midjourney, Cursor",photo:"ai",color:"#10a37f",flag:"chatgpt"},
@@ -4555,6 +4666,8 @@ const brand=SITE.name.join(" ");
 const waLink=t=>`https://wa.me/${SITE.whatsapp}${t?"?text="+encodeURIComponent(t):""}`;
 const phone=n=>"+"+n.slice(0,3)+" "+n.slice(3);
 const purl=(k,w)=>`https://images.unsplash.com/${PHOTO[k].id}?auto=format&fit=crop&w=${w}&q=70`;
+/* v31: real photo for a card; if it fails to load it removes itself and the emoji behind it shows. */
+const pimg=(k,w,alt)=>k&&PHOTO[k]?`<img class="pimg" src="${purl(k,w)}" alt="${esc(alt||"")}" loading="lazy" decoding="async" onerror="this.remove()">`:"";
 const img=(k,w)=>PHOTO[k]?`<img src="${purl(k,w)}" alt="" loading="lazy" onerror="this.remove()">`:"";
 const STATUS={live:["b-live","Available"],request:["b-req","On request"],soon:["b-soon","Supplier being verified"],check:["b-chk","Checking Nepal availability"]};
 const catName=id=>(CATS.find(c=>c.id===id)||{}).n||"";
@@ -4630,7 +4743,7 @@ function renderStatic(){
   $("#fcats").innerHTML=CATS.map(c=>`<a href="#shop-${c.id}">${esc(c.n)}</a>`).join("");
   $$(".stepsList").forEach(o=>o.innerHTML=STEPS.map(s=>`<li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s[2]}</svg></div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></li>`).join(""));
   $$("img[data-src]").forEach(i=>{i.src=purl(i.dataset.src,1200);i.loading="lazy";i.onerror=()=>i.remove()});
-  $("#credits").innerHTML="Photos from Unsplash by "+Object.values(PHOTO).map(p=>`<a href="https://unsplash.com/@${p.u}?utm_source=digital_nepal&utm_medium=referral" target="_blank" rel="noopener">${esc(p.by)}</a>`).join(", ")+".";
+  $("#credits").innerHTML="Photos from Unsplash by "+Object.values(PHOTO).filter((p,i,a)=>a.findIndex(q=>q.u===p.u)===i).map(p=>`<a href="https://unsplash.com/@${p.u}?utm_source=digital_nepal&utm_medium=referral" target="_blank" rel="noopener">${esc(p.by)}</a>`).join(", ")+".";
   const ic=(bg,path)=>`<span class="ic" style="background:${bg}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${path}</svg></span>`;
   $("#contacts").innerHTML=[
     `<a class="ct" href="${waLink("")}" target="_blank" rel="noopener"><span class="ic" style="background:#1fa855;color:#fff"><svg width="22" height="22"><use href="#wa"/></svg></span><div><span>WhatsApp</span><b>${esc(phone(SITE.whatsapp))}</b></div></a>`,
@@ -5329,8 +5442,103 @@ let estK="web1",stDone=false;
 function scaleFrames(root){(root||document).querySelectorAll("iframe[data-tpl]").forEach(f=>{const w=f.hasAttribute("data-ph")?390:1280,box=f.parentElement;const s=box.clientWidth/w;if(s>0)f.style.setProperty("--s",s)})}
 const roFrames=new ResizeObserver(()=>scaleFrames());
 function fillFrames(root){root.querySelectorAll("iframe[data-tpl]").forEach(f=>{if(!f.srcdoc)f.srcdoc=tplDoc(TPL[+f.dataset.tpl]);roFrames.observe(f.parentElement)});scaleFrames(root)}
+/* v31 Studio services, shown like a marketplace. One card per STUDIO package (web, app, auto).
+   g = card title, tpl = template demo used as the picture (web only), c = picture colour, dd = longest delivery in days (for the filter).
+   Basic, Standard and Premium are points inside the package's own price range: low end, middle, high end. Change them here. */
+const STX_META={
+  web0:{g:"I will build a one-page website for your business",tpl:"cafe",dd:14},
+  web1:{g:"I will build a business website with up to 6 pages",tpl:"clinic",dd:28},
+  web2:{g:"I will build an online store with a cart and WhatsApp orders",tpl:"store",dd:42},
+  web3:{g:"I will build your portfolio or CV website",tpl:"folio",dd:7},
+  web4:{g:"I will fix, speed up or redesign your website",c:"#f97316",ph:"stfix",dd:7},
+  app0:{g:"I will build a personal app for Android and iPhone",c:"#6366f1",ph:"appdev",dd:56},
+  app1:{g:"I will build an app for your club, event or study group",c:"#0ea5e9",ph:"stclub",dd:42},
+  app2:{g:"I will build a business app with logins and an admin dashboard",c:"#0f766e",ph:"stadmin",dd:120},
+  auto0:{g:"I will build a live dashboard from your Google Sheets",c:"#8b5cf6",ph:"stdash",dd:14},
+  auto1:{g:"I will automate your orders, forms and emails",c:"#db2777",ph:"storders",dd:10},
+  auto2:{g:"I will build a small business system for your shop or office",c:"#15803d",ph:"stpos",dd:56}};
+const STX_CAT={web:"Websites",app:"Apps",auto:"Dashboards and automation"};
+const STX_TIER=[["basic","Basic","A smaller, simpler version."],["std","Standard","The usual size for most clients."],["pro","Premium","Bigger scope: more pages, screens or features."]];
+const STX_IC={web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M2.5 9h19M6 6.5h.01M8.5 6.5h.01"/></svg>',
+  app:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>',
+  auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 16v-4M12 16V8M17 16v-6"/></svg>'};
+function stxAll(){if(stxAll.L)return stxAll.L;
+  return stxAll.L=ALLPK().map((x,i)=>{const m=STX_META[x.key]||{},g=bGroup(x.key),lo=pkLo(x),hi=pkHi(x),mid=Math.round((lo+hi)/2/1000)*1000;
+    const t=m.tpl?TPL.findIndex(p=>p.id===m.tpl):-1;
+    return{key:x.key,i,g,x,title:m.g||x.n,cat:STX_CAT[g],tpl:t,ph:m.ph,c:m.c||"#d0142f",dd:m.dd||30,lo,hi,price:[lo,mid,hi]}})}
+const stx={q:"",cat:"all",bud:"",del:"",sort:"rec",savedOnly:false,saved:new Set(store.get("stsave")||[]),tier:"std"};
+function stxThumb(v,big){return v.tpl>=0?`<iframe tabindex="-1" sandbox="" data-tpl="${v.tpl}" title=""></iframe><span class="tag">Sample design</span>`:
+  `<span class="stx-art${v.ph?" has-ph":""}" style="--k:${v.c}">${STX_IC[v.g]}<i></i><i></i>${pimg(v.ph,big?900:560,"")}</span>${v.ph?`<span class="tag">${esc(v.cat)}</span>`:""}`}
+function stxFilter(){const q=stx.q.trim().toLowerCase();
+  let L=stxAll().filter(v=>(stx.cat==="all"||v.g===stx.cat)&&(!stx.savedOnly||stx.saved.has(v.key))&&
+    (!stx.bud||(stx.bud==="25"?v.lo<25000:stx.bud==="100"?v.lo>=25000&&v.lo<=100000:v.lo>100000))&&(!stx.del||v.dd<=+stx.del)&&
+    (!q||(v.title+" "+v.x.n+" "+v.x.d+" "+v.cat+" "+v.x.inc.join(" ")).toLowerCase().includes(q.replace(/s$/,""))));
+  if(stx.sort==="lo")L=L.slice().sort((a,b)=>a.lo-b.lo);
+  if(stx.sort==="hi")L=L.slice().sort((a,b)=>b.lo-a.lo);
+  if(stx.sort==="fast")L=L.slice().sort((a,b)=>a.dd-b.dd);
+  return L}
+function stxCard(v){const sv=stx.saved.has(v.key);
+  return`<article class="stx-gig"><button type="button" class="stx-th" data-stxopen="${v.key}" aria-label="Open: ${esc(v.title)}" tabindex="-1">${stxThumb(v)}</button>
+  <div class="stx-b"><div class="stx-sl"><span class="stx-av" aria-hidden="true">DN</span><b>DIGITAL NEPAL Studio</b><em>In-house</em></div>
+  <h3><button type="button" data-stxopen="${v.key}">${esc(v.title)}</button></h3>
+  <span class="stx-dl">${esc(v.cat)} · ${v.x.p?esc(v.x.t):`about ${v.x.h[0]} to ${v.x.h[1]} hours`}</span></div>
+  <div class="stx-f"><button type="button" class="mkx-heart" data-stxsave="${v.key}" aria-pressed="${sv}" aria-label="${sv?"Remove from saved":"Save"}: ${esc(v.title)}">♥</button><small>From</small><b>${rs(v.lo)}</b></div></article>`}
+function renderStx(){if(!$("#stxGrid"))return;const all=stxAll(),cnt=k=>all.filter(v=>k==="all"||v.g===k).length;
+  $("#stxTabs").innerHTML=[["all","All services"],["web","Websites"],["app","Apps"],["auto","Dashboards and automation"]].map(([k,n])=>`<button type="button" data-stxtab="${k}" aria-pressed="${!stx.savedOnly&&stx.cat===k}">${n} <small>${cnt(k)}</small></button>`).join("")+
+    `<button type="button" data-stxtab="saved" aria-pressed="${stx.savedOnly}">Saved <small>${stx.saved.size}</small></button>`;
+  const L=stxFilter(),q=stx.q.trim();
+  $("#stxCount").textContent=q?`${L.length} result${L.length===1?"":"s"} for "${q}"`:`${L.length} service${L.length===1?"":"s"}`;
+  const chips=[];if(q)chips.push(["q",`"${q}"`]);if(stx.bud)chips.push(["bud",$("#stxBud").selectedOptions[0].textContent]);if(stx.del)chips.push(["del",$("#stxDel").selectedOptions[0].textContent]);if(stx.savedOnly)chips.push(["saved","Saved only"]);
+  $("#stxAct").innerHTML=chips.map(([k,l])=>`<button type="button" data-stxdrop="${k}">${esc(l)} ✕</button>`).join("")+(chips.length?`<button type="button" class="mkx-clear" data-stxclear>Clear all</button>`:"");
+  $("#stxGrid").innerHTML=L.length?L.map(stxCard).join(""):`<div class="mkx-empty"><b>${stx.savedOnly&&!stx.saved.size?"You haven't saved anything yet.":"Nothing matches."}</b><br>${stx.savedOnly&&!stx.saved.size?"Tap the heart on any service to keep it here.":"Try fewer filters, or describe your project instead."} <button type="button" class="mkx-clear" data-stxclear>Clear all filters</button></div>`;
+  $("#stxSn").textContent=stx.saved.size;$("#stxSBtn").setAttribute("aria-pressed",stx.savedOnly);
+  fillFrames($("#stxGrid"))}
+function stxPack(v){const ti=STX_TIER.findIndex(t=>t[0]===stx.tier),[,tn,tl]=STX_TIER[ti],inc=v.x.inc;
+  const feats=inc.map((f,j)=>[f,ti>0||j<2]);if(ti===2)feats.push([v.g==="web"?"More pages and sections":v.g==="app"?"More screens and features":"More data, workflows or users",true]);
+  return`<div class="stx-pt" role="group" aria-label="Package">${STX_TIER.map(([k,n])=>`<button type="button" data-stxtier="${k}" aria-pressed="${k===stx.tier}">${n}</button>`).join("")}</div>
+    <div class="stx-pp"><b>${tn}</b><span>${rs(v.price[ti])}</span></div><p>${tl}</p>
+    <span class="dl">⏱ ${v.x.p?esc(v.x.t):`About ${[v.x.h[0],Math.round((v.x.h[0]+v.x.h[1])/2),v.x.h[1]][ti]} hours of work`}</span>
+    <ul class="stx-pf">${feats.map(([f,on])=>`<li${on?"":' class="no"'}>${esc(f)}</li>`).join("")}</ul>
+    <a class="btn" href="#studio" data-tgo="st-estimate" data-stxgo="${v.key}">Continue (${rs(v.price[ti])})</a>
+    <a class="btn ghost" href="${esc(waLink(`Hello ${brand} Studio, I'm interested in "${v.x.n}", ${tn} package (estimate ${rs(v.price[ti])}).`))}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+    <small><b>An estimate, not a quote.</b> You get a fixed price in writing before work starts, then pay a deposit to start and the rest on delivery.</small>`}
+function stxOpen(key){const v=stxAll().find(x=>x.key===key),d=$("#stxDlg");if(!v||!d)return;const sv=stx.saved.has(key);
+  d.innerHTML=`<button type="button" class="mkx-x" data-stxclose aria-label="Close">✕</button><div class="stx-dv"><div class="bd">
+    <div class="stx-sl"><span class="stx-av" aria-hidden="true">DN</span><b>DIGITAL NEPAL Studio</b><span>· ${esc(v.cat)}</span></div>
+    <h2>${esc(v.title)}</h2>
+    <div class="stx-th">${stxThumb(v)}</div>${v.tpl>=0?`<p class="small muted" style="font-size:12.5px">A demo design with a sample name, made by us to show the style. Not a real business.</p>`:""}
+    <h4>About this service</h4><p>${esc(v.x.d)}</p><ul class="inc">${v.x.inc.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+    ${v.g==="web"?`<h4>Every website includes</h4><div class="stx-kit">${STUDIO.kit.slice(0,8).map(([t])=>`<span>${esc(t)}</span>`).join("")}</div>`:""}
+    <h4>How we work</h4><ol><li>You describe the project. We reply with questions and a fixed price in writing.</li><li>You pay a deposit and we start.</li><li>You see progress and ask for changes along the way.</li><li>You pay the rest on delivery. Everything is in your name.</li></ol>
+    <p class="small muted" style="font-size:12.5px;margin-top:12px">Domain and hosting are paid at cost. Paid tools some projects need, and app store fees, are extra.</p></div>
+    <div class="stx-pk" id="stxPk">${stxPack(v)}<button type="button" class="btn ghost" data-stxsave="${key}" aria-pressed="${sv}">♥ ${sv?"Saved":"Save for later"}</button></div></div>`;
+  d.dataset.key=key;if(!d.open){try{d.showModal()}catch(e){d.setAttribute("open","")}}fillFrames(d);
+  try{dnTrack("studio_view",{key})}catch(e){}}
+function stxClose(){const d=$("#stxDlg");if(d&&d.open){try{d.close()}catch(e){d.removeAttribute("open")}}}
+function stxSave(key){stx.saved.has(key)?stx.saved.delete(key):stx.saved.add(key);store.set("stsave",[...stx.saved]);renderStx();
+  const d=$("#stxDlg");if(d&&d.open&&d.dataset.key===key)stxOpen(key)}
+function stxGo(key){const v=stxAll().find(x=>x.key===key);if(!v)return;const tn=STX_TIER.find(t=>t[0]===stx.tier)[1],ti=STX_TIER.findIndex(t=>t[0]===stx.tier);stxClose();
+  const r=$(`input[name=estk][value="${key}"]`);if(r){r.checked=true;bS.k=key;bS.secs=null;bSecsRender()}
+  const m=$("#esMsg");if(m&&!m.value.trim())m.value=`${v.x.n}, ${tn} package (estimate ${rs(v.price[ti])}). `;
+  try{estUpdate()}catch(e){}try{dnTrack("studio_continue",{key,tier:stx.tier})}catch(e){}}
+document.addEventListener("click",e=>{const t=e.target;let b;if(!t.closest)return;
+  if(b=t.closest("[data-stxopen]")){stxOpen(b.dataset.stxopen);return}
+  if(b=t.closest("[data-stxsave]")){stxSave(b.dataset.stxsave);return}
+  if(b=t.closest("[data-stxtier]")){stx.tier=b.dataset.stxtier;const d=$("#stxDlg"),v=stxAll().find(x=>x.key===d.dataset.key);if(v){const sv=stx.saved.has(v.key);$("#stxPk").innerHTML=stxPack(v)+`<button type="button" class="btn ghost" data-stxsave="${v.key}" aria-pressed="${sv}">♥ ${sv?"Saved":"Save for later"}</button>`}return}
+  if(b=t.closest("[data-stxgo]")){stxGo(b.dataset.stxgo);return}
+  if(b=t.closest("[data-stxclose]")){stxClose();return}
+  if(b=t.closest("[data-stxq]")){stx.q=b.dataset.stxq;stx.savedOnly=false;const q=$("#stxQ");if(q)q.value=stx.q;renderStx();const g=$("#st-web");if(g)g.scrollIntoView({behavior:reduced()?"auto":"smooth",block:"start"});return}
+  if(b=t.closest("[data-stxtab]")){const k=b.dataset.stxtab;if(k==="saved")stx.savedOnly=true;else{stx.savedOnly=false;stx.cat=k}renderStx();return}
+  if(b=t.closest("[data-stxdrop]")){const k=b.dataset.stxdrop;if(k==="q"){stx.q="";$("#stxQ").value=""}else if(k==="saved")stx.savedOnly=false;else{stx[k]="";$(k==="bud"?"#stxBud":"#stxDel").value=""}renderStx();return}
+  if(b=t.closest("[data-stxclear]")){Object.assign(stx,{q:"",cat:"all",bud:"",del:"",savedOnly:false});$("#stxQ").value="";$("#stxBud").value="";$("#stxDel").value="";renderStx();return}
+  if(t.closest("#stxSBtn")){stx.savedOnly=!stx.savedOnly;renderStx();return}
+  if(t.id==="stxDlg")stxClose()});
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.id==="stxBud"){stx.bud=t.value;renderStx()}else if(t.id==="stxDel"){stx.del=t.value;renderStx()}else if(t.id==="stxSort"){stx.sort=t.value;renderStx()}});
+(function(){const f=$("#stxForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();stx.q=$("#stxQ").value;stx.savedOnly=false;renderStx();
+  if(stx.q.trim())try{dnTrack("studio_search",{q:stx.q.trim()})}catch(e){}})})();
 function renderStudio(){if(!stDone){stDone=true;
-  $("#stWeb").innerHTML=STUDIO.web.map((x,i)=>pkgCard(x,i,"web")).join("");$("#stApps").innerHTML=STUDIO.apps.map((x,i)=>pkgCard(x,i,"app")).join("");$("#stAuto").innerHTML=(STUDIO.auto||[]).map((x,i)=>pkgCard(x,i,"auto")).join("");$("#stKit").innerHTML=kitHtml();
+  renderStx();$("#stKit").innerHTML=kitHtml();
   $("#stTpls").innerHTML=TPL.map((t,i)=>`<button type="button" class="tpl" data-tpv="${i}" aria-label="Open the ${esc(t.n)} demo"><div class="tpthumb"><iframe tabindex="-1" sandbox="" data-tpl="${i}" title=""></iframe><span class="tag">${esc(t.tag)}</span></div><div class="tb"><b>${esc(t.n)}</b><span>${esc(t.name)} · sample</span></div></button>`).join("");
   renderBuilder()}
   fillFrames($('[data-page="studio"]'));estUpdate();codeStart()}
@@ -5989,7 +6197,10 @@ const MK={cats:[["all","All"],["digital","Digital goods"],["fashion","Fashion"],
   cities:[["Kathmandu",30],["Lalitpur",14],["Bhaktapur",8],["Pokhara",12],["Chitwan",9],["Butwal",7],["Biratnagar",8],["Dharan",6],["Nepalgunj",3],["Dhangadhi",3]],
   channels:["Website","Facebook","Instagram","TikTok","WhatsApp"]};
 let mkCat="all",mkOpen=null;
-const mkItems=v=>v.items.map(([sku,n,price,cost,stock,re,g])=>({sku,n,price,cost,stock,re,g,v}));
+const MK_PH={"PX-01":"pxinvite","PX-02":"pxpreset","PX-03":"pxresume","PX-04":"pxsocial","HW-01":"hwtopi","HW-02":"hwshawl","HW-03":"hwtote","HW-04":"hwfabric",
+  "ME-01":"mechicken","ME-02":"mebuff","ME-03":"tcafe","ME-04":"meachar","GG-01":"ggcharger","GG-02":"ggcable","GG-03":"ggpower","GG-04":"ggbuds",
+  "AA-01":"aatea","AA-02":"aaturmeric","AA-03":"aaoil","SS-01":"ssexam","SS-02":"ssguide","SS-03":"ssvocab"};
+const mkItems=v=>v.items.map(([sku,n,price,cost,stock,re,g])=>({sku,n,price,cost,stock,re,g,v,ph:MK_PH[sku]}));
 const mkStock=it=>it.v.cat==="digital"?["ok","✓ Instant"]:it.stock<=0?["out","✕ Out of stock"]:it.stock<=it.re?["low","▲ Low stock"]:["ok","✓ In stock"];
 /* ---- v27 MARKET BROWSE (eBay-style). Built on the same SAMPLE data in MK; every listing is a sample and nothing can be bought. ---- */
 const MKX_ICON={all:"🛍️",digital:"💾",fashion:"🧣",food:"🥟",electronics:"🔌",wellness:"🌿",books:"📚"};
@@ -6010,7 +6221,7 @@ function mkxFilter(){const q=mkx.q.trim().toLowerCase();let L=mkxAll().filter(it
     best:(a,b)=>(b.inStock-a.inStock)||(b.watch+b.sold/4)-(a.watch+a.sold/4)};
   return L.sort(S[mkx.sort]||S.best)}
 function mkxCard(it){const v=it.v,w=mkx.watch.has(it.id),was=mkxWas(it),[s,l]=mkStock(it);
-  return `<article class="mkx-card" style="--c:${v.c}55"><button type="button" class="mkx-ph" data-mkxopen="${it.id}" aria-label="${esc(it.n)}, quick view"><span class="mk-badge">Sample</span>${it.g}</button>
+  return `<article class="mkx-card" style="--c:${v.c}55"><button type="button" class="mkx-ph" data-mkxopen="${it.id}" aria-label="${esc(it.n)}, quick view"><i class="em" aria-hidden="true">${it.g}</i>${pimg(it.ph,480,it.n)}<span class="mk-badge">Sample</span></button>
   <button type="button" class="mkx-heart" data-mkxw="${it.id}" aria-pressed="${w}" aria-label="${w?"Remove from":"Add to"} watchlist">♥</button>
   <div class="mkx-info"><button type="button" class="mkx-t" data-mkxopen="${it.id}">${esc(it.n)}</button><span class="mkx-cond">${esc(it.cond)} · ${esc(v.n)}</span>
   <div class="mkx-price">${rs(it.price)}${was?`<s>${rs(was)}</s>`:""}</div>
@@ -6028,7 +6239,7 @@ function mkxFilters(){const all=mkxAll(),cnt=f=>all.filter(f).length,conds=["Bra
 function renderMkx(full){if(!$("#mkxGrid"))return;
   if(full!==false){$("#mkxCat").innerHTML=MK.cats.map(([k,n])=>`<option value="${k}"${mkx.cat===k?" selected":""}>${k==="all"?"All categories":esc(n)}</option>`).join("");
     $("#mkxCats").innerHTML=MK.cats.map(([k,n])=>`<button type="button" data-mkxcat="${k}" aria-pressed="${mkx.cat===k}"><i aria-hidden="true">${MKX_ICON[k]||"🛍️"}</i>${esc(k==="all"?"Everything":n)}</button>`).join("");
-    $("#mkxDeals").innerHTML=mkxAll().filter(i=>i.off).map(it=>`<button type="button" class="mkx-deal" data-mkxopen="${it.id}" style="--c:${it.v.c}55"><span class="ph" aria-hidden="true">${it.g}</span><span class="mkx-off">${it.off}% off</span><b>${esc(it.n)}</b><span>${rs(it.price)} <s class="muted small">${rs(mkxWas(it))}</s></span></button>`).join("");
+    $("#mkxDeals").innerHTML=mkxAll().filter(i=>i.off).map(it=>`<button type="button" class="mkx-deal" data-mkxopen="${it.id}" style="--c:${it.v.c}55"><span class="ph" aria-hidden="true"><i class="em">${it.g}</i>${pimg(it.ph,320,"")}</span><span class="mkx-off">${it.off}% off</span><b>${esc(it.n)}</b><span>${rs(it.price)} <s class="muted small">${rs(mkxWas(it))}</s></span></button>`).join("");
     mkxFilters();$("#mkxSort").value=mkx.sort;$("#mkxQ").value=mkx.q}
   const L=mkxFilter(),g=$("#mkxGrid");g.className="mkx-grid"+(mkx.view==="list"?" list":"");
   document.querySelectorAll("[data-mkxview]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mkxview===mkx.view));
@@ -6041,7 +6252,7 @@ function renderMkx(full){if(!$("#mkxGrid"))return;
   g.innerHTML=L.length?L.map(mkxCard).join(""):`<div class="mkx-empty"><b>No sample listings match.</b><br>Try fewer filters or another word. <button type="button" class="mkx-clear" data-mkxclear>Clear all filters</button></div>`}
 function mkxOpen(id){const it=mkxAll().find(i=>i.id===id);if(!it)return;const v=it.v,d=$("#mkxDlg"),was=mkxWas(it),[s,l]=mkStock(it),w=mkx.watch.has(id);
   const more=mkxAll().filter(i=>i.v.id===v.id&&i.id!==id);
-  d.innerHTML=`<button type="button" class="mkx-x" data-mkxclose aria-label="Close">✕</button><div class="mkx-qv" style="--c:${v.c}66"><div class="ph" aria-hidden="true"><span class="mk-badge">Sample listing</span>${it.g}</div>
+  d.innerHTML=`<button type="button" class="mkx-x" data-mkxclose aria-label="Close">✕</button><div class="mkx-qv" style="--c:${v.c}66"><div class="ph"><i class="em" aria-hidden="true">${it.g}</i>${pimg(it.ph,900,it.n)}<span class="mk-badge">Sample listing</span><small class="pcred">Photo for illustration only</small></div>
   <div class="bd"><h2>${esc(it.n)}</h2><span class="mkx-cond">${esc(it.cond)} · ${esc(it.sku)}</span>
   <div class="mkx-price" style="font-size:28px">${rs(it.price)}${was?`<s>${rs(was)}</s><span class="mkx-off">${it.off}% off</span>`:""}</div>
   <span class="mk-st ${s}">${l}</span><span class="mkx-dlv">${esc(MK.dl[v.dl])} · from ${esc(v.city)}</span>
@@ -7028,6 +7239,9 @@ const I18N_RX=[
   [/^(\d+) sections?$/,"$1 खण्ड"],[/^(\d+) orders?$/,"$1 अर्डर"],[/^(\d+) videos?$/,"$1 भिडियो"],[/^(\d+) weeks?$/,"$1 हप्ता"],[/^(\d+) days?$/,"$1 दिन"],[/^(\d+) months?$/,"$1 महिना"],[/^(\d+) min$/,"$1 मिनेट"],
   [/^Worth Rs ([\d,]+) on games and subscriptions$/,"खेल र सब्स्क्रिप्सनमा Rs $1 बराबर"],[/^Readings for (.+)\. Your choice is remembered on this device\.$/,"$1 को राशिफल। तपाईंको छनोट यही उपकरणमा सम्झिइन्छ।"],
   [/^Photo: (.+) \/ Unsplash$/,"फोटो: $1 / Unsplash"],
+  [/^(Open|Save|Remove from saved): (I will .+)$/,(m,a,x)=>({Open:"खोल्नुस्",Save:"राख्नुस्","Remove from saved":"सुरक्षितबाट हटाउनुस्"})[a]+": "+i18nWord(x)],
+  [/^(Websites|Apps|Dashboards and automation) · (.+)$/,(m,c,t)=>i18nWord(c)+" · "+t.replace(/^[Aa]bout /,"लगभग ").replace(/(\d+) to (\d+)/,"$1 देखि $2").replace(/\bweeks?\b/,"हप्ता").replace(/\bmonths?\b/,"महिना").replace(/\bdays?\b/,"दिन").replace(/\bhours?\b/,"घण्टा")],
+  [/^Continue \((Rs [\d,]+)\)$/,"जारी राख्नुस् ($1)"],[/^About (\d+) hours of work$/,"लगभग $1 घण्टाको काम"],[/^Saved \((\d+)\)$/,"सुरक्षित ($1)"],
   [/^(\d+) listings?$/,"$1 काम"],[/^(\d+) results? for "(.+)"$/,"\"$2\" का लागि $1 नतिजा"],
   [/^Sample project: (.+)$/,(m,x)=>"नमुना प्रोजेक्ट: "+i18nWord(x)],[/^(Save|Remove from saved): (.+)$/,(m,a,x)=>i18nWord(a)+": "+i18nWord(x)],
   [/^Application sent for (.+)\. We reply on WhatsApp when there's a match\.$/,(m,x)=>i18nWord(x)+" का लागि आवेदन पठाइयो। मिल्ने काम आउँदा हामी WhatsApp मा जवाफ दिन्छौं।"],
@@ -7067,7 +7281,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=30";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=32";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7174,7 +7388,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
