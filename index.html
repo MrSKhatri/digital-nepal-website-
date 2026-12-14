@@ -2459,6 +2459,74 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 
 /* v31 Studio: service marketplace */
+/* v33 shop storefront, premium */
+[data-page=shop]{--lux:#c9a45c;--lux2:#e8cf96;--ink9:#0c0a0f}
+html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
+.shx-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(22px,3vw,44px);align-items:center;margin:10px 0 40px;padding:clamp(22px,3.4vw,44px);border-radius:30px;overflow:hidden;color:#f5efe6;
+  background:radial-gradient(60% 90% at 0% 0%,#c9a45c2e,transparent 60%),radial-gradient(50% 70% at 100% 100%,#d0142f26,transparent 60%),linear-gradient(160deg,#17131b,#0c0a0f 70%);box-shadow:0 40px 90px -50px #000c,inset 0 0 0 1px #ffffff14}
+.shx-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 72px);mask:linear-gradient(180deg,#000,transparent)}
+.shx-hero>*{position:relative}
+.shx-eye{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#e8cf96;margin:0 0 14px}.shx-eye:before{content:"";width:28px;height:1px;background:#e8cf96}
+.shx-copy .ptitle{font-family:Instrument Serif,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;font-size:clamp(40px,5vw,66px);margin-bottom:14px;color:#fff}
+.shx-copy .ptitle em{font-style:italic;background:linear-gradient(100deg,#e8cf96,#c9a45c 60%,#f3e2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.shx-lead{color:#e9e2d8c7;font-size:16.5px;line-height:1.55;max-width:500px;margin:0 0 22px}.shx-lead b{color:#fff;font-weight:600}
+.shx-search{display:flex;align-items:center;gap:10px;background:#ffffff0f;border:1px solid #ffffff26;border-radius:99px;padding:6px 6px 6px 18px;max-width:500px;backdrop-filter:blur(8px)}
+.shx-search svg{flex:none;color:#e8cf96}.shx-search input{flex:1;min-width:0;border:0;background:transparent;color:#fff;font:inherit;font-size:15px;outline:0;padding:9px 0}.shx-search input::placeholder{color:#ffffff80}
+.shx-search:focus-within{border-color:#e8cf96}
+.shx-search .btn{background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700}
+.shx-trust{list-style:none;margin:24px 0 0;padding:20px 0 0;border-top:1px solid #ffffff1c;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 30px}
+.shx-trust li{display:flex;flex-direction:column;gap:2px}.shx-trust b{font-size:14px;font-weight:600;color:#fff}.shx-trust span{font-size:12px;color:#ffffff8c;letter-spacing:.02em}
+.shx-spot{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:5/4;background:#0b0a0d;box-shadow:0 30px 60px -30px #000,0 0 0 1px #ffffff1f}
+.shx-track{position:absolute;inset:0}
+.shx-sl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:26px;color:#fff;text-decoration:none;opacity:0;transition:opacity .8s;pointer-events:none}
+.shx-sl.on{opacity:1;pointer-events:auto}
+.shx-sl .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);transition:transform 7s linear;filter:saturate(.9)}.shx-sl.on .pimg{transform:scale(1.11)}
+.shx-sl:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 20%,#0c0a0fd9 78%,#0c0a0f)}
+.shx-sl>*:not(.pimg){position:relative;z-index:1}
+.shx-tag{align-self:flex-start;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#e8cf96;border:1px solid #e8cf9666;padding:5px 11px;border-radius:99px;background:#0c0a0f80;backdrop-filter:blur(6px)}
+.shx-sl h3{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.05;margin:2px 0 0;color:#fff}.shx-sl p{margin:0;color:#ffffffbf;font-size:14px}
+.shx-ics{display:flex;gap:10px;margin:6px 0 4px}.shx-ics .appi,.shx-ics>svg{width:50px;height:50px}
+.shx-go{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:13.5px;color:#e8cf96;margin-top:2px;border-bottom:1px solid #e8cf9680;padding-bottom:2px}
+.shx-dots{position:absolute;right:20px;top:20px;z-index:2;display:flex;gap:6px}
+.shx-dots button{width:22px;height:3px;border-radius:99px;border:0;background:#ffffff59;cursor:pointer;padding:0;transition:width .3s,background .3s}.shx-dots button[aria-current=true]{background:#e8cf96;width:40px}
+.shx-sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 16px}
+.shx-sh h2{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:clamp(28px,2.8vw,38px);letter-spacing:-.01em;margin:0;line-height:1.05}
+.shx-sh small{display:block;color:var(--slate);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+.shx-cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:44px}
+.shx-cat{position:relative;aspect-ratio:4/3.1;border-radius:20px;overflow:hidden;border:0;padding:0;cursor:pointer;background:#0c0a0f;color:#fff;text-align:left;font:inherit;box-shadow:0 18px 40px -30px #000c;transition:transform .3s,box-shadow .3s}
+.shx-cat .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1);filter:saturate(.85)}
+.shx-cat:hover{transform:translateY(-3px);box-shadow:0 26px 50px -30px #000}.shx-cat:hover .pimg{transform:scale(1.07)}
+.shx-cat:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#0c0a0fe6);box-shadow:inset 0 0 0 1px #ffffff1a;border-radius:inherit}
+.shx-cat span{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;display:flex;flex-direction:column;gap:2px}.shx-cat b{font-size:15px;font-weight:600;line-height:1.2}.shx-cat small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e8cf96}
+.shx-cat[aria-pressed=true]{box-shadow:0 0 0 2px var(--lux),0 26px 50px -30px #000}
+.shx-shelf{margin-bottom:40px}.shx-arr{display:flex;gap:8px}.shx-arr button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;font-size:20px;line-height:1;transition:border-color .2s,background .2s}.shx-arr button:hover{border-color:var(--lux)}
+.shx-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(196px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;scrollbar-width:none}.shx-row::-webkit-scrollbar{display:none}
+@media (min-width:1100px){.shx-row{grid-auto-columns:calc((100% - 70px)/6)}}
+.shc{scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;padding:18px 16px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+.shc:hover{transform:translateY(-3px);border-color:var(--lux);box-shadow:0 22px 44px -30px #0009}
+.shc .appi,.shc>svg{width:58px;height:58px;margin-bottom:6px}
+.shc b{font-size:15px;font-weight:600;line-height:1.25}.shc small{font-size:12.5px;color:var(--slate);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.shc .shc-p{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:600;color:var(--ink)}
+#shxAll{scroll-margin-top:130px;padding-top:26px;border-top:1px solid var(--line)}
+/* quieter, more refined product cards on the shop */
+[data-page=shop] .grid{gap:18px}
+[data-page=shop] .card{border-radius:22px;border-color:var(--line);box-shadow:0 1px 0 #ffffff08 inset}
+[data-page=shop] .card:hover{border-color:var(--lux);box-shadow:0 30px 60px -36px #000a}
+[data-page=shop] .card .media .ph{opacity:.55}
+[data-page=shop] .card .media .glow{opacity:.18}
+[data-page=shop] .card .body{padding:16px 20px 20px}
+[data-page=shop] .card h3{font-weight:600;letter-spacing:-.01em}
+[data-page=shop] .card .kind{color:var(--slate)}
+[data-page=shop] .card .badge{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;background:transparent;border:1px solid currentColor}
+[data-page=shop] .card .foot{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+[data-page=shop] .card .foot .arrow{border-radius:50%}
+[data-page=shop] .rchip{background:#0c0a0fb3;color:#e8cf96;backdrop-filter:blur(6px)}
+[data-page=shop] .seg button[aria-selected=true]{color:var(--ink)}
+/* real brand images where no app icon is listed */
+.appi.favi>img{background:#fff;padding:13%;object-fit:contain;box-sizing:border-box}
+@media (max-width:980px){.shx-hero{grid-template-columns:1fr}.shx-spot{aspect-ratio:16/10}.shx-cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:620px){.shx-hero{padding:22px 18px;border-radius:24px}.shx-trust{grid-template-columns:1fr 1fr}.shx-cats{grid-template-columns:repeat(2,minmax(0,1fr))}.shx-spot{aspect-ratio:4/5}.shx-row{grid-auto-columns:minmax(168px,62%)}.shx-arr{display:none}.shx-search .btn{display:none}}
+@media (prefers-reduced-motion:reduce){.shx-sl,.shx-sl .pimg,.shx-cat,.shx-cat .pimg,.shc{transition:none}.shx-sl.on .pimg{transform:none}}
 /* v32 consult booking */
 .cs-book{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 70px -40px #0008;align-self:center}
 .cs-bph{height:150px;background:linear-gradient(135deg,#0ea5e9,#0b1020);position:relative;overflow:hidden}.cs-bph .pimg,.cs-dph .pimg,.cs-sph .pimg,.cs-dhd .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -2867,7 +2935,24 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 <section class="page" data-page="shop">
   <div class="phead"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscriptions Shop</span></div>
-    <h1 class="ptitle">Shop</h1>
+    <div class="shx-hero">
+      <div class="shx-copy">
+        <p class="shx-eye">Subscriptions Shop</p>
+        <h1 class="ptitle">Global apps, <em>paid in rupees.</em></h1>
+        <p class="shx-lead"><b id="shxN">100</b> official plans, codes and top-ups, set up on your own account. Pay with eSewa or Khalti.</p>
+        <form class="shx-search" id="shxForm" role="search"><svg width="20" height="20" aria-hidden="true"><use href="#srch"/></svg><input id="shxQ" type="search" placeholder="Netflix, ChatGPT, Free Fire…" aria-label="Search the shop" autocomplete="off"><button class="btn sm" type="submit">Search</button></form>
+        <ul class="shx-trust">
+          <li><b>Your own account</b><span>Only you use it</span></li>
+          <li><b>About 20 minutes</b><span>Most orders</span></li>
+          <li><b>Total in rupees</b><span>Before you pay</span></li>
+        </ul>
+      </div>
+      <div class="shx-spot" id="shxSpot" role="region" aria-roledescription="carousel" aria-label="Featured"><div class="shx-track" id="shxTrack"></div><div class="shx-dots" id="shxDots"></div></div>
+    </div>
+    <div class="shx-sh"><h2>Shop by category</h2></div>
+    <div class="shx-cats" id="shxCats"></div>
+    <div id="shxShelves"></div>
+    <div class="shx-sh" id="shxAll"><h2>All products</h2></div>
     <div class="toolbar">
       <div class="trow">
         <div class="fsearch"><svg width="20" height="20" aria-hidden="true"><use href="#srch"/></svg><input id="fq" type="search" placeholder="Search products" aria-label="Search products" autocomplete="off"><button type="button" id="fqClear" aria-label="Clear search">&times;</button></div>
@@ -4020,6 +4105,7 @@ const PHOTO={
   music:{id:"photo-1599669454699-248893623440",by:"Jason Leung",u:"ninjason"},
   ai:{id:"photo-1562034475-0292da13283a",by:"Clint Patterson",u:"cbpsc1"},
   csbot:{id:"photo-1662974770404-468fd9660389",by:"kuu akura",u:"akurakuu"},
+  cssec:{id:"photo-1614064641938-3bbee52942c7",by:"FlyD",u:"flyd2069"},
   creative:{id:"photo-1586717791821-3f44a563fa4c",by:"Alvaro Reyes",u:"alvarordesign"},
   ktm:{id:"photo-1658437711216-1b55fd9ae096",by:"Sujitabh Chaudhary",u:"suzitav"},
   webdesk:{id:"photo-1486486955648-a4f22566c598",by:"Tran Mau Tri Tam",u:"tranmautritam"},
@@ -4067,16 +4153,16 @@ const PHOTO={
   stpos:{id:"photo-1556740772-1a741367b93e",by:"Blake Wisz",u:"blakewisz"}
 };
 const CATS=[
-  {id:"ai",n:"AI & automation",d:"ChatGPT, Claude, Gemini, Midjourney, Cursor",photo:"ai",color:"#10a37f",flag:"chatgpt"},
+  {id:"ai",n:"AI & automation",d:"ChatGPT, Claude, Gemini, Midjourney, Cursor",photo:"csbot",color:"#10a37f",flag:"chatgpt"},
   {id:"ent",n:"Entertainment",d:"Netflix, Spotify, YouTube, Prime Video",photo:"stream",color:"#e50914",flag:"netflix"},
-  {id:"edu",n:"Education",d:"Coursera, Udemy, Duolingo, Grammarly",photo:"setup",color:"#0056d2",flag:"coursera"},
+  {id:"edu",n:"Education",d:"Coursera, Udemy, Duolingo, Grammarly",photo:"study",color:"#0056d2",flag:"coursera"},
   {id:"design",n:"Design & creative",d:"Adobe, Canva, CapCut, Envato",photo:"creative",color:"#ff3366",flag:"photoshop"},
   {id:"prod",n:"Productivity",d:"Microsoft 365, Notion, Google One",photo:"setup",color:"#7c5cff",flag:"notion"},
   {id:"gaming",n:"Gaming",d:"Free Fire, PUBG, Steam, Roblox, Discord",photo:"gaming",color:"#ff6a1a",flag:"ff"},
-  {id:"biz",n:"Business tools",d:"HubSpot, Semrush, Slack, Zoom",photo:"phone",color:"#ff7a59",flag:"hubspot"},
-  {id:"web",n:"Web & hosting",d:"Hostinger, Namecheap, Cloudflare, Figma",photo:"setup",color:"#f38020",flag:"cloudflare"},
-  {id:"sec",n:"Security",d:"Bitwarden, 1Password, Bitdefender",photo:"phone",color:"#175ddc",flag:"bitwarden"},
-  {id:"fin",n:"Finance & research",d:"TradingView, Statista, AutoCAD, Power BI",photo:"setup",color:"#2962ff",flag:"tradingview"}
+  {id:"biz",n:"Business tools",d:"HubSpot, Semrush, Slack, Zoom",photo:"storders",color:"#ff7a59",flag:"hubspot"},
+  {id:"web",n:"Web & hosting",d:"Hostinger, Namecheap, Cloudflare, Figma",photo:"webdesk",color:"#f38020",flag:"cloudflare"},
+  {id:"sec",n:"Security",d:"Bitwarden, 1Password, Bitdefender",photo:"cssec",color:"#175ddc",flag:"bitwarden"},
+  {id:"fin",n:"Finance & research",d:"TradingView, Statista, AutoCAD, Power BI",photo:"stdash",color:"#2962ff",flag:"tradingview"}
 ];
 /* Exchange rate used to show official prices in rupees */
 const RATE={usd:149.06,date:"7 Dec 2026",src:"Nepal Rastra Bank"};
@@ -4769,7 +4855,10 @@ function brandSvg(p,cls){const I=window.ICONS&&p.id&&ICONS[p.id];if(!I)return"";
   const body=I.b.replace(/id="([^"]+)"/g,(m,a)=>`id="${a}_${n}"`).replace(/url\(#([^)]+)\)/g,(m,a)=>`url(#${a}_${n})`).replace(/href="#([^"]+)"/g,(m,a)=>`href="#${a}_${n}"`);
   return `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${sqShadow}<path d="${SQ}" fill="${A?A[0]:"#fff"}"/><svg x="28" y="28" width="44" height="44" viewBox="0 0 ${I.w} ${I.h}">${body}</svg>${sqGloss}</svg>`}
 const svgIcon=(p,cls="ic3")=>brandSvg(p,cls)||`<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${(ART[p.art]||ART.mono)(col(p),p.art&&p.glyph?p:{glyph:initials(p.name||p.n)})}</svg>`;
-const icon=(p,cls="ic3",big)=>{const a=APPSTORE[p.id],s=svgIcon(p,a?"":cls);return a?`<span class="appi ${cls}">${s}<img src="${big?a.art:a.art.replace("512x512bb","256x256bb")}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span>`:s};
+/* Site icons for brands with no App Store icon or brand mark; the letter tile stays if the image is small or fails. */
+const FAVD={"leonardo":"leonardo.ai","ideogram":"ideogram.ai","krea":"krea.ai","recraft":"recraft.ai","kling":"klingai.com","pika":"pika.art","heygen":"heygen.com","synthesia":"synthesia.io","udio":"udio.com","disneyplus":"disneyplus.com","curiosity":"curiositystream.com","viki":"viki.com","dataquest":"dataquest.io","brilliant":"brilliant.org","masterclass":"masterclass.com","domestika":"domestika.org","frontendmasters":"frontendmasters.com","elsa":"elsaspeak.com","busuu":"busuu.com","cambly":"cambly.com","preply":"preply.com","quillbot":"quillbot.com","speechify":"speechify.com","pcloud":"pcloud.com","pdfexpert":"pdfexpert.com","smallpdf":"smallpdf.com","motionarray":"motionarray.com","artlist":"artlist.io","epidemic":"epidemicsound.com","flaticon":"flaticon.com","placeit":"placeit.net","vistacreate":"create.vista.com","mlbb":"mobilelegends.com","cyberghost":"cyberghostvpn.com","eset":"eset.com","metricool":"metricool.com","later":"later.com","socialpilot":"socialpilot.co","publer":"publer.com","ahrefs":"ahrefs.com","moz":"moz.com","ubersuggest":"neilpatel.com","surfer":"surferseo.com","getresponse":"getresponse.com","hunter":"hunter.io","apollo":"apollo.io","jasper":"jasper.ai","elicit":"elicit.com","scite":"scite.ai","consensus":"consensus.app","koyfin":"koyfin.com","trendspider":"trendspider.com","seekingalpha":"seekingalpha.com","finviz":"finviz.com","simplywallst":"simplywall.st","stockcharts":"stockcharts.com","tradingeconomics":"tradingeconomics.com","barchart":"barchart.com","morningstar":"morningstar.com","lumion":"lumion.com","minitab":"minitab.com"};
+const favIcon=(p,cls)=>{const d=FAVD[p.id];return d&&!(window.ICONS&&ICONS[p.id])?`<span class="appi favi ${cls}">${svgIcon(p,"")}<img src="https://www.google.com/s2/favicons?domain=${d}&sz=128" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="if(this.naturalWidth>=64)this.parentNode.classList.add('ok');else this.remove()" onerror="this.remove()"></span>`:""};
+const icon=(p,cls="ic3",big)=>{const a=APPSTORE[p.id];if(!a){const f=favIcon(p,cls);if(f)return f}const s=svgIcon(p,a?"":cls);return a?`<span class="appi ${cls}">${s}<img src="${big?a.art:a.art.replace("512x512bb","256x256bb")}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span>`:s};
 const kfmt=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,"")+"M":n>=1e3?Math.round(n/1e3)+"K":String(n);
 const rateChip=p=>{const a=APPSTORE[p.id];return a&&a.r?`<span class="rchip" title="App Store rating">★ ${a.r.toFixed(1)}</span>`:""};
 const media=p=>`<div class="ph" style="background:radial-gradient(70% 80% at 50% 35%,${esc(col(p))}55,var(--tile) 80%)"></div><span class="glow"></span>${icon(p,"ic3",1)}${rateChip(p)}`;
@@ -4845,6 +4934,39 @@ function renderGrid(append){
   const left=list.length-shop.limit,m=$("#more");m.hidden=left<=0;m.textContent=`Show ${Math.min(left,24)} more`;
   $("#count").textContent=`${list.length} of ${PRODUCTS.length} services`;
   $("#fqClear").style.display=shop.q?"block":"none";
+  shxSync();
+}
+/* v33 shop storefront */
+const SHX_SPOT=[
+  {cat:"ai",ph:"csbot",t:"AI tools",h:"ChatGPT, Claude and Gemini",p:"Plans set up on your own account, paid in rupees.",ids:["chatgpt","claude","gemini"]},
+  {cat:"ent",ph:"stream",t:"Entertainment",h:"Netflix, Spotify and YouTube",p:"Premium on your own email, not a shared login.",ids:["netflix","spotify","youtube"]},
+  {cat:"gaming",ph:"gaming",t:"Gaming",h:"Free Fire, PUBG and Steam",p:"Top-ups to your player ID and gift codes.",ids:["ff","pubg","steam"]}
+];
+const shx={on:false,i:0,t:0,hold:false};
+const shxByPop=f=>PRODUCTS.filter(f).sort((a,b)=>(a.pop||999)-(b.pop||999)).slice(0,12);
+const shxCard=p=>`<a class="shc" href="#p-${esc(p.id)}">${icon(p,"")}<b>${esc(p.name)}</b><small>${esc(p.kind)}</small><span class="shc-p">${esc(fromPrice(p)[0])}</span></a>`;
+function shxShow(i){const sl=$$("#shxTrack .shx-sl"),d=$$("#shxDots button");if(!sl.length)return;shx.i=(i+sl.length)%sl.length;sl.forEach((e,k)=>{e.classList.toggle("on",k===shx.i);e.setAttribute("aria-hidden",k!==shx.i);e.tabIndex=k===shx.i?0:-1});d.forEach((b,k)=>b.setAttribute("aria-current",k===shx.i))}
+function shxInit(){
+  if(shx.on)return;shx.on=true;
+  $("#shxN").textContent=PRODUCTS.length;
+  $("#shxTrack").innerHTML=SHX_SPOT.map((x,i)=>`<a class="shx-sl" href="#shop-${x.cat}" data-shcat="${x.cat}" aria-label="${esc(x.t)}: ${esc(x.h)}">${pimg(x.ph,900,"")}<span class="shx-tag">${esc(x.t)}</span><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p><span class="shx-ics">${x.ids.map(id=>PRODUCTS.find(p=>p.id===id)).filter(Boolean).map(p=>icon(p,"")).join("")}</span><span class="shx-go">Shop ${esc(x.t)} <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></span></a>`).join("");
+  $("#shxDots").innerHTML=SHX_SPOT.map((x,i)=>`<button type="button" aria-label="Show ${esc(x.t)}"></button>`).join("");
+  $$("#shxDots button").forEach((b,i)=>b.addEventListener("click",()=>shxShow(i)));
+  shxShow(0);
+  const sp=$("#shxSpot");["mouseenter","focusin"].forEach(e=>sp.addEventListener(e,()=>shx.hold=true));["mouseleave","focusout"].forEach(e=>sp.addEventListener(e,()=>shx.hold=false));
+  if(!matchMedia("(prefers-reduced-motion: reduce)").matches)shx.t=setInterval(()=>{if(!shx.hold&&route.page==="shop"&&!document.hidden)shxShow(shx.i+1)},6000);
+  $("#shxCats").innerHTML=CATS.map(c=>`<button class="shx-cat" type="button" data-shcat="${c.id}" style="--k:${c.color}" aria-pressed="false">${pimg(c.photo,500,"")}<span><b>${esc(c.n)}</b><small><i>${PRODUCTS.filter(p=>p.cat===c.id).length}</i> products</small></span></button>`).join("");
+  const S=[["Top picks","Our featured order",shxByPop(p=>p.pop)],["Game top-ups","Diamonds, UC and gift codes",shxByPop(p=>p.cat==="gaming")],["For study and work","Learning and office apps",shxByPop(p=>p.cat==="edu"||p.cat==="prod")]];
+  $("#shxShelves").innerHTML=S.filter(x=>x[2].length).map(([h,sub,l],i)=>`<section class="shx-shelf" aria-labelledby="shxH${i}"><div class="shx-sh"><div><h2 id="shxH${i}">${esc(h)}</h2><small>${esc(sub)}</small></div><div class="shx-arr"><button type="button" data-shmv="-1" aria-label="Scroll left">&lsaquo;</button><button type="button" data-shmv="1" aria-label="Scroll right">&rsaquo;</button></div></div><div class="shx-row">${l.map(shxCard).join("")}</div></section>`).join("");
+  $$("#shxShelves [data-shmv]").forEach(b=>b.addEventListener("click",()=>{const r=b.closest(".shx-shelf").querySelector(".shx-row");r.scrollBy({left:+b.dataset.shmv*r.clientWidth*.8,behavior:"smooth"})}));
+  document.addEventListener("click",e=>{const a=e.target.closest("[data-shcat]");if(!a||route.page!=="shop")return;e.preventDefault();shop.q="";$("#fq").value="";setCat(a.dataset.shcat);$("#shxAll").scrollIntoView({behavior:"smooth",block:"start"})});
+  $("#shxForm").addEventListener("submit",e=>{e.preventDefault();const v=$("#shxQ").value.trim();$("#fq").value=v;shop.q=v;setCat("all");$("#shxAll").scrollIntoView({behavior:"smooth",block:"start"})});
+}
+function shxSync(){
+  try{shxInit()}catch(e){return}
+  const plain=shop.cat==="all"&&!shop.q&&shop.avail==="all";
+  $("#shxShelves").hidden=!plain;
+  $$("#shxCats [data-shcat]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.shcat===shop.cat));
 }
 function setCat(id,focus){shop.cat=id;shop.limit=24;history.replaceState(null,"","#"+(id==="all"?"shop":"shop-"+id));renderSeg();renderGrid();if(focus)$(`#seg [data-cat="${id}"]`).focus()}
 $("#fq").addEventListener("input",e=>{shop.q=e.target.value.trim();shop.limit=24;renderGrid()});
@@ -7402,7 +7524,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=33";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=34";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7509,7 +7631,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Top picks follows the existing Featured order, not sales. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
