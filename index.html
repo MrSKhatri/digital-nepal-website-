@@ -2460,6 +2460,107 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 
 /* v31 Studio: service marketplace */
+/* v34 DLEP, premium */
+[data-page=courses]{--lux:#c9a45c;--lux2:#e8cf96}
+html[data-theme=light] [data-page=courses]{--lux:#9a7330;--lux2:#b8904a}
+.dlx-ph{padding-bottom:0}
+.dlx-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(22px,3vw,44px);align-items:center;margin:10px 0 40px;padding:clamp(22px,3.4vw,44px);border-radius:30px;overflow:hidden;color:#f5efe6;
+  background:radial-gradient(60% 90% at 0% 0%,#c9a45c2e,transparent 60%),radial-gradient(50% 70% at 100% 100%,#2563eb22,transparent 60%),linear-gradient(160deg,#17131b,#0c0a0f 70%);box-shadow:0 40px 90px -50px #000c,inset 0 0 0 1px #ffffff14}
+.dlx-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 72px);mask:linear-gradient(180deg,#000,transparent)}
+.dlx-hero>*{position:relative}
+.dlx-eye{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#e8cf96;margin:0 0 14px}.dlx-eye:before{content:"";width:28px;height:1px;background:#e8cf96}
+.dlx-copy .ptitle{font-family:Instrument Serif,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;font-size:clamp(40px,5vw,64px);margin-bottom:14px;color:#fff}
+.dlx-copy .ptitle em{font-style:italic;background:linear-gradient(100deg,#e8cf96,#c9a45c 60%,#f3e2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dlx-lead{color:#e9e2d8c7;font-size:16.5px;line-height:1.55;max-width:500px;margin:0 0 22px}.dlx-lead b{color:#fff;font-weight:600}
+.dlx-search{display:flex;align-items:center;gap:10px;background:#ffffff0f;border:1px solid #ffffff26;border-radius:99px;padding:6px 6px 6px 18px;max-width:500px;backdrop-filter:blur(8px)}
+.dlx-search svg{flex:none;color:#e8cf96}.dlx-search input{flex:1;min-width:0;border:0;background:transparent;color:#fff;font:inherit;font-size:15px;outline:0;padding:9px 0}.dlx-search input::placeholder{color:#ffffff80}
+.dlx-search:focus-within{border-color:#e8cf96}
+.dlx-search .btn{background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700}
+.dlx-ask{margin:12px 0 0;font-size:13.5px;color:#ffffffa6}.dlx-ask a{color:#e8cf96;font-weight:600}
+.dlx-trust{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid #ffffff1c;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 30px}
+.dlx-trust li{display:flex;flex-direction:column;gap:2px}.dlx-trust b{font-size:14px;font-weight:600;color:#fff}.dlx-trust span{font-size:12px;color:#ffffff8c;letter-spacing:.02em}
+.dlx-feat{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:430px}
+.dlf{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:6px;padding:16px;border-radius:20px;overflow:hidden;color:#fff;text-decoration:none;background:linear-gradient(135deg,var(--c),#0c0a0f);box-shadow:0 24px 50px -30px #000,0 0 0 1px #ffffff1f;isolation:isolate}
+.dlf-big{grid-row:1/3;padding:24px}
+.dlf .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1);filter:saturate(.85)}
+.dlf:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0c0a0f33,#0000 30%,#0c0a0fe0 82%)}
+.dlf:hover .pimg{transform:scale(1.06)}
+.dlf-tag{position:absolute;left:14px;top:14px;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#e8cf96;border:1px solid #e8cf9666;padding:5px 10px;border-radius:99px;background:#0c0a0f80;backdrop-filter:blur(6px)}
+.dlf-big .dlf-tag{left:20px;top:20px}
+.dlf h3{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:22px;line-height:1.05;margin:0;color:#fff}.dlf-big h3{font-size:clamp(32px,3.2vw,46px)}
+.dlf p{margin:0;font-size:14px;color:#ffffffc7;max-width:34ch}.dlf-m{font-size:12px;color:#ffffffa6;letter-spacing:.04em}
+.dlf-go{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:13.5px;color:#e8cf96;margin-top:4px;border-bottom:1px solid #e8cf9680;padding-bottom:2px}
+.dlf:not(.dlf-big) p,.dlf:not(.dlf-big) .dlf-go{display:none}
+.dlx-band{padding-top:8px}
+.dlx-sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 16px}
+.dlx-sh h2{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:clamp(28px,2.8vw,38px);letter-spacing:-.01em;margin:0;line-height:1.05}
+.dlx-sh small{display:block;color:var(--slate);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+.dlx-pv{display:inline-block;vertical-align:middle;font:700 10.5px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--lux);border:1px solid var(--lux);padding:5px 9px;border-radius:99px;margin-left:8px}
+.dlx-goals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:44px}
+.dlx-goal{position:relative;display:block;aspect-ratio:4/3.1;border-radius:20px;overflow:hidden;border:0;padding:0;cursor:pointer;background:#0c0a0f;color:#fff;text-align:left;font:inherit;text-decoration:none;box-shadow:0 18px 40px -30px #000c;transition:transform .3s,box-shadow .3s}
+.dlx-goal .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1);filter:saturate(.85)}
+.dlx-goal:hover{transform:translateY(-3px);box-shadow:0 26px 50px -30px #000}.dlx-goal:hover .pimg{transform:scale(1.07)}
+.dlx-goal:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#0c0a0fe6);box-shadow:inset 0 0 0 1px #ffffff1a;border-radius:inherit}
+.dlx-goal span{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;display:flex;flex-direction:column;gap:2px}.dlx-goal b{font-size:15px;font-weight:600;line-height:1.2}.dlx-goal small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e8cf96}.dlx-goal small i{font-style:normal}
+.dlx-goal[aria-pressed=true]{box-shadow:0 0 0 2px var(--lux),0 26px 50px -30px #000}
+.dlx-bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.dlx-bar .seg{margin:0}
+.dlx-find{flex:1;min-width:200px;display:flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:99px;padding:0 14px;background:var(--card);color:var(--slate)}
+.dlx-find input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;font-size:14.5px;padding:10px 0;outline:0}.dlx-find:focus-within{border-color:var(--lux)}
+.dlx-sort{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--slate)}.dlx-sort select{border:1px solid var(--line2);border-radius:99px;padding:9px 12px;background:var(--card);color:var(--ink);font:inherit;font-size:13.5px}
+.dlx-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.dlc.crs{padding:0;gap:0;border-radius:18px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.dlc.crs:before{display:none}
+.dlc.crs:hover{border-color:var(--lux);box-shadow:0 26px 50px -34px #000a}
+.dlc-ph{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,var(--c),#0c0a0f);overflow:hidden}
+.dlc-ph .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.dlc:hover .dlc-ph .pimg{transform:scale(1.05)}
+.dlc-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 50%,#0c0a0f99)}
+.dlc-gl{position:absolute;left:12px;bottom:10px;z-index:1;min-width:38px;height:38px;padding:0 9px;border-radius:11px;display:grid;place-items:center;background:var(--c);color:#fff;font:800 14px Bricolage Grotesque,sans-serif;box-shadow:0 8px 18px -8px #000}
+.dlc-tag{position:absolute;right:10px;top:10px;z-index:1;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e8cf96;border:1px solid #e8cf9666;padding:4px 9px;border-radius:99px;background:#0c0a0fa6;backdrop-filter:blur(6px)}
+.dlc-b{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px;flex:1}
+.dlc-pv{display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);font-weight:600}.dlc-pv i{font-style:normal;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;font-size:8.5px;letter-spacing:0;font-weight:800}
+.dlc-b>b{font-size:17px;line-height:1.25}
+.dlc-l{font-size:13.5px;color:var(--soft);line-height:1.45}
+.dlc-m{display:flex;flex-wrap:wrap;gap:6px}.dlc-m span{font-size:12px;padding:4px 9px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--soft)}
+.dlc-p{display:block;height:5px;border-radius:99px;background:var(--line);overflow:hidden}.dlc-p i{display:block;height:100%;background:linear-gradient(90deg,#c9a45c,#e8cf96);border-radius:inherit;transition:width .4s}
+.dlc-pt{font-size:12px;color:var(--slate)}.dlc-pt b{color:var(--lux)}
+.dlc-f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid var(--line)}.dlc-f em{font-style:normal;font-size:12px;color:var(--slate)}.dlc-f b{font-size:13.5px;color:var(--lux)}
+.dlx-empty{margin:22px 0 0;padding:20px;border-radius:18px;border:1px dashed var(--line2);color:var(--slate);text-align:center}.dlx-empty button{border:0;background:none;color:var(--lux);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.dlm-intro{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:clamp(20px,3vw,32px);border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.dlm-intro h3{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:28px;margin:0 0 8px}.dlm-intro p{margin:0;color:var(--soft)}
+.dlm-add{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}.dlm-add label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--slate);flex:1;min-width:200px}
+.dlm-add select{border:1px solid var(--line2);border-radius:12px;padding:10px 12px;background:var(--bg2);color:var(--ink);font:inherit}
+.dlm-add .btn{background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700}
+.dlm-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px;margin-bottom:18px}
+.dlm{display:grid;grid-template-columns:120px minmax(0,1fr);border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.dlm-ph{position:relative;background:linear-gradient(135deg,var(--c),#0c0a0f);min-height:120px}.dlm-ph .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dlm-b{padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.dlm-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.dlm-h small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lux)}.dlm-h h3{margin:2px 0 0;font-size:17px}
+.dlm-pc{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:32px;line-height:1;color:var(--lux)}
+.dlm-ct{font-size:12px;color:var(--slate)}
+.dlm-syl summary{cursor:pointer;font-weight:600;font-size:13.5px}
+.dlm-syl ol{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;max-height:280px;overflow:auto}
+.dlm-syl label{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:8px 10px;border-radius:12px;border:1px solid var(--line)}
+.dlm-syl input{accent-color:#c9a45c;margin-top:3px;width:16px;height:16px;flex:none}
+.dlm-syl label>span{display:flex;flex-direction:column;gap:2px}.dlm-syl b{font-size:13px}.dlm-syl small{font-size:12px;color:var(--slate)}
+.dlm-syl input:checked+span b{text-decoration:line-through;text-decoration-color:var(--lux)}
+.dlm-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.dlm-x{border:0;background:none;color:var(--slate);font:inherit;font-size:12.5px;text-decoration:underline;cursor:pointer;margin-left:auto}
+.dlm-cert{background:linear-gradient(180deg,#e8cf96,#c9a45c)!important;color:#1b1408!important;border:0!important;font-weight:700}
+.dlcert{position:relative;overflow:hidden;text-align:center;padding:36px 24px 28px;margin:6px 0 16px;border-radius:14px;color:#2a1f0e;background:radial-gradient(80% 60% at 50% 0%,#fffaf0,#f6ecd6);box-shadow:inset 0 0 0 2px #c9a45c,inset 0 0 0 8px #f6ecd6,inset 0 0 0 9px #c9a45c99}
+.dlcert p{margin:4px 0;font-size:14px}
+.dlcert .dlcert-org{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#8a6a2c}
+.dlcert h2{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:34px;margin:8px 0 14px;color:#2a1f0e}
+.dlcert .dlcert-nm{font-family:Instrument Serif,Georgia,serif;font-style:italic;font-size:30px;color:#7a5a1e;border-bottom:1px solid #c9a45c;display:inline-block;padding:0 16px 4px;margin:6px 0 10px}
+.dlcert .dlcert-c{font-weight:700;font-size:18px}.dlcert .dlcert-d{color:#6b5a3e;font-size:12.5px}
+.dlcert-sig{display:flex;justify-content:space-around;gap:12px;margin-top:22px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6b5a3e}.dlcert-sig span{border-top:1px solid #c9a45c;padding-top:6px;min-width:110px}
+.dlcert-wm{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(48px,10vw,78px);font-weight:800;letter-spacing:.2em;color:#c9a45c2b;transform:rotate(-16deg);pointer-events:none}
+.dlcert-note{margin-top:10px}
+[data-page=courses] .head h2{font-family:Instrument Serif,Georgia,serif;font-weight:400}
+[data-page=courses] .dp.hot{border-color:var(--lux);box-shadow:0 0 0 1px var(--lux),0 30px 60px -40px #000}
+[data-page=courses] .dp .crtag{background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408}
+@media (max-width:980px){.dlx-hero{grid-template-columns:1fr}.dlx-feat{min-height:360px}.dlx-goals{grid-template-columns:repeat(3,minmax(0,1fr))}.dlm-intro{grid-template-columns:1fr}}
+@media (max-width:600px){.dlx-feat{grid-template-columns:1fr 1fr;grid-template-rows:230px 150px;min-height:0}.dlf-big{grid-row:auto;grid-column:1/3}.dlx-goals{grid-template-columns:repeat(2,minmax(0,1fr))}.dlx-trust{grid-template-columns:repeat(3,auto);gap:8px 16px}.dlm{grid-template-columns:1fr}.dlm-ph{min-height:110px}.dlm-list{grid-template-columns:1fr}.dlx-sort{margin-left:auto}}
 /* v33 shop storefront, premium */
 [data-page=shop]{--lux:#c9a45c;--lux2:#e8cf96;--ink9:#0c0a0f}
 html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
@@ -3234,19 +3335,39 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="courses">
-  <div class="chero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap chgrid">
-    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Distance Learning (DLEP)</span></div>
-      <p class="eyebrow">DIGITAL NEPAL Courses</p>
-      <h1 class="ptitle" style="max-width:15ch">Pass the test. <em>Start your next chapter.</em></h1>
-      <p class="lead">Live online classes for English tests, languages and careers. Small batches, a practice test every week and a teacher who knows your name. Pay in rupees with eSewa or Khalti.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#cq" data-tgo="cq">Join the next batch <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#crs-list" data-tgo="crs-list">See courses</a></div>
-      <p class="muted small" style="margin-top:16px;max-width:56ch">New batches are forming now. We confirm the teacher, timing and fee on WhatsApp before you pay.</p>
+  <div class="phead dlx-ph"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Distance Learning (DLEP)</span></div>
+    <div class="dlx-hero">
+      <div class="dlx-copy">
+        <p class="dlx-eye">Distance Learning (DLEP)</p>
+        <h1 class="ptitle">Learn live, from home. <em>Pass with confidence.</em></h1>
+        <p class="dlx-lead"><b id="dlxN">11</b> courses for English tests, languages, careers and business. Small live batches, a teacher who knows your name and a mock test every week.</p>
+        <form class="dlx-search" id="dlxForm" role="search" autocomplete="off"><svg width="20" height="20" aria-hidden="true"><use href="#srch"/></svg><input id="dlxQ" type="search" placeholder="IELTS, Korean, computer…" aria-label="Search courses" maxlength="40"><button class="btn sm" type="submit">Search</button></form>
+        <p class="dlx-ask">Not sure which course fits? <a href="#cq" data-tgo="cq">Ask us on WhatsApp</a></p>
+        <ul class="dlx-trust">
+          <li><b>Live on Zoom</b><span>5 days a week</span></li>
+          <li><b>Weekly mock test</b><span>With feedback</span></li>
+          <li><b>Pay in rupees</b><span>eSewa or Khalti</span></li>
+        </ul>
+      </div>
+      <div class="dlx-feat" id="dlxFeat"></div>
     </div>
-    <div class="board" aria-hidden="true"><div class="bd3"><span class="gl g1">あ</span><span class="gl g2">한</span><span class="gl g3">IELTS</span><span class="gl g4">Ä</span><span class="gl g5">PTE</span><span class="gl g6">★</span><span class="gl g7">N5</span><span class="gl g8">Band 7</span><div class="paper"><b>Weekly mock test</b><i></i><i></i><i style="width:60%"></i><span class="score">7.0</span></div></div></div>
-  </div></div></div>
-  <div class="band" id="crs-list" style="padding-top:28px"><div class="wrap">
-    <div class="seg cseg" role="group" aria-label="Filter courses"><button type="button" data-cf="all" aria-pressed="true">All</button><button type="button" data-cf="test" aria-pressed="false">English tests</button><button type="button" data-cf="lang" aria-pressed="false">Languages</button><button type="button" data-cf="career" aria-pressed="false">Careers</button><button type="button" data-cf="biz" aria-pressed="false">Business and mind</button></div>
-    <div class="crsgrid" id="crsGrid"></div>
+  </div></div>
+  <div class="band dlx-band" id="crs-list"><div class="wrap">
+    <div class="dlx-sh"><div><h2>Explore by goal</h2><small>Tap a goal to see its courses</small></div></div>
+    <div class="dlx-goals" id="dlxGoals"></div>
+    <div class="dlx-sh" id="dlx-cat"><div><h2>All courses</h2><small id="dlxCount" aria-live="polite"></small></div></div>
+    <div class="dlx-bar">
+      <div class="seg cseg" role="group" aria-label="Filter courses"><button type="button" data-cf="all" aria-pressed="true">All</button><button type="button" data-cf="test" aria-pressed="false">English tests</button><button type="button" data-cf="lang" aria-pressed="false">Languages</button><button type="button" data-cf="career" aria-pressed="false">Careers</button><button type="button" data-cf="biz" aria-pressed="false">Business and mind</button></div>
+      <label class="dlx-find"><svg width="18" height="18" aria-hidden="true"><use href="#srch"/></svg><input id="dlxFind" type="search" placeholder="Search courses" aria-label="Search courses" maxlength="40"></label>
+      <label class="dlx-sort"><span>Sort</span> <select id="dlxSort"><option value="rec">Recommended</option><option value="az">A to Z</option><option value="short">Shortest first</option></select></label>
+    </div>
+    <div class="crsgrid dlx-grid" id="crsGrid"></div>
+    <p class="dlx-empty" id="dlxEmpty" hidden><span>No course matches that search.</span> <button type="button" data-dlxclear>Show all courses</button></p>
+  </div></div>
+  <div class="band alt" id="dlx-my"><div class="wrap">
+    <div class="dlx-sh"><div><h2>My learning <span class="dlx-pv">Preview</span></h2><small>Saved on this device</small></div></div>
+    <div id="dlxMy"></div>
   </div></div>
   <div class="band"><div class="wrap"><div class="head"><div><p class="eyebrow">Distance learning packages</p><h2>Learn from <em>anywhere.</em></h2><p class="lead" style="margin:0">Self-paced, live online, or live with 1-to-1 coaching. Available for every course.</p></div></div><div id="crsDist"></div></div></div>
   <div class="band alt"><div class="wrap"><div class="head"><div><p class="eyebrow">Helpline</p><h2>Talk to an <em>instructor.</em></h2><p class="lead" style="margin:0">Questions about levels, batches or the exam? Call or message.</p></div></div><div class="insts" id="crsInst"></div></div></div>
@@ -4111,6 +4232,16 @@ const PHOTO={
   ktm:{id:"photo-1658437711216-1b55fd9ae096",by:"Sujitabh Chaudhary",u:"suzitav"},
   webdesk:{id:"photo-1486486955648-a4f22566c598",by:"Tran Mau Tri Tam",u:"tranmautritam"},
   appdev:{id:"photo-1512941937669-90a1b58e7e9c",by:"William Hook",u:"williamtm"},
+  dljp:{id:"photo-1486303954368-398fea0e72cd",by:"Niketh Vellanki",u:"thenikyv"},
+  dlkr:{id:"photo-1533577116850-9cc66cad8a9b",by:"Ciaran O'Brien",u:"icidius"},
+  dlde:{id:"photo-1587330979470-3595ac045ab0",by:"Florian Wehde",u:"florianwehde"},
+  dlpte:{id:"photo-1515378960530-7c0da6231fb1",by:"Christin Hume",u:"christinhumephoto"},
+  dlen:{id:"photo-1604881988758-f76ad2f7aac1",by:"Priscilla Du Preez",u:"priscilladupreez"},
+  dlcadet:{id:"photo-1607962837359-5e7e89f86776",by:"Gabin Vallet",u:"gabinvallet"},
+  dlcode:{id:"photo-1555066931-4365d14bab8c",by:"Arnold Francisca",u:"clark_fransa"},
+  dlbiz:{id:"photo-1753351052617-62818ffc9173",by:"Vitaly Gariev",u:"silverkblack"},
+  dltalk:{id:"photo-1505373877841-8d25f7d46678",by:"Teemu Paananen",u:"xteemu"},
+  dlpsy:{id:"photo-1559757148-5c350d0d3c56",by:"Robina Weermeijer",u:"averey"},
   tcafe:{id:"photo-1534422298391-e4f8c172dddb",by:"Abhishek Sanwa Limbu",u:"abhishek_sanwa"},
   tclinic:{id:"photo-1629909613654-28e377c37b09",by:"Benyamin Bohlouli",u:"benyamin_bohlouli"},
   ttrek:{id:"photo-1697746149225-63a33bcb2ea4",by:"Dylan Shaw",u:"dylanshaw"},
@@ -6007,11 +6138,53 @@ function codeStart(){if(codeDone||!$("#codeTxt"))return;const total=CODE.reduce(
 
 /* ---------- online courses ---------- */
 let crsF="all",crsI=0,crsLast=null;
-function courseCard(c,i){return `<a class="crs" href="${hubHref(c)}" style="--c:${c.c}" data-g="${c.g}"><span class="cg" aria-hidden="true">${esc(c.glyph)}</span><span class="ct"><small>${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])}</small><b>${esc(c.n)}</b><span>${esc(c.line)}</span></span><span class="cm"><span>${esc(c.lvl)}</span><span>${esc(c.dur)}</span><span>${esc(c.mode)}</span></span><span class="cf"><b>${c.fee?rs(c.fee):"Fee on WhatsApp"}</b><em>Open course <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></em></span></a>`}
-function renderCourses(){$("#crsGrid").innerHTML=COURSES.map(courseCard).join("");$("#crsDist").innerHTML=distHtml("");
+/* v34: DLEP catalog. DLX_PH = a PHOTO key per course. DLX_WK = rough length in weeks, only for "Shortest first".
+   DLX_FEAT = the three courses in the header. DLX_KW = extra search words. */
+const DLX_PH={ielts:"iexam",pte:"dlpte",japanese:"dljp",korean:"dlkr",german:"dlde",english:"dlen",cadet:"dlcadet",computer:"dlcode",entrepreneur:"dlbiz",communication:"dltalk",psychology:"dlpsy"};
+const DLX_WK={ielts:8,pte:6,japanese:13,korean:13,german:9,english:6,cadet:8,computer:6,entrepreneur:6,communication:4,psychology:6};
+const DLX_FEAT=["ielts","korean","japanese"];
+const DLX_KW={ielts:"band english abroad study",pte:"pearson english abroad",japanese:"jlpt japan nihongo n5 n4",korean:"eps topik korea hangul work",german:"deutsch germany nursing a1 b1",english:"speaking conversation interview",cadet:"army police fitness entrance",computer:"coding web excel office it",entrepreneur:"business startup shop",communication:"public speaking presentation writing",psychology:"mind habits behaviour"};
+const DLX_GN={test:"English test",lang:"Language",career:"Career",biz:"Business and mind"};
+const DLX_GOALS=[{g:"test",n:"English tests",ph:"study"},{g:"lang",n:"Languages",ph:"dljp"},{g:"career",n:"Careers",ph:"dlcode"},{g:"biz",n:"Business and mind",ph:"dltalk"}];
+let dlxQv="";
+const dlxSt=()=>store.get("dlep")||{};
+const dlxSteps=id=>PLANS[id]||[["Step 1","Level check","A short test so you join the right batch."],["Step 2","Core lessons","Live classes on the main topics."],["Step 3","Practice tasks","Homework with feedback from your teacher."],["Step 4","Final test","A last test to see how far you've come."]];
+function dlxPct(id){const s=dlxSt()[id];return s?Math.round(s.length/dlxSteps(id).length*100):null}
+function courseCard(c,i){const p=dlxPct(c.id);return `<a class="crs dlc" href="${hubHref(c)}" style="--c:${c.c}" data-g="${c.g}" data-id="${c.id}"><span class="dlc-ph">${pimg(DLX_PH[c.id],600,"")}<span class="dlc-gl" aria-hidden="true">${esc(c.glyph)}</span><span class="dlc-tag">${esc(DLX_GN[c.g])}</span></span><span class="dlc-b"><small class="dlc-pv"><i aria-hidden="true">DN</i>DIGITAL NEPAL</small><b>${esc(c.n)}</b><span class="dlc-l">${esc(c.line)}</span><span class="dlc-m"><span>${esc(c.lvl)}</span><span>${esc(c.dur)}</span></span>${p!==null?`<span class="dlc-p"><i style="width:${p}%"></i></span><small class="dlc-pt"><b>${p}%</b> <span>done on this device</span></small>`:""}<span class="dlc-f"><em>Live on Zoom</em><b>${c.fee?rs(c.fee):"Fee on WhatsApp"}</b></span></span></a>`}
+function dlxRender(){const by=($("#dlxSort")||{}).value||"rec",L=COURSES.slice();
+  if(by==="az")L.sort((a,b)=>a.n.localeCompare(b.n));else if(by==="short")L.sort((a,b)=>(DLX_WK[a.id]||99)-(DLX_WK[b.id]||99));
+  $("#crsGrid").innerHTML=L.map(courseCard).join("");dlxApply()}
+function dlxApply(){let n=0;$$("#crsGrid .dlc").forEach(el=>{const c=COURSES.find(x=>x.id===el.dataset.id),t=(c.n+" "+c.line+" "+c.lvl+" "+c.glyph+" "+(DLX_KW[c.id]||"")).toLowerCase();
+    el.hidden=(crsF!=="all"&&c.g!==crsF)||(!!dlxQv&&!dlxQv.split(/\s+/).every(w=>t.includes(w)));if(!el.hidden)n++});
+  const ct=$("#dlxCount");if(ct)ct.innerHTML=`<b>${n}</b> <span>${n===1?"course":"courses"}</span>`;const em=$("#dlxEmpty");if(em)em.hidden=n>0}
+function dlxQset(v){dlxQv=(v||"").trim().toLowerCase();const f=$("#dlxFind");if(f)f.value=(v||"").trim();dlxApply()}
+function dlxTo(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:reduced()?"auto":"smooth",block:"start"})}
+function dlxFeat(){$("#dlxFeat").innerHTML=DLX_FEAT.map((id,i)=>{const c=COURSES.find(x=>x.id===id);return c?`<a class="dlf${i?"":" dlf-big"}" href="${hubHref(c)}" style="--c:${c.c}">${pimg(DLX_PH[id],i?600:1000,"")}<span class="dlf-tag">${i?esc(DLX_GN[c.g]):"New batches forming"}</span><h3>${esc(c.n)}</h3><p>${esc(c.line)}</p><span class="dlf-m">${esc(c.dur)}</span><span class="dlf-go">See the course <svg width="14" height="14" aria-hidden="true"><use href="#arr"/></svg></span></a>`:""}).join("")}
+function dlxGoals(){$("#dlxGoals").innerHTML=DLX_GOALS.map(x=>`<button class="dlx-goal" type="button" data-cf="${x.g}" aria-pressed="false">${pimg(x.ph,500,"")}<span><b>${esc(x.n)}</b><small><i>${COURSES.filter(c=>c.g===x.g).length}</i> courses</small></span></button>`).join("")+
+  `<a class="dlx-goal" href="#arena">${pimg("appdev",500,"")}<span><b>Skill Arena</b><small>Practise and earn coins</small></span></a>`}
+function dlxMy(){const st=dlxSt(),ids=Object.keys(st).filter(id=>COURSES.some(c=>c.id===id)),left=COURSES.filter(c=>!st[c.id]);
+  const add=left.length?`<form class="dlm-add" id="dlxAdd"><label><span>${ids.length?"Add another course":"Course you're taking"}</span><select id="dlxAddSel">${left.map(c=>`<option value="${c.id}">${esc(c.n)}</option>`).join("")}</select></label><button class="btn sm" type="submit">Track this course</button></form>`:"";
+  if(!ids.length){$("#dlxMy").innerHTML=`<div class="dlm-intro"><div><h3>Follow your course week by week</h3><p>Add the course you're taking, tick each week as you finish it and watch your progress grow. At 100% you can see a sample certificate. Your ticks stay on this phone or computer only.</p></div>${add}</div>`;return}
+  $("#dlxMy").innerHTML=`<div class="dlm-list">${ids.map(id=>{const c=COURSES.find(x=>x.id===id),S=dlxSteps(id),dn=st[id],p=dlxPct(id);
+    return `<article class="dlm" style="--c:${c.c}" data-dlm="${id}"><div class="dlm-ph">${pimg(DLX_PH[id],400,"")}</div><div class="dlm-b">
+      <div class="dlm-h"><div><small>${esc(DLX_GN[c.g])}</small><h3>${esc(c.n)}</h3></div><b class="dlm-pc">${p}%</b></div>
+      <span class="dlc-p" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${esc(c.n)}"><i style="width:${p}%"></i></span>
+      <small class="dlm-ct"><b>${dn.length}/${S.length}</b> <span>steps done</span></small>
+      <details class="dlm-syl"><summary>Syllabus</summary><ol>${S.map((x,k)=>`<li><label><input type="checkbox" data-dlstep="${id}:${k}"${dn.includes(k)?" checked":""}><span><b>${esc(x[0])}: ${esc(x[1])}</b><small>${esc(x[2])}</small></span></label></li>`).join("")}</ol></details>
+      <div class="dlm-act">${p===100?`<button type="button" class="btn sm dlm-cert" data-dlcert="${id}">View certificate</button>`:`<a class="btn sm ghost" href="${hubHref(c)}">Open course</a>`}<a class="btn sm ghost" href="#arena">Practise in Skill Arena</a><button type="button" class="dlm-x" data-dlrm="${id}">Stop tracking</button></div>
+    </div></article>`}).join("")}</div>${add}`}
+function dlxRefresh(open){dlxRender();dlxMy();if(open){const d=$(`[data-dlm="${open}"] .dlm-syl`);if(d)d.open=true}}
+function dlxCert(id){const c=COURSES.find(x=>x.id===id);if(!c)return;crsLast=document.activeElement;const nm=store.get("dlepName")||"";
+  $("#cmBox").style.setProperty("--c",c.c);
+  $("#cmBox").innerHTML=`<button type="button" class="qvx" data-cmx aria-label="Close">&times;</button>
+    <div class="dlcert"><span class="dlcert-wm" aria-hidden="true">PREVIEW</span><p class="dlcert-org">DIGITAL NEPAL · Distance Learning</p><h2 id="cmTitle">Certificate of completion</h2><p>This certifies that</p><p class="dlcert-nm" id="dlxCertNm">${esc(nm||"Your name")}</p><p>has completed the course</p><p class="dlcert-c">${esc(c.n)}</p><p class="dlcert-d">${esc(c.dur)} · ${esc(new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}))}</p><div class="dlcert-sig"><span>Course teacher</span><span>DIGITAL NEPAL</span></div></div>
+    <div class="field"><input id="dlxNm" placeholder=" " maxlength="60" value="${esc(nm)}" autocomplete="name"><label for="dlxNm">Name on the certificate</label></div>
+    <p class="muted small dlcert-note"><b>Preview only, not a real certificate.</b> It shows how a completion certificate could look.</p>`;
+  $("#cm").classList.add("on");document.body.style.overflow="hidden";setTimeout(()=>$("#cmBox .qvx").focus(),30)}
+function renderCourses(){$("#dlxN").textContent=COURSES.length;dlxFeat();dlxGoals();dlxRender();dlxMy();$("#crsDist").innerHTML=distHtml("");
   $("#crsInst").innerHTML=INSTRUCTORS.map(instrCard).join("")+`<div class="inst"><span class="iav">DN</span><div><b>Course helpline</b><small>All courses, every day</small><span class="iph">+${esc(SITE.whatsapp.slice(0,3))} ${esc(SITE.whatsapp.slice(3))}</span></div><div class="iact"><a class="btn sm wa" href="${esc(waLink(`Hello ${brand}, I have a question about your courses.`))}" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div></div>`;crsFilter(crsF);
   $("#cqCourse").innerHTML=COURSES.map(c=>`<option>${esc(c.n)}</option>`).join("");cqUpdate()}
-function crsFilter(f){crsF=f;$$("[data-cf]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cf===f)));$$("#crsGrid .crs").forEach(c=>c.hidden=f!=="all"&&c.dataset.g!==f)}
+function crsFilter(f){crsF=f;$$("[data-cf]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.cf===f)));dlxApply()}
 function crsOpen(i){crsI=i;crsLast=document.activeElement;const c=COURSES[i];
   $("#cmBox").style.setProperty("--c",c.c);
   $("#cmBox").innerHTML=`<button type="button" class="qvx" data-cmx aria-label="Close">&times;</button><div class="cmh"><span class="cg">${esc(c.glyph)}</span><div><small>${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])}</small><h2 id="cmTitle">${esc(c.n)}</h2><p>${esc(c.line)}</p></div></div>
@@ -6030,6 +6203,18 @@ document.addEventListener("click",e=>{
   const g=e.target.closest("[data-cgo]");if(g){const x=COURSES.find(x=>x.id===g.dataset.cgo);if(x){e.preventDefault();location.hash=hubHref(x)}}
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape")crsClose()});
+document.addEventListener("click",e=>{
+  if(e.target.closest(".dlx-goal[data-cf]")){dlxQset("");setTimeout(()=>dlxTo("dlx-cat"),0);return}
+  if(e.target.closest("[data-dlxclear]")){dlxQset("");crsFilter("all");return}
+  const rm=e.target.closest("[data-dlrm]");if(rm){const s=dlxSt();delete s[rm.dataset.dlrm];store.set("dlep",s);dlxRefresh();return}
+  const ce=e.target.closest("[data-dlcert]");if(ce)dlxCert(ce.dataset.dlcert)});
+document.addEventListener("change",e=>{const t=e.target.closest&&e.target.closest("[data-dlstep]");if(t){const [id,k]=t.dataset.dlstep.split(":"),s=dlxSt(),a=new Set(s[id]||[]);
+    t.checked?a.add(+k):a.delete(+k);s[id]=[...a].sort((x,y)=>x-y);store.set("dlep",s);dlxRefresh(id);const n=$(`[data-dlstep="${id}:${k}"]`);if(n)n.focus();return}
+  if(e.target.id==="dlxSort")dlxRender()});
+document.addEventListener("input",e=>{if(e.target.id==="dlxFind"){dlxQv=e.target.value.trim().toLowerCase();dlxApply()}
+  else if(e.target.id==="dlxNm"){store.set("dlepName",e.target.value.trim());const n=$("#dlxCertNm");if(n)n.textContent=e.target.value.trim()||"Your name"}});
+document.addEventListener("submit",e=>{if(e.target.id!=="dlxAdd")return;e.preventDefault();const id=$("#dlxAddSel").value,s=dlxSt();if(!id||s[id])return;s[id]=[];store.set("dlep",s);dlxRefresh(id)});
+$("#dlxForm").addEventListener("submit",e=>{e.preventDefault();dlxQset($("#dlxQ").value);crsFilter("all");dlxTo("dlx-cat")});
 $("#cqForm").addEventListener("input",cqUpdate);$("#cqForm").addEventListener("change",cqUpdate);$("#cqForm").addEventListener("submit",e=>e.preventDefault());
 $("#homeCrs").innerHTML=COURSES.slice(0,6).map(c=>`<a class="hcrs" href="${hubHref(c)}" style="--c:${c.c}"><span class="cg">${esc(c.glyph)}</span><b>${esc(c.n)}</b></a>`).join("");
 let crsDone=false;
@@ -7528,7 +7713,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=34";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=35";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7635,7 +7820,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["courses", "#dlxFeat", "New", "Distance Learning, Coursera-style", "The courses page opens with a dark, gold-accented header, a course search and three featured courses with photos. Below are five Explore by goal photo tiles (the fifth opens Skill Arena), then every course as a card with a topic photo, level, length and fee, with goal chips, search and sort. A new My learning panel, marked Preview, lets a student add the course they take, tick each week of the syllabus and see a progress bar. At 100% it shows a sample certificate marked Preview only. Certificates come from the brief, so please confirm you will issue them before this goes live. Ticks are saved only on that device. No ratings or student numbers are shown, because there are none yet."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
