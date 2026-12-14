@@ -2267,6 +2267,45 @@ html[lang=ne] .fqh,html[lang=ne] .ar-opts.tx button{font-family:Inter,Mukta,sans
 html[lang=ne][data-vibe=dev] .eyebrow,html[lang=ne][data-vibe=dev] .bstep,html[lang=ne][data-vibe=dev] .crumbs,html[lang=ne][data-vibe=dev] .stnav a,html[lang=ne][data-geek] .eyebrow,html[lang=ne][data-geek] .aud span,html[lang=ne][data-geek] .crumbs,html[lang=ne][data-geek] h2 em,html[lang=ne][data-geek] h1 em{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,Mukta,monospace!important}
 html[lang=ne] body *:not(.logo,.logo *,code,pre,textarea){letter-spacing:normal!important;text-transform:none!important}
 html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
+
+/* ===== v24 platform phase 1: design tokens (one type scale, 4px spacing, radii, shadows, motion) ===== */
+:root{--fs-xs:12px;--fs-sm:14px;--fs-md:16px;--fs-lg:20px;--fs-xl:28px;--fs-2xl:40px;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--sp-12:48px;
+  --rad-sm:10px;--rad-md:14px;--rad-lg:18px;--rad-pill:999px;
+  --sh-1:0 1px 2px #0000001f,0 2px 8px #00000014;--sh-2:0 8px 24px #00000029;--sh-3:0 18px 48px #0000003d;
+  --dur-1:150ms;--dur-2:200ms;--dur-3:250ms;--ease:cubic-bezier(.2,.7,.2,1);--tap:44px}
+:focus-visible{outline:2px solid var(--gold,#d6ab57);outline-offset:2px}
+nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline-flex;align-items:center}
+.drawer nav a:not(.btn){display:flex}
+nav.main a{font-size:14px}
+@media(max-width:1440px){nav.main a{padding:10px 8px}}
+@media(max-width:1360px){nav.main{display:none}.menu{display:grid;margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* one DN Coin everywhere: brass, beaded ring, milled edge, slow spin. Inspired by the Nepali 2-rupee coin, Digital Nepal's own design */
+.coin3d i{color:#5a4310;background:radial-gradient(circle at 34% 28%,#fff6cf 0,#ecd17e 22%,#c9a23f 55%,#9a7726 82%,#6e5418 100%);
+  box-shadow:inset 0 0 0 calc(var(--cs,92px)*.04) #b8932f,inset 0 0 0 calc(var(--cs,92px)*.065) #ecd27f,inset 0 0 0 calc(var(--cs,92px)*.085) #8d6c20,0 calc(var(--cs,92px)*.05) calc(var(--cs,92px)*.14) #0000004d;
+  text-shadow:0 1px 0 #fff8,0 -1px 0 #0000004d;letter-spacing:-.02em}
+.coin3d i::before{content:"";position:absolute;inset:calc(var(--cs,92px)*.13);border-radius:50%;background:repeating-conic-gradient(#7a5c1a 0 3deg,transparent 3deg 10deg);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));opacity:.7}
+.coin3d::after{background:repeating-linear-gradient(#ecd27f 0 2px,#8a6a1f 2px 4px)}
+.coinpop{color:#ecd27f}
+/* member card (A4) */
+.dnm{margin-bottom:22px}
+.dnm .card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad-lg);padding:var(--sp-6);box-shadow:var(--sh-1)}
+.dnm h2{font:600 var(--fs-lg) Bricolage Grotesque,sans-serif;margin:0 0 var(--sp-1)}
+.dnm p{margin:0 0 var(--sp-3);color:var(--slate)}
+.dnm form{display:flex;flex-wrap:wrap;gap:var(--sp-2);align-items:center}
+.dnm input{min-height:var(--tap);padding:0 var(--sp-3);border-radius:var(--rad-sm);border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;flex:1 1 220px}
+.dnm .tag{display:inline-block;font-size:var(--fs-xs);font-weight:600;padding:2px 10px;border-radius:var(--rad-pill);background:var(--gold,#d6ab57);color:#111;margin-left:var(--sp-2);vertical-align:middle}
+.dnm .bal{display:flex;flex-wrap:wrap;gap:var(--sp-6);margin:var(--sp-3) 0}
+.dnm .bal b{display:block;font:600 var(--fs-xl) Bricolage Grotesque,sans-serif;color:var(--ink)}
+.dnm .bal small{color:var(--slate)}
+.dnm ol{list-style:none;margin:var(--sp-3) 0;padding:0;max-height:260px;overflow:auto}
+.dnm li{display:flex;justify-content:space-between;gap:var(--sp-3);padding:var(--sp-2) 0;border-bottom:1px solid var(--line);font-size:var(--fs-sm)}
+.dnm .msg{min-height:20px;font-size:var(--fs-sm);margin-top:var(--sp-2)}
+.dnm .msg.bad{color:var(--red2,#e11d48)}
+.dnpv{position:fixed;left:0;right:0;bottom:0;z-index:80;background:#111;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
+.dnpv b{color:var(--gold,#d6ab57)}
 </style>
 </head>
 <body>
@@ -2299,14 +2338,14 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
     <a class="logo" href="#home" aria-label="DIGITAL NEPAL home"><img src="logo-icon.png" alt="" width="40" height="40"><span class="brand"></span></a>
     <nav class="main" aria-label="Main">
       <a href="#home" data-nav="home">Home</a>
-      <a href="#shop" data-nav="shop">Shop</a>
-      <a href="#deals" data-nav="deals">Deals</a>
-      <a href="#courses" data-nav="courses">Learn</a>
       <a href="#studio" data-nav="studio">Studio</a>
-      <a href="#consult" data-nav="consult">e-Consult</a>
-      <a href="#earn" data-nav="earn">Watch &amp; Earn</a>
       <a href="#work" data-nav="work">Work</a>
       <a href="#market" data-nav="market">Market</a>
+      <a href="#shop" data-nav="shop">Subscriptions Shop</a>
+      <a href="#deals" data-nav="deals">Subscription Deals</a>
+      <a href="#courses" data-nav="courses">Courses &amp; Certificates</a>
+      <a href="#consult" data-nav="consult">Expert Consult</a>
+      <a href="#earn" data-nav="earn">Watch &amp; Earn</a>
     </nav>
     <button class="langbtn" type="button" id="langBtn" aria-label="Switch language">ने</button><div class="thwrap"><button class="thbtn" type="button" id="thBtn" aria-haspopup="true" aria-expanded="false" aria-controls="thMenu" aria-label="Change theme"></button><div class="thmenu" id="thMenu" role="menu" aria-label="Theme"><button type="button" role="menuitemradio" data-th="auto" aria-checked="false"><span><b style="font-weight:600">Auto</b><small>Match my device</small></span></button><button type="button" role="menuitemradio" data-th="light" aria-checked="false"><span><b style="font-weight:600">Light</b><small>Bright and clean</small></span></button><button type="button" role="menuitemradio" data-th="dark" aria-checked="false"><span><b style="font-weight:600">Dark</b><small>Black, red and gold</small></span></button></div></div>
     <button class="acctbtn" type="button" id="acctBtn" aria-label="Sign in or register"><svg width="22" height="22" aria-hidden="true"><use href="#user"/></svg></button>
@@ -2317,7 +2356,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 </header>
 <div class="annbar" id="annbar" hidden><div class="in"><i class="livedot" aria-hidden="true"></i><a class="msgs" id="annMsgs" href="#deals"></a><a class="go" href="#deals">See deals</a><button class="x" type="button" id="annX" aria-label="Hide the offers bar">&times;</button></div></div>
 <div class="drawer" id="drawer"><nav aria-label="Menu"><button type="button" class="dlang" data-langtg>🌐 नेपाली / English</button>
-  <a href="#home">Home</a><a href="#shop">Shop</a><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#consult">e-Consultancy</a><a href="#creators">Video ads</a><a href="#earn">Watch and earn</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#account">My account</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
+  <a href="#home">Home</a><a href="#studio">Studio</a><a href="#work">Work</a><a href="#market">Market</a><a href="#shop">Subscriptions Shop</a><a href="#deals">Subscription Deals</a><a href="#courses">Courses &amp; Certificates</a><a href="#consult">Expert Consult</a><a href="#earn">Watch &amp; Earn</a><a href="#account">My account</a><a href="#creators">Video ads</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app (soon)</a><a href="#founder">Our founder</a><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Help</a><a href="#security">Security and privacy</a><a href="#contact">Contact</a><a href="#checkout">Checkout</a><a href="#terms">Subscription terms</a>
   <div class="thseg" role="group" aria-label="Theme"><button type="button" data-th="auto">Auto</button><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
   <a class="btn wa" data-wa href="#" style="margin-top:18px"><svg width="18" height="18" aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
 </nav></div>
@@ -2562,7 +2601,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 
 <section class="page" data-page="shop">
   <div class="phead"><div class="wrap">
-    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Shop</span></div>
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscriptions Shop</span></div>
     <h1 class="ptitle">Shop</h1>
     <div class="toolbar">
       <div class="trow">
@@ -2631,7 +2670,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 
 <section class="page" data-page="account">
   <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Account</span></div></div></div>
-  <div class="band" style="padding-top:10px"><div class="wrap" id="acct"></div></div>
+  <div class="band" style="padding-top:10px"><div class="wrap dnm" id="dnMember"></div><div class="wrap" id="acct"></div></div>
 </section>
 
 <section class="page" data-page="videos">
@@ -2745,7 +2784,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
   </div></div>
 </section>
 <section class="page" data-page="deals">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Deals and live sales</span></div>
+  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscription Deals</span></div>
     <h1 class="ptitle"><i class="livedot"></i>Deals and live sales</h1><p class="lead">Our own mega deals and packs, plus official sales announced by the providers. Every price is in rupees, and we confirm it before you pay.</p></div></div>
   <div class="band" style="padding-top:28px"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Mega deals</p><h2>Limited time, <em>from us.</em></h2></div></div>
@@ -2764,7 +2803,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 
 <section class="page" data-page="studio">
   <div class="shero"><div class="bgimg"><img data-src="ktm" alt=""></div>
-    <div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap shgrid"><div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Web and app studio</span></div>
+    <div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap shgrid"><div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Studio</span></div>
       <p class="eyebrow">DIGITAL NEPAL Studio</p>
       <h1 class="ptitle" style="max-width:16ch">Websites and apps, <em>built to your idea.</em></h1>
       <p class="lead">Fixed prices at Nepal market rates, agreed before we start. Describe your idea, see a live outline, and send it to us on WhatsApp.</p>
@@ -2844,7 +2883,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 
 <section class="page" data-page="courses">
   <div class="chero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap chgrid">
-    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Online courses</span></div>
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Courses &amp; Certificates</span></div>
       <p class="eyebrow">DIGITAL NEPAL Courses</p>
       <h1 class="ptitle" style="max-width:15ch">Pass the test. <em>Start your next chapter.</em></h1>
       <p class="lead">Live online classes for English tests, languages and careers. Small batches, a practice test every week and a teacher who knows your name. Pay in rupees with eSewa or Khalti.</p>
@@ -3495,7 +3534,7 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
 </section>
 <section class="page" data-page="consult">
   <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
-    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>e-Consultancy</span></div>
+    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Expert Consult</span></div>
       <p class="eyebrow">DIGITAL NEPAL e-Consult</p>
       <h1 class="ptitle" style="max-width:15ch">You upload. We automate. <em>You pay for the service only.</em></h1>
       <p class="lead">Send us the work that eats your time: messy spreadsheets, paper records, invoices, reports, social pages. We turn it into a clean, automatic system for a small fixed fee, agreed before we start.</p>
@@ -3630,8 +3669,8 @@ html[lang=ne] h1,html[lang=ne] h2{line-height:1.25}
   <div class="wrap">
     <div class="fgrid">
       <div><a href="#home" aria-label="DIGITAL NEPAL home"><img class="flogo" src="logo.jpg" alt="DIGITAL NEPAL logo" width="120" height="120" loading="lazy"></a><p style="margin-top:16px;max-width:34ch">Digital products for Nepal, paid in rupees and set up on your own account.</p><div class="soc" id="fsoc"></div></div>
-      <div><h4>Shop</h4><div id="fcats"></div><a href="#deals">Deals and live sales</a><a href="#studio">Web and app studio</a><a href="#courses">Online courses</a><a href="#creators">Video ads</a><a href="#consult">e-Consultancy</a><a href="#market">Marketplace</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a></div>
-      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#earn">Watch and earn</a><a href="#work">Work with us</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#contact">Contact</a></div>
+      <div><h4>Explore</h4><a href="#studio">Studio</a><a href="#work">Work</a><a href="#market">Market</a><a href="#shop">Subscriptions Shop</a><div id="fcats"></div><a href="#deals">Subscription Deals</a><a href="#courses">Courses &amp; Certificates</a><a href="#consult">Expert Consult</a><a href="#earn">Watch &amp; Earn</a><a href="#creators">Video ads</a><a href="#sell">Become a vendor</a><a href="#insights">Seller insights</a><a href="#global">DN Global</a><a href="#boost">Business Boost</a><a href="#sectors">Sectors</a></div>
+      <div><h4>Help</h4><a href="#how">How it works</a><a href="#videos">Videos</a><a href="#reviews">Reviews</a><a href="#pay">Pay</a><a href="#help">Refunds and FAQ</a><a href="#terms">Subscription terms</a><a href="#founder">Our founder</a><a href="#security">Security and privacy</a><a href="#arena">Skill Arena</a><a href="#interview">Interview room</a><a href="#rider">Rider app</a><a href="#artists">DN Artists</a><a href="#club">DN Tech Club</a><a href="#horoscope">DN Horoscope</a><a href="#contact">Contact</a></div>
       <div><h4>Contact</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span style="display:block;padding:4px 0">Open 24 hours</span></div>
     </div>
     <div class="legal"><span>© <span id="yr"></span> <span class="brandTxt"></span>, Kathmandu. Independent private business, not a government service. Product names, logos and trademarks belong to their owners and are shown only to identify the services. We are not an official partner of any of them.</span><span id="credits"></span></div>
@@ -3667,6 +3706,8 @@ const SITE={
   social:{facebook:"https://www.facebook.com/profile.php?id=61597471824541",instagram:"https://www.instagram.com/digital.nepal.dg",tiktok:"https://www.tiktok.com/@digital.nepal.dg",youtube:""},   // full page links. Leave "" to hide. YouTube channel link still needed
   handle:"@digital.nepal.dg",
   google:{rating:null,count:null,url:""}   // Google reviews: your real star rating, number of reviews and the "write a review" link from Google Business Profile
+  ,api:""   // Members API web app URL (ends in /exec), from SETUP-members-api.md. Empty = member sign-in shows "Opening soon"
+  ,liveHosts:["digitalnepal.store","www.digitalnepal.store"]   // anywhere else is a preview: orders and forms are not sent
   ,orderHook:"https://script.google.com/macros/s/AKfycbzSYFNAPEQBb4rQnYmy2mevwFR_e8gO-5mUH90T3yuz3OXsJCEpa1UPZPO_Vlv5oWY/exec"   // Apps Script web app URL (ends in /exec). When set, checkout also logs the order and emails a receipt
 };
 /* Unsplash photos, hotlinked as Unsplash asks and credited in the footer */
@@ -5251,7 +5292,7 @@ const ORB=[
   {k:"svc",sym:"build",n:"Websites and apps",d:"From Rs 15,000",ph:"webdesk",c:"#a855f7",href:"#studio",items:[["Business websites","From Rs 15,000","#studio"],["Dashboards and automation","From Rs 20,000","#studio"]]},
   {k:"svc",sym:"video",n:"Video ads",d:"5, 10 or 25 ready-to-post videos",ph:"creator",c:"#ec4899",href:"#creators",items:[["Done-for-you video packs","Script, voice, edit, captions","#creators"]]},
   {k:"svc",sym:"consult",n:"e-Consult",d:"You upload, we automate",ph:"appdev",c:"#06b6d4",href:"#consult",items:[["Spreadsheets and records","Turned into automatic systems","#consult"],["Fixed fee per service","Quoted before we start","#consult"]]},
-  {k:"svc",sym:"earn",n:"Watch and earn",d:"Hernus, coin kamaunus",ph:"phone",c:"#d6ab57",href:"#earn",items:[["Watch to the end","+10 DN Coins a video","#earn"],["Daily check-in","+5 DN Coins","#earn"]]},
+  {k:"svc",sym:"earn",n:"Watch & Earn",d:"Hernus, coin kamaunus",ph:"phone",c:"#d6ab57",href:"#earn",items:[["Watch to the end","+10 DN Coins a video","#earn"],["Daily check-in","+5 DN Coins","#earn"]]},
   {k:"svc",sym:"ride",n:"Rider app",d:"Ride and delivery app package",ph:"ktm",c:"#f97316",href:"#rider",soon:true,items:[["Customer, rider and admin apps","Join the waitlist","#rider"]]}];
 const orbProds=o=>PRODUCTS.filter(p=>p.cat===o.id&&p.status!=="check").sort((a,b)=>(a.pop||99)-(b.pop||99));
 function orbCard(o,i){return `<button type="button" class="oc svc" style="--c:${o.c};--i:${i}" data-orb="${i}" aria-label="${esc(o.n)}: ${esc(o.d)}"><span class="ocimg">${PHOTO[o.ph]?`<img src="${purl(o.ph,600)}" alt="" loading="lazy" onerror="this.remove()">`:""}</span>${o.soon?'<span class="soonb">Soon</span>':""}<span class="ocsym" aria-hidden="true"><svg viewBox="0 0 64 64">${SYM[o.sym]}</svg></span><span class="octx"><b>${esc(o.n)}</b><small>${esc(o.d)}</small></span></button>`}
@@ -6254,15 +6295,15 @@ const FY=[
   {h:"#shop-ent",i:"🎬",n:"Streaming and music",d:"Official plans for the apps you watch and listen to.",c:"#e50914",t:["cat:ent","shop","videos","deals"]},
   {h:"#shop-design",i:"🎨",n:"Creative software",d:"Design and editing tools for creators and studios.",c:"#7d2ae8",t:["cat:design","studio","creators","artists"]},
   {h:"#ielts",i:"🎓",n:"IELTS weekly batch",d:"Live classes on Zoom, practice tests and a tutor helpline.",c:"#0ea5e9",t:["hub","courses","interview"]},
-  {h:"#courses",i:"📚",n:"Online courses",d:"One live class a day, five days a week, with recordings.",c:"#0056d2",t:["courses","hub","club","interview"]},
+  {h:"#courses",i:"📚",n:"Courses & Certificates",d:"One live class a day, five days a week, with recordings.",c:"#0056d2",t:["courses","hub","club","interview"]},
   {h:"#arena-python",i:"🐍",n:"Python Quest",d:"Three levels of real Python questions. Clear one, earn coins.",c:"#3776ab",t:["arena","club","work","courses"]},
   {h:"#arena-projects",i:"🧪",n:"Python projects",d:"Write and run real Python in your browser. Five mini projects.",c:"#16a34a",t:["arena","club","work","courses"]},
   {h:"#interview",i:"🎙️",n:"Interview room",d:"Practise with Aasha, our 3D interviewer, and get instant tips.",c:"#ec4899",t:["interview","work","hub","courses"]},
-  {h:"#earn",i:"🪙",n:"Watch and earn",d:"Collect DN Coins and save on games and subscriptions.",c:"#d6ab57",t:["earn","videos","deals"]},
+  {h:"#earn",i:"🪙",n:"Watch & Earn",d:"Collect DN Coins and save on games and subscriptions.",c:"#d6ab57",t:["earn","videos","deals"]},
   {h:"#market",i:"🛍️",n:"DN Marketplace",d:"Local sellers and one trusted checkout. Preview with sample stores.",c:"#f59e0b",t:["market","shop","sell","deals"]},
   {h:"#sell",i:"🏪",n:"Become a vendor",d:"Open your store on DIGITAL NEPAL and see your sales in one view.",c:"#ea580c",t:["sell","insights","market","global"]},
   {h:"#studio",i:"💻",n:"Website and app studio",d:"Business websites and apps, designed and run for you.",c:"#2563eb",t:["studio","consult","global","sell"]},
-  {h:"#consult",i:"🤖",n:"e-Consultancy",d:"You upload, we automate. A small fixed fee per service.",c:"#d0142f",t:["consult","studio","security","insights"]},
+  {h:"#consult",i:"🤖",n:"Expert Consult",d:"You upload, we automate. A small fixed fee per service.",c:"#d0142f",t:["consult","studio","security","insights"]},
   {h:"#creators",i:"🎥",n:"Video ads",d:"Done-for-you short videos for TikTok, Reels and Facebook.",c:"#e11d48",t:["creators","artists","rider","sell"]},
   {h:"#artists",i:"🎤",n:"DN Artists",d:"A stage for Nepali singers, painters, dancers and more.",c:"#ec4899",t:["artists","creators","videos","club"]},
   {h:"#club",i:"💡",n:"DN Tech Club",d:"Short guides on apps, AI and money safety, plus your inventions.",c:"#facc15",t:["club","arena","security","consult"]},
@@ -6687,7 +6728,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=23";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=24";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -6700,9 +6741,10 @@ function i18nApply(){const ne=i18n.lang==="ne";
 i18n.lang=i18nPick();
 document.addEventListener("click",e=>{if(!e.target.closest("#langBtn,[data-langtg]"))return;i18n.lang=i18n.lang==="ne"?"en":"ne";store.set("lang",i18n.lang);i18nApply();toast(i18n.lang==="ne"?"नेपाली भाषामा देखाइयो":"Showing English")});
 
-const TITLES={boost:"Business Boost",sectors:"Sector map",global:"DN Global",artists:"DN Artists",club:"DN Tech Club",horoscope:"DN Horoscope",market:"Marketplace",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch and earn",work:"Work with us",rider:"Rider app",consult:"e-Consultancy",security:"Security and privacy",creators:"Video ads",courses:"Online courses",studio:"Web and app studio",deals:"Deals and live sales",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+const TITLES={boost:"Business Boost",sectors:"Sector map",global:"DN Global",artists:"DN Artists",club:"DN Tech Club",horoscope:"DN Horoscope",market:"Market",sell:"Become a vendor",insights:"Seller insights",arena:"Skill Arena",interview:"Interview room",founder:"Our founder",earn:"Watch & Earn",work:"Work",rider:"Rider app",consult:"Expert Consult",security:"Security and privacy",creators:"Video ads",courses:"Courses & Certificates",studio:"Studio",deals:"Subscription Deals",terms:"Subscription terms",videos:"Videos",reviews:"Reviews",shop:"Subscriptions Shop",how:"How it works",pay:"Pay",help:"Help",contact:"Contact",checkout:"Checkout",account:"My account"};
+const HASH_ALIAS={subscriptions:"shop","subscriptions-shop":"shop","subscription-deals":"deals",learn:"courses",certificates:"courses","courses-certificates":"courses",expert:"consult","expert-consult":"consult","e-consult":"consult","watch-earn":"earn","watch-and-earn":"earn",marketplace:"market"};
 function go(){
-  const h=(location.hash||"#home").slice(1);let page=h,arg="";
+  const h0=(location.hash||"#home").slice(1),h=HASH_ALIAS[h0]||h0;let page=h,arg="";
   if(h.startsWith("p-")){page="product";arg=h.slice(2)}
   else if(h==="shop"||h.startsWith("shop-")){page="shop";arg=h.slice(5)||"all"}
   else if(h==="ielts"||h==="pte"){page="hub";arg=h}else if(h==="arena"||h.startsWith("arena-")){page="arena";arg=h.slice(6)}else if(h==="club"||h.startsWith("club-")){page="club";arg=h.slice(5)}else if(h.startsWith("course-")){page="hub";arg=h.slice(7)}
@@ -6733,7 +6775,65 @@ function go(){
 }
 window.addEventListener("hashchange",go);
 const roBody=new ResizeObserver(()=>{moveInd($("#seg"),"#ind");moveInd($("#wseg"),"#wind");moveInd($("#rseg"),"#rind");if($("#aseg"))moveInd($("#aseg"),"#aind");dots()});roBody.observe(document.body);
-renderStatic();renderFaq();renderCartBadge();renderAcctBtn();go();
+
+/* ===== v24 platform phase 1: members, server coins, events, preview safety ===== */
+const DN_PREVIEW=!(SITE.liveHosts||[]).includes(location.hostname);
+if(DN_PREVIEW){SITE.orderHook="";(function(){const m=document.createElement("meta");m.name="robots";m.content="noindex,nofollow";document.head.appendChild(m);
+  const b=document.createElement("div");b.className="dnpv";b.setAttribute("role","note");b.innerHTML="<b>Preview</b> · not the live site. Orders and forms here are not sent.";document.body.appendChild(b)})()}
+const dnm={
+  did(){let d=store.get("did");if(!d){d=Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>x.toString(16).padStart(2,"0")).join("");store.set("did",d)}return d},
+  tok(){return store.get("mtok")||""},
+  on(){return !!(SITE.api&&this.tok())},
+  me:null,bal:null,hist:[],step:"email",email:"",busy:false,
+  async call(action,body){if(!SITE.api)return {ok:false,error:"not_open"};
+    try{const r=await fetch(SITE.api,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action,device:this.did(),...body})});
+      const j=await r.json();if(j&&j.error==="signed_out"&&this.tok()){store.del?store.del("mtok"):store.set("mtok","");this.me=null;this.bal=null}return j||{ok:false,error:"server"}}
+    catch(e){return {ok:false,error:"offline"}}},
+  async load(){if(!this.on())return;const j=await this.call("get_history",{token:this.tok()});if(j.ok){this.bal=j.balance;this.hist=j.history||[]}
+    const p=await this.call("get_profile",{token:this.tok()});if(p.ok)this.me=p.member;renderMember();try{renderWallet()}catch(e){}},
+  async earn(kind,ref,el){if(!this.on())return;const j=await this.call("earn",{token:this.tok(),kind,ref});
+    if(j.ok){this.bal=j.balance;toast(j.status==="pending"?`+${j.coins} coins held for a quick check`:`+${j.coins} coins saved to your account`);dnTrack("earn",{kind,coins:j.coins})}
+    else if(j.error==="daily_cap")toast("Account limit reached for today. Come back tomorrow.");
+    renderMember()}};
+const DN_ERR={bad_email:"Please check the email address.",too_many:"Too many codes asked for. Try again in an hour.",bad_code:"That code isn't right. Check the latest email.",expired:"That code has expired. Ask for a new one.",offline:"Couldn't reach the server. Check your connection and try again.",not_open:"Member sign-in is opening soon.",slow_down:"Too many tries. Please wait a little."};
+function renderMember(){const el=$("#dnMember");if(!el)return;const e=esc;
+  if(!SITE.api){el.innerHTML=`<div class="card"><h2>DN member account <span class="tag">Opening soon</span></h2><p>Soon you can sign in with your email and a one-time code. Your DN Coins will be kept in your account, not just this browser, and can be used for money off orders.</p></div>`;return}
+  if(dnm.on()){const b=dnm.bal||{coins:0,pending:0,rs_value:0,rate:"200 coins = Rs 10 off"};
+    el.innerHTML=`<div class="card"><h2>Hello${dnm.me&&dnm.me.name?", "+e(dnm.me.name):""}</h2><p>Signed in. Coins you earn now are saved to your account.</p>
+      <div class="bal"><div><b>${(b.coins||0).toLocaleString("en-IN")}</b><small>DN Coins</small></div><div><b>${rs(b.rs_value||0)}</b><small>off your next orders · ${e(b.rate||"")}</small></div>${b.pending?`<div><b>${b.pending.toLocaleString("en-IN")}</b><small>held for a quick check</small></div>`:""}</div>
+      ${dnm.hist.length?`<ol>${dnm.hist.slice(0,15).map(h=>`<li><span>${e(String(h.action||"").replace("earn:",""))}${h.status==="pending"?" · held":""}</span><span>${h.coins>0?"+":""}${h.coins}</span></li>`).join("")}</ol>`:`<p>No coins yet. Watch a video or check in on Watch &amp; Earn.</p>`}
+      <div class="cta" style="margin:0"><a class="btn sm" href="#earn">Watch &amp; Earn</a><button class="btn ghost sm" type="button" id="dnmOut">Sign out</button></div></div>`;
+    $("#dnmOut").addEventListener("click",async()=>{await dnm.call("sign_out",{token:dnm.tok()});store.set("mtok","");dnm.me=null;dnm.bal=null;dnm.hist=[];dnm.step="email";renderMember();toast("Signed out")});return}
+  const code=dnm.step==="code";
+  el.innerHTML=`<div class="card"><h2>DN member account</h2><p>${code?`We emailed a 6-digit code to ${e(dnm.email)}. It works for 10 minutes.`:"Sign in or join with your email. We send a one-time code, so there's no password to remember."}</p>
+    <form id="dnmF" novalidate>${code?`<input id="dnmC" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6-digit code" aria-label="6-digit code" required><button class="btn" type="submit">Sign in</button><button class="btn ghost sm" type="button" id="dnmBack">Use another email</button>`
+      :`<input id="dnmE" type="email" autocomplete="email" placeholder="you@example.com" aria-label="Email" required value="${e(dnm.email)}"><input id="dnmN" autocomplete="name" placeholder="Your name (optional)" aria-label="Your name (optional)"><button class="btn" type="submit">Email me a code</button>`}</form>
+    <div class="msg" id="dnmM" role="status" aria-live="polite"></div></div>`;
+  const m=$("#dnmM");if(code)$("#dnmBack").addEventListener("click",()=>{dnm.step="email";renderMember()});
+  $("#dnmF").addEventListener("submit",async ev=>{ev.preventDefault();if(dnm.busy)return;dnm.busy=true;m.className="msg";m.textContent="One moment…";
+    let j;if(!code){dnm.email=$("#dnmE").value.trim();dnTrack("signup_start");j=await dnm.call("signup",{email:dnm.email,name:$("#dnmN").value.trim(),lang:i18n.lang,source:(store.get("utm")||"site")});if(j.ok){dnm.step="code";dnm.busy=false;renderMember();return}}
+    else{j=await dnm.call("verify_code",{email:dnm.email,code:$("#dnmC").value.trim()});if(j.ok){store.set("mtok",j.token);dnm.me=j.member;dnm.step="email";dnTrack(j.isNew?"signup_done":"sign_in");dnm.busy=false;toast("Signed in");await dnm.load();return}}
+    dnm.busy=false;m.className="msg bad";m.textContent=DN_ERR[j.error]||"Something went wrong. Please try again."})}
+/* coins earned while signed in also go to the account; the server decides the amount */
+let dnLastVid="";
+{const V=$("#wpv");if(V)V.addEventListener("play",()=>{const id=(/videos\/([^/]+)\.mp4/.exec(V.getAttribute("src")||"")||[])[1];if(id&&id!==dnLastVid){dnLastVid=id;if(dnm.on())dnm.call("watch_start",{token:dnm.tok(),ref:id})}});
+  if(V)V.addEventListener("emptied",()=>{dnLastVid=""})}
+{const _add=coins.add;coins.add=function(n,why,el){const r=_add.call(this,n,why,el);if(dnm.on()){const kind=why==="daily check-in"?"checkin":why==="video watched"?"watch":"arena";dnm.earn(kind,kind==="watch"?dnLastVid:kind==="arena"?String(why).slice(0,60):"")}return r}}
+{const _rw=renderWallet;renderWallet=function(){_rw();const p=$("#cwal .pilot");if(!p||!SITE.api)return;p.innerHTML=dnm.on()&&dnm.bal?`Account balance: ${(dnm.bal.coins||0).toLocaleString("en-IN")} coins · <a href="#account">My account</a>`:`Pilot · saved in this browser only · <a href="#account">Sign in</a> to keep coins in your account`}}
+/* A5 events: batched, sent to the Members API only (no third-party trackers) */
+const dnQ=[];let dnT=0;
+function dnTrack(event,props){if(!SITE.api)return;dnQ.push({event,page:route.page||"",lang:i18n.lang,utm:store.get("utm")||"",props:props||{}});if(dnQ.length>=20)dnFlush();else if(!dnT)dnT=setTimeout(dnFlush,4000)}
+function dnFlush(beacon){clearTimeout(dnT);dnT=0;if(!dnQ.length||!SITE.api)return;const body=JSON.stringify({action:"log_event",anon:dnm.did(),token:dnm.tok(),events:dnQ.splice(0,20)});
+  if(beacon&&navigator.sendBeacon){navigator.sendBeacon(SITE.api,new Blob([body],{type:"text/plain"}));return}
+  fetch(SITE.api,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body,keepalive:true}).catch(()=>{})}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")dnFlush(true)});
+(function(){const u=/[?&]utm_source=([\w.-]{1,40})/.exec(location.search);if(u)store.set("utm",u[1])})();
+window.addEventListener("hashchange",()=>setTimeout(()=>dnTrack("page_view"),0));
+document.addEventListener("click",e=>{const a=e.target.closest("nav.main a,.drawer nav a,footer a");if(a&&a.getAttribute("href")&&a.getAttribute("href").startsWith("#"))dnTrack("menu_click",{to:a.getAttribute("href").slice(1),from:a.closest("footer")?"footer":a.closest(".drawer")?"drawer":"header"})});
+document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&&i.value.trim())dnTrack("search",{where:i.id,q:i.value.trim().slice(0,40)})});
+{const _sh=dnShare;dnShare=function(t,x,u){dnTrack("share",{title:String(t||"").slice(0,40)});return _sh(t,x,u)}}
+window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
+renderStatic();renderFaq();renderCartBadge();renderAcctBtn();go();renderMember();dnTrack("page_view");dnm.load();
 
 
 }
