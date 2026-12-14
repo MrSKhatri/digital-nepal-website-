@@ -2034,6 +2034,76 @@ html[data-theme=light]{--chart:#8a5d14;--chart2:#8a5d1426;--ok:#15803d;--warn:#b
 .mk-src .st{align-self:flex-start;margin-top:auto;font:600 12px Inter,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--slate)}
 .mk-src .st.live{color:var(--ok);border-color:currentColor}
 @media(max-width:1000px){.mk-stores,.mk-src{grid-template-columns:1fr 1fr}.mk-items{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-rules{grid-template-columns:1fr 1fr}}
+/* v27: Market, eBay-style browsing: big search, category circles, deals rail, filter sidebar, listing cards, watchlist, quick view */
+.mkx{padding-top:clamp(22px,3vw,34px)}
+.mkx-search{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-bottom:22px}
+.mkx-q{flex:1 1 320px;display:flex;align-items:center;gap:10px;padding:0 16px;border:2px solid var(--ink);border-radius:999px;background:var(--card);color:var(--slate)}
+.mkx-q input{flex:1;border:0;background:none;outline:0;font:500 16px Inter,sans-serif;color:var(--ink);padding:13px 0;min-width:0}
+.mkx-q:focus-within{border-color:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.mkx-search select{border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;padding:0 14px;min-height:48px}
+.mkx-search .btn{border-radius:999px;min-height:48px;padding:0 26px}
+.mkx-wbtn{border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;padding:0 16px;min-height:48px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.mkx-wbtn span{color:var(--red)}.mkx-wbtn b{min-width:22px;padding:1px 7px;border-radius:999px;background:var(--red);color:#fff;font-size:12px}
+.mkx-wbtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mkx-cats{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:thin;margin-bottom:10px}
+.mkx-cats button{flex:0 0 auto;width:104px;display:flex;flex-direction:column;align-items:center;gap:8px;background:none;border:0;cursor:pointer;color:var(--soft);font:600 13px Inter,sans-serif;text-align:center}
+.mkx-cats i{font-style:normal;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:var(--card);border:2px solid var(--line);transition:transform .2s,border-color .2s,box-shadow .2s}
+.mkx-cats button:hover i{transform:translateY(-3px) scale(1.04);border-color:var(--red);box-shadow:0 12px 24px -14px var(--red)}
+.mkx-cats button[aria-pressed=true]{color:var(--ink)}.mkx-cats button[aria-pressed=true] i{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--card))}
+.mkx-deals{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:18px;margin-bottom:26px}
+.mkx-dh{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin-bottom:12px}.mkx-dh h2{margin:0;font-size:22px;display:flex;gap:10px;align-items:center}
+.mkx-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);gap:12px;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px}
+.mkx-deal{display:flex;flex-direction:column;gap:6px;text-align:left;border:1px solid var(--line);border-radius:16px;background:var(--bg2);padding:12px;cursor:pointer;color:var(--ink);transition:transform .2s,border-color .2s}
+.mkx-deal:hover{transform:translateY(-3px);border-color:var(--red)}
+.mkx-deal .ph{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;font-size:44px;background:radial-gradient(circle at 30% 25%,var(--c),transparent 70%),var(--card)}
+.mkx-deal b{font-size:14px;line-height:1.3}.mkx-off{font:800 12px Inter,sans-serif;color:#fff;background:var(--red);border-radius:6px;padding:2px 6px;align-self:flex-start}
+.mkx-body{display:grid;grid-template-columns:240px minmax(0,1fr);gap:26px;align-items:start}
+.mkx-side{position:sticky;top:96px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:6px 16px 16px;max-height:calc(100vh - 120px);overflow:auto}
+.mkx-side summary{display:none}
+.mkx-fg{border-top:1px solid var(--line);padding:12px 0}.mkx-fg:first-child{border-top:0}
+.mkx-fg h3{font:700 14px Inter,sans-serif;margin:0 0 8px;color:var(--ink)}
+.mkx-fg label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft);padding:4px 0;cursor:pointer}
+.mkx-fg label small{margin-left:auto;color:var(--slate)}
+.mkx-fg input[type=checkbox],.mkx-fg input[type=radio]{accent-color:var(--red);width:16px;height:16px}
+.mkx-pr{display:flex;gap:6px;align-items:center}.mkx-pr input{width:100%;min-width:0;border:1px solid var(--line2);border-radius:10px;background:var(--bg2);color:var(--ink);padding:8px;font:500 14px Inter,sans-serif}
+.mkx-fg select{width:100%;border:1px solid var(--line2);border-radius:10px;background:var(--bg2);color:var(--ink);padding:8px;font:500 14px Inter,sans-serif}
+.mkx-clear{border:0;background:none;color:var(--red);font:600 13px Inter,sans-serif;cursor:pointer;padding:0;margin-top:6px}
+.mkx-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.mkx-top>b{font-size:16px;color:var(--ink);margin-right:auto}
+.mkx-act{display:flex;gap:6px;flex-wrap:wrap;order:5;flex-basis:100%}.mkx-act:empty{display:none}
+.mkx-act button{border:1px solid var(--line2);background:var(--bg2);color:var(--ink);border-radius:999px;font:600 12.5px Inter,sans-serif;padding:5px 10px;cursor:pointer}
+.mkx-sort{display:flex;gap:6px;align-items:center;font:600 13px Inter,sans-serif;color:var(--soft)}.mkx-sort select{border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);padding:8px;font:600 13px Inter,sans-serif}
+.mkx-view{display:flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden}.mkx-view button{border:0;background:var(--card);color:var(--soft);width:38px;height:36px;cursor:pointer;font-size:16px}.mkx-view button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mkx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.mkx-card{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.mkx-card:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 18px 36px -24px #000a}
+.mkx-ph{position:relative;aspect-ratio:1;border:0;cursor:pointer;display:grid;place-items:center;font-size:64px;background:radial-gradient(circle at 30% 25%,var(--c),transparent 72%),var(--bg2)}
+.mkx-ph .mk-badge{position:absolute;left:10px;top:10px}
+.mkx-heart{position:absolute;right:10px;top:10px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:var(--card);color:var(--slate);font-size:17px;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.mkx-heart:hover{transform:scale(1.1)}.mkx-heart[aria-pressed=true]{color:#fff;background:var(--red);border-color:var(--red)}
+.mkx-info{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px}
+.mkx-t{border:0;background:none;padding:0;text-align:left;cursor:pointer;font:600 15px/1.3 Inter,sans-serif;color:var(--ink)}.mkx-t:hover{text-decoration:underline}
+.mkx-cond{font-size:12.5px;color:var(--slate)}
+.mkx-price{font:800 20px Bricolage Grotesque,Inter,sans-serif;color:var(--ink);display:flex;gap:8px;align-items:baseline;margin-top:2px}.mkx-price s{font:500 13px Inter,sans-serif;color:var(--slate)}
+.mkx-buy{font-size:13px;color:var(--soft)}.mkx-dlv{font-size:13px;color:var(--ok);font-weight:600}
+.mkx-sel{font-size:12.5px;color:var(--slate)}.mkx-hot{font:700 12.5px Inter,sans-serif;color:var(--red)}
+.mkx-grid.list{grid-template-columns:1fr}.mkx-grid.list .mkx-card{flex-direction:row}.mkx-grid.list .mkx-ph{width:180px;flex:0 0 180px;aspect-ratio:auto;min-height:170px}.mkx-grid.list .mkx-heart{left:136px;right:auto}
+.mkx-empty{grid-column:1/-1;padding:34px;border:1px dashed var(--line2);border-radius:18px;text-align:center;color:var(--soft)}
+.mkx-dlg{border:0;border-radius:24px;padding:0;max-width:820px;width:calc(100% - 28px);background:var(--card);color:var(--ink);box-shadow:0 40px 90px -30px #000}
+.mkx-dlg::backdrop{background:#000a;backdrop-filter:blur(3px)}
+.mkx-qv{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.mkx-qv .ph{display:grid;place-items:center;font-size:120px;min-height:340px;background:radial-gradient(circle at 30% 25%,var(--c),transparent 72%),var(--bg2);position:relative}
+.mkx-qv .ph .mk-badge{position:absolute;left:14px;top:14px}
+.mkx-qv .bd{padding:24px;display:flex;flex-direction:column;gap:10px}
+.mkx-qv h2{margin:0;font-size:24px;line-height:1.2}
+.mkx-qv .seller{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);font-size:13.5px}.mkx-qv .seller i{font-style:normal;font-size:24px}
+.mkx-qv .cta{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.mkx-qv .btn[disabled]{opacity:.55;cursor:not-allowed}
+.mkx-x{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer;z-index:2}
+.mkx-more{display:flex;gap:8px;overflow-x:auto}.mkx-more button{flex:0 0 auto;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:6px 10px;cursor:pointer;color:var(--ink);font:600 12.5px Inter,sans-serif}
+@media(min-width:1200px){.mkx-side{top:150px;max-height:calc(100vh - 170px)}}
+@media(max-width:900px){.mkx-body{grid-template-columns:1fr}.mkx-side{position:static;max-height:none}.mkx-side summary{display:flex;justify-content:space-between;cursor:pointer;font:700 15px Inter,sans-serif;padding:10px 0;color:var(--ink)}}
+@media(max-width:640px){.mkx-search select,.mkx-wbtn{flex:1}.mkx-cats button{width:84px}.mkx-cats i{width:66px;height:66px;font-size:28px}.mkx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mkx-ph{font-size:48px}.mkx-price{font-size:17px}.mkx-qv{grid-template-columns:1fr}.mkx-qv .ph{min-height:200px;font-size:84px}.mkx-grid.list .mkx-ph{width:120px;flex-basis:120px;min-height:140px}.mkx-grid.list .mkx-heart{left:76px}}
 @media(max-width:700px){.mk-stores,.mk-src,.mk-dl,.mk-rules{grid-template-columns:1fr}.mk-track{grid-template-columns:1fr;gap:14px}.mk-track li{text-align:left;padding-left:58px;min-height:42px}.mk-track li::before{position:absolute;left:0;top:0;margin:0}.mk-track li::after{display:none}}
 /* seller insights */
 .si-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);margin-bottom:12px}
@@ -2290,6 +2360,10 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
   -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));opacity:.7}
 .coin3d::after{background:repeating-linear-gradient(#ecd27f 0 2px,#8a6a1f 2px 4px)}
 .coinpop{color:#ecd27f}
+/* v27: DN Coin face in the style of the Nepali 2-rupee coin: beaded ring, map of Nepal, Digital Nepal's own wording (not currency) */
+.coin3d i::before{display:none}
+.coin3d i svg{width:100%;height:100%;display:block;filter:drop-shadow(0 .5px 0 #fff8)}
+
 /* member card (A4) */
 .dnm{margin-bottom:22px}
 .dnm .card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad-lg);padding:var(--sp-6);box-shadow:var(--sh-1)}
@@ -2329,7 +2403,7 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.9 2.2.1 1 .5 1.9 1.1 2.7 1.1 1.6 2.5 2.9 4.2 3.7 1.4.6 2 .7 2.7.6.8-.1 1.5-.6 1.9-1.3.2-.4.2-.9.1-1.3l-.5-.3Z"/></symbol>
-<symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="dncF" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43.5" fill="none" stroke="#7a5c1a" stroke-width="2.6" stroke-dasharray="0 5.47" stroke-linecap="round" opacity=".85"/><text x="50" y="25.5" text-anchor="middle" font-family="Bricolage Grotesque,Inter,sans-serif" font-weight="800" font-size="10.5" letter-spacing="1.2" fill="#5a4310">DN COIN</text><path d="M18.0 45.8 L19.5 40.4 L21.9 35.9 L25.0 33.7 L27.4 35.0 L29.7 31.9 L34.0 32.4 L37.2 35.9 L43.5 40.0 L45.8 42.6 L50.6 42.2 L52.9 46.7 L57.6 47.5 L60.0 50.7 L63.9 52.0 L66.3 53.3 L70.6 52.5 L74.1 54.7 L81.2 54.4 L82.0 58.7 L80.8 65.0 L81.6 67.6 L74.9 68.1 L68.6 66.3 L63.1 65.9 L58.4 63.6 L54.1 59.6 L49.8 57.8 L43.5 59.2 L38.8 57.8 L32.5 54.7 L27.7 52.0 L21.9 47.5Z" fill="#fff3c4" fill-opacity=".28" stroke="#6e5418" stroke-width="1.2" stroke-linejoin="round"/><path d="M59.4 52.2l1.1 2.3 2.5.3-1.8 1.7.5 2.5-2.3-1.2-2.2 1.2.4-2.5-1.8-1.7 2.5-.3z" fill="#9a2412" opacity=".85"/><text x="50" y="83" text-anchor="middle" font-family="Mukta,Inter,sans-serif" font-weight="700" font-size="11.5" fill="#5a4310">डिजिटल नेपाल</text></symbol><symbol id="dncB" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43.5" fill="none" stroke="#7a5c1a" stroke-width="2.6" stroke-dasharray="0 5.47" stroke-linecap="round" opacity=".85"/><circle cx="50" cy="50" r="31" fill="none" stroke="#6e5418" stroke-width="1"/><text x="50" y="22.5" text-anchor="middle" font-family="Bricolage Grotesque,Inter,sans-serif" font-weight="700" font-size="7.2" letter-spacing="1.6" fill="#5a4310">DIGITAL NEPAL</text><text x="50" y="61" text-anchor="middle" font-family="Bricolage Grotesque,Inter,sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#5a4310">DN</text><text x="50" y="86" text-anchor="middle" font-family="Mukta,Inter,sans-serif" font-weight="700" font-size="9.5" fill="#5a4310">डीएन सिक्का</text></symbol><symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="srch" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 <symbol id="chk" viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></g></symbol>
@@ -2417,7 +2491,7 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
   <div class="band hwatch" id="hwatch" data-vsec><div class="wrap hwg">
     <div><p class="eyebrow">Watch and earn · Pilot</p><h2>Hernus, <em>coin kamaunus.</em></h2>
       <p class="lead" style="margin:0">Watch our short videos to the end and collect DN Coins. Check in every day for more.</p>
-      <div class="hwbal"><div class="coin3d" style="--cs:56px" aria-hidden="true"><i>DN</i><i>DN</i></div><div><b data-coinbal>0</b><small>DN Coins saved in this browser</small></div></div>
+      <div class="hwbal"><div class="coin3d" style="--cs:56px" aria-hidden="true"><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncF"/></svg></i><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncB"/></svg></i></div><div><b data-coinbal>0</b><small>DN Coins saved in this browser</small></div></div>
       <div class="cta"><button class="btn sm" type="button" data-hcheck>Daily check-in +5</button><a class="btn ghost sm" href="#earn">How coins work</a></div>
       <p class="muted small" style="margin-top:12px">Pilot: coins have no cash value yet. Spending opens with member accounts.</p></div>
     <div class="hwv" id="hwvg" aria-label="Videos that earn coins"></div>
@@ -2445,7 +2519,7 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
   &lt;app/&gt;
 &lt;/site&gt;</div>
         <h3>Build <em>online.</em></h3><p>Websites, apps, dashboards and video ads for your business.</p><span class="go">Open the studio <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
-      <a class="ecot e-earn" href="#earn"><span class="eno">04 · EARN</span><div class="coin3d" aria-hidden="true"><i>DN</i><i>DN</i></div>
+      <a class="ecot e-earn" href="#earn"><span class="eno">04 · EARN</span><div class="coin3d" aria-hidden="true"><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncF"/></svg></i><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncB"/></svg></i></div>
         <h3>Hernus, <em>coin kamaunus.</em></h3><p>Watch, check in and invite friends to collect DN Coins.</p><span class="go">Start earning <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
       <a class="ecot e-work" href="#work"><span class="eno">05 · WORK</span><div class="gl" aria-hidden="true"><b style="background:#10b981">✎</b><b style="background:#0ea5e9">▶</b><b style="background:#8b5cf6">&lt;/&gt;</b></div>
         <h3>Create and <em>freelance.</em></h3><p>Join our creator and freelancer pool. Paid work, never a joining fee.</p><span class="go">Apply now <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></span></a>
@@ -3002,13 +3076,33 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
     <div class="cta" style="margin-top:22px"><a class="btn" href="#sell">Become a vendor <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#market" data-tgo="mk-delivery">How delivery works</a><a class="btn ghost" href="#insights">Seller insights</a></div>
     <p class="xnote"><span><b>Preview with sample stores.</b> The shops and products below are examples that show how the marketplace will work. They are not real sellers yet, and nothing here can be bought until launch.</span></p>
   </div></div></div>
-  <div class="band"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Sample stores</p><h2>Six kinds of shops, <em>one checkout.</em></h2><p class="lead" style="margin:0">Tap a store to see its shelf. The same sample data powers the Seller insights dashboard.</p></div></div>
+  <div class="band mkx" id="mk-shop"><div class="wrap">
+    <form class="mkx-search" id="mkxForm" role="search" autocomplete="off">
+      <label class="mkx-q"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="mkxQ" type="search" placeholder="Search for anything" aria-label="Search the marketplace" maxlength="60"></label>
+      <select id="mkxCat" aria-label="Category"></select>
+      <button class="btn" type="submit">Search</button>
+      <button type="button" class="mkx-wbtn" id="mkxWBtn" aria-pressed="false"><span aria-hidden="true">♥</span> Watchlist <b id="mkxWn">0</b></button>
+    </form>
+    <div class="mkx-cats" id="mkxCats" role="group" aria-label="Shop by category"></div>
+    <div class="mkx-deals"><div class="mkx-dh"><h2>Today's deals <span class="mk-badge">Sample</span></h2><span class="muted small">Example offers that show how deals will look at launch</span></div><div class="mkx-rail" id="mkxDeals"></div></div>
+    <div class="mkx-body">
+      <details class="mkx-side" id="mkxSide" open><summary>Filters</summary><div id="mkxFil"></div></details>
+      <div class="mkx-main">
+        <div class="mkx-top"><b id="mkxCount" aria-live="polite"></b><div class="mkx-act" id="mkxAct"></div>
+          <label class="mkx-sort">Sort <select id="mkxSort"><option value="best">Best match</option><option value="low">Price: lowest first</option><option value="high">Price: highest first</option><option value="new">Newly listed</option><option value="watch">Most watched</option></select></label>
+          <div class="mkx-view" role="group" aria-label="Layout"><button type="button" data-mkxview="grid" aria-label="Grid view" aria-pressed="true">▦</button><button type="button" data-mkxview="list" aria-label="List view" aria-pressed="false">☰</button></div></div>
+        <div class="mkx-grid" id="mkxGrid"></div>
+      </div>
+    </div>
+  </div></div>
+  <dialog class="mkx-dlg" id="mkxDlg" aria-label="Listing details"></dialog>
+  <div class="band alt" id="mk-stores"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Shop by store</p><h2>Six kinds of shops, <em>one checkout.</em></h2><p class="lead" style="margin:0">Tap a store to see its shelf. The same sample data powers the Seller insights dashboard.</p></div></div>
     <div class="mk-chips" id="mkCats" role="group" aria-label="Filter stores by category"></div>
     <div class="mk-stores" id="mkStores"></div>
     <div class="mk-shelf" id="mkShelf" hidden></div>
   </div></div>
-  <div class="band alt" id="mk-delivery"><div class="wrap">
+  <div class="band" id="mk-delivery"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Delivery service</p><h2>From the seller's shelf <em>to your door.</em></h2><p class="lead" style="margin:0">Every order has one delivery route, shown before you pay, with proof at the end.</p></div></div>
     <div class="mk-dl">
       <div><i aria-hidden="true">⚡</i><h3>Digital delivery</h3><p>Codes, files, templates and subscriptions, sent to your WhatsApp or email in about 20 minutes, 24 hours a day.</p><span class="st live">Works now</span></div>
@@ -5766,7 +5860,7 @@ const coins={get(){const c=store.get("coins")||{};c.bal=c.bal||0;c.log=c.log||[]
     c.bal+=n;c.day.n+=n;c.log.unshift({t:Date.now(),n,why});c.log=c.log.slice(0,30);store.set("coins",c);coinPop(n,el);renderWallet();return n}};
 function coinPop(n,el){const r=el&&el.getBoundingClientRect?el.getBoundingClientRect():{left:innerWidth/2,top:innerHeight/2,width:0};const s=document.createElement("span");s.className="coinpop";s.textContent=`+${n} coins`;s.style.left=(r.left+r.width/2)+"px";s.style.top=(r.top)+"px";document.body.appendChild(s);setTimeout(()=>s.remove(),1500)}
 function renderWallet(){const el=$("#cwal");if(!el)return;const c=coins.get(),ci=store.get("checkin")===ymd(),pct=Math.round(c.day.n/COINS.dailyCap*100);
-  el.innerHTML=`<div class="top"><div><small>Your DN Coins</small><div class="bal">${c.bal.toLocaleString("en-IN")}<span>coins</span></div><div class="dw-rs"><span>Worth ${rs(dw.rs(c.bal))} on games and subscriptions</span>${c.held.length?`<span>${c.held.reduce((a,h)=>a+h.n,0).toLocaleString("en-IN")} on hold</span>`:""}</div></div><div class="coin3d" style="--cs:76px" aria-hidden="true"><i>DN</i><i>DN</i></div></div>
+  el.innerHTML=`<div class="top"><div><small>Your DN Coins</small><div class="bal">${c.bal.toLocaleString("en-IN")}<span>coins</span></div><div class="dw-rs"><span>Worth ${rs(dw.rs(c.bal))} on games and subscriptions</span>${c.held.length?`<span>${c.held.reduce((a,h)=>a+h.n,0).toLocaleString("en-IN")} on hold</span>`:""}</div></div><div class="coin3d" style="--cs:76px" aria-hidden="true"><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncF"/></svg></i><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncB"/></svg></i></div></div>
     <div class="meter" aria-hidden="true"><i style="width:${pct}%"></i></div><div class="row"><span>Today: ${c.day.n} of ${COINS.dailyCap}</span><span>${c.log[0]?"Last: +"+c.log[0].n+" "+esc(c.log[0].why):"Start by watching a video"}</span></div>
     <div class="acts"><button class="btn sm" type="button" id="ckIn" ${ci?'aria-disabled="true"':""}>${ci?"Checked in today ✓":`Check in · +${COINS.checkin}`}</button><a class="btn ghost sm" href="#earn" data-tgo="dn-wallet">My wallet</a></div>
     <p class="pilot">Pilot · saved in this browser only · no cash value</p>`;
@@ -5808,7 +5902,7 @@ function dwCk(){const box=$("#kcoin");if(!box)return null;const c=cart.get(),W=C
   const p=dw.plan(c),on=!!store.get("useCoins")&&p.ok,fm=n=>n.toLocaleString("en-IN");box.hidden=false;box.className="dw-ck"+(p.ok?"":" off");
   const why=p.why==="none"?"Coins work on games and subscriptions that show a price. Items priced on WhatsApp don't count.":p.why==="min"?`Coins work on game and subscription orders of ${rs(W.minOrder)} or more.`:`You need ${W.step} coins to save ${rs(dw.unit())}.`;
   const had=document.activeElement&&document.activeElement.id==="kcoinOn";
-  box.innerHTML=`<div class="dw-h"><div class="coin3d" style="--cs:40px" aria-hidden="true"><i>DN</i><i>DN</i></div><div><b>DN Wallet</b><small>${fm(p.bal)} coins in this browser</small></div></div>`+
+  box.innerHTML=`<div class="dw-h"><div class="coin3d" style="--cs:40px" aria-hidden="true"><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncF"/></svg></i><i><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dncB"/></svg></i></div><div><b>DN Wallet</b><small>${fm(p.bal)} coins in this browser</small></div></div>`+
     (p.ok?`<label class="dw-t"><input type="checkbox" id="kcoinOn"${on?" checked":""}><span>Use ${fm(p.use)} coins</span><em>−${rs(p.off)}</em></label>`:`<p class="dw-n" style="margin-top:10px">${esc(why)} <a href="#earn">Earn coins</a></p>`)+
     `<p class="dw-n">Pilot: ${W.perRs} coins = Rs 1, up to ${W.maxPct}% of games and subscriptions, at most ${rs(W.maxRs)} an order. We confirm the coin discount on WhatsApp before you pay.</p>`;
   if(had&&$("#kcoinOn"))$("#kcoinOn").focus();
@@ -5839,7 +5933,83 @@ const MK={cats:[["all","All"],["digital","Digital goods"],["fashion","Fashion"],
 let mkCat="all",mkOpen=null;
 const mkItems=v=>v.items.map(([sku,n,price,cost,stock,re,g])=>({sku,n,price,cost,stock,re,g,v}));
 const mkStock=it=>it.v.cat==="digital"?["ok","✓ Instant"]:it.stock<=0?["out","✕ Out of stock"]:it.stock<=it.re?["low","▲ Low stock"]:["ok","✓ In stock"];
-function renderMarket(){$("#mkCats").innerHTML=MK.cats.map(([k,n])=>`<button type="button" data-mkcat="${k}" aria-pressed="${k===mkCat}">${esc(n)}</button>`).join("");
+/* ---- v27 MARKET BROWSE (eBay-style). Built on the same SAMPLE data in MK; every listing is a sample and nothing can be bought. ---- */
+const MKX_ICON={all:"🛍️",digital:"💾",fashion:"🧣",food:"🥟",electronics:"🔌",wellness:"🌿",books:"📚"};
+const mkxH=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h};
+const mkxAll=()=>MK.vendors.flatMap(v=>mkItems(v).map(it=>{const h=mkxH(it.sku);const dig=v.cat==="digital";
+  return {...it,id:it.sku,cond:dig?"Digital download":(["fashion","wellness"].includes(v.cat)&&h%3?"Handmade":"Brand new"),
+    pos:(96+h%4)+"."+(h%10),watch:2+h%37,sold:5+h%140,offer:!dig&&h%3===0,off:h%4===0?[10,15,20][h%3]:0,age:h%21,
+    inStock:dig||it.stock>0}}));
+const mkx={q:"",cat:"all",min:"",max:"",cond:[],dl:[],city:"",offer:false,stock:false,sort:"best",view:"grid",watchOnly:false,
+  watch:new Set(store.get("mkwatch")||[])};
+const mkxWas=it=>it.off?Math.round(it.price/(1-it.off/100)/10)*10:0;
+function mkxFilter(){const q=mkx.q.trim().toLowerCase();let L=mkxAll().filter(it=>
+  (mkx.cat==="all"||it.v.cat===mkx.cat)&&(!q||(it.n+" "+it.v.n+" "+it.v.t).toLowerCase().includes(q))&&
+  (mkx.min===""||it.price>=+mkx.min)&&(mkx.max===""||it.price<=+mkx.max)&&
+  (!mkx.cond.length||mkx.cond.includes(it.cond))&&(!mkx.dl.length||mkx.dl.includes(it.v.dl))&&
+  (!mkx.city||it.v.city===mkx.city)&&(!mkx.offer||it.offer)&&(!mkx.stock||it.inStock)&&(!mkx.watchOnly||mkx.watch.has(it.id)));
+  const S={low:(a,b)=>a.price-b.price,high:(a,b)=>b.price-a.price,new:(a,b)=>a.age-b.age,watch:(a,b)=>b.watch-a.watch,
+    best:(a,b)=>(b.inStock-a.inStock)||(b.watch+b.sold/4)-(a.watch+a.sold/4)};
+  return L.sort(S[mkx.sort]||S.best)}
+function mkxCard(it){const v=it.v,w=mkx.watch.has(it.id),was=mkxWas(it),[s,l]=mkStock(it);
+  return `<article class="mkx-card" style="--c:${v.c}55"><button type="button" class="mkx-ph" data-mkxopen="${it.id}" aria-label="${esc(it.n)}, quick view"><span class="mk-badge">Sample</span>${it.g}</button>
+  <button type="button" class="mkx-heart" data-mkxw="${it.id}" aria-pressed="${w}" aria-label="${w?"Remove from":"Add to"} watchlist">♥</button>
+  <div class="mkx-info"><button type="button" class="mkx-t" data-mkxopen="${it.id}">${esc(it.n)}</button><span class="mkx-cond">${esc(it.cond)} · ${esc(v.n)}</span>
+  <div class="mkx-price">${rs(it.price)}${was?`<s>${rs(was)}</s>`:""}</div>
+  <span class="mkx-buy">${it.inStock?(it.offer?"Buy now or make an offer":"Buy now"):`<span class="mk-st ${s}">${l}</span>`}</span>
+  <span class="mkx-dlv">${esc(MK.dl[it.v.dl])}</span><span class="mkx-sel">From ${esc(v.city)} · ${it.pos}% positive · ${it.sold} sold</span>
+  ${it.watch>=25?`<span class="mkx-hot">🔥 ${it.watch} watching</span>`:""}</div></article>`}
+function mkxFilters(){const all=mkxAll(),cnt=f=>all.filter(f).length,conds=["Brand new","Handmade","Digital download"],
+  box=(grp,val,label,n,on)=>`<label><input type="checkbox" data-mkxf="${grp}" value="${esc(val)}"${on?" checked":""}> ${esc(label)}<small>${n}</small></label>`;
+  $("#mkxFil").innerHTML=`<div class="mkx-fg"><h3>Category</h3>${MK.cats.map(([k,n])=>`<label><input type="radio" name="mkxc" data-mkxf="cat" value="${k}"${mkx.cat===k?" checked":""}> ${esc(n)}<small>${k==="all"?all.length:cnt(i=>i.v.cat===k)}</small></label>`).join("")}</div>
+  <div class="mkx-fg"><h3>Price</h3><div class="mkx-pr"><input type="number" min="0" inputmode="numeric" placeholder="Rs min" data-mkxf="min" value="${esc(mkx.min)}" aria-label="Minimum price"><span>to</span><input type="number" min="0" inputmode="numeric" placeholder="Rs max" data-mkxf="max" value="${esc(mkx.max)}" aria-label="Maximum price"></div></div>
+  <div class="mkx-fg"><h3>Condition</h3>${conds.map(c=>box("cond",c,c,cnt(i=>i.cond===c),mkx.cond.includes(c))).join("")}</div>
+  <div class="mkx-fg"><h3>Delivery</h3>${Object.entries(MK.dl).map(([k,n])=>box("dl",k,n,cnt(i=>i.v.dl===k),mkx.dl.includes(k))).join("")}</div>
+  <div class="mkx-fg"><h3>Item location</h3><select data-mkxf="city" aria-label="Item location"><option value="">Anywhere in Nepal</option>${[...new Set(MK.vendors.map(v=>v.city))].map(c=>`<option${mkx.city===c?" selected":""}>${esc(c)}</option>`).join("")}</select></div>
+  <div class="mkx-fg"><h3>Show only</h3><label><input type="checkbox" data-mkxf="offer"${mkx.offer?" checked":""}> Accepts offers</label><label><input type="checkbox" data-mkxf="stock"${mkx.stock?" checked":""}> In stock</label><button type="button" class="mkx-clear" data-mkxclear>Clear all filters</button></div>`}
+function renderMkx(full){if(!$("#mkxGrid"))return;
+  if(full!==false){$("#mkxCat").innerHTML=MK.cats.map(([k,n])=>`<option value="${k}"${mkx.cat===k?" selected":""}>${k==="all"?"All categories":esc(n)}</option>`).join("");
+    $("#mkxCats").innerHTML=MK.cats.map(([k,n])=>`<button type="button" data-mkxcat="${k}" aria-pressed="${mkx.cat===k}"><i aria-hidden="true">${MKX_ICON[k]||"🛍️"}</i>${esc(k==="all"?"Everything":n)}</button>`).join("");
+    $("#mkxDeals").innerHTML=mkxAll().filter(i=>i.off).map(it=>`<button type="button" class="mkx-deal" data-mkxopen="${it.id}" style="--c:${it.v.c}55"><span class="ph" aria-hidden="true">${it.g}</span><span class="mkx-off">${it.off}% off</span><b>${esc(it.n)}</b><span>${rs(it.price)} <s class="muted small">${rs(mkxWas(it))}</s></span></button>`).join("");
+    mkxFilters();$("#mkxSort").value=mkx.sort;$("#mkxQ").value=mkx.q}
+  const L=mkxFilter(),g=$("#mkxGrid");g.className="mkx-grid"+(mkx.view==="list"?" list":"");
+  document.querySelectorAll("[data-mkxview]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mkxview===mkx.view));
+  $("#mkxCount").textContent=`${L.length} ${L.length===1?"result":"results"}${mkx.q?` for "${mkx.q}"`:""} · sample listings`;
+  $("#mkxWn").textContent=mkx.watch.size;$("#mkxWBtn").setAttribute("aria-pressed",mkx.watchOnly);
+  const chips=[];if(mkx.q)chips.push(["q",`"${mkx.q}"`]);if(mkx.cat!=="all")chips.push(["cat",MK.cats.find(c=>c[0]===mkx.cat)[1]]);
+  if(mkx.min!==""||mkx.max!=="")chips.push(["price",`${mkx.min||0} to ${mkx.max||"any"} rupees`]);mkx.cond.forEach(c=>chips.push(["cond:"+c,c]));
+  mkx.dl.forEach(d=>chips.push(["dl:"+d,MK.dl[d]]));if(mkx.city)chips.push(["city",mkx.city]);if(mkx.offer)chips.push(["offer","Accepts offers"]);if(mkx.stock)chips.push(["stock","In stock"]);if(mkx.watchOnly)chips.push(["watchOnly","Watchlist"]);
+  $("#mkxAct").innerHTML=chips.map(([k,l])=>`<button type="button" data-mkxdrop="${esc(k)}" aria-label="Remove filter ${esc(l)}">${esc(l)} ✕</button>`).join("");
+  g.innerHTML=L.length?L.map(mkxCard).join(""):`<div class="mkx-empty"><b>No sample listings match.</b><br>Try fewer filters or another word. <button type="button" class="mkx-clear" data-mkxclear>Clear all filters</button></div>`}
+function mkxOpen(id){const it=mkxAll().find(i=>i.id===id);if(!it)return;const v=it.v,d=$("#mkxDlg"),was=mkxWas(it),[s,l]=mkStock(it),w=mkx.watch.has(id);
+  const more=mkxAll().filter(i=>i.v.id===v.id&&i.id!==id);
+  d.innerHTML=`<button type="button" class="mkx-x" data-mkxclose aria-label="Close">✕</button><div class="mkx-qv" style="--c:${v.c}66"><div class="ph" aria-hidden="true"><span class="mk-badge">Sample listing</span>${it.g}</div>
+  <div class="bd"><h2>${esc(it.n)}</h2><span class="mkx-cond">${esc(it.cond)} · ${esc(it.sku)}</span>
+  <div class="mkx-price" style="font-size:28px">${rs(it.price)}${was?`<s>${rs(was)}</s><span class="mkx-off">${it.off}% off</span>`:""}</div>
+  <span class="mk-st ${s}">${l}</span><span class="mkx-dlv">${esc(MK.dl[v.dl])} · from ${esc(v.city)}</span>
+  <div class="seller"><i aria-hidden="true">${v.g}</i><div><b>${esc(v.n)}</b> <span class="mk-badge">Sample store</span><br><span class="muted">${it.pos}% positive · ${it.sold} sold · ${it.watch} watching</span></div></div>
+  <div class="cta"><button type="button" class="btn" disabled>Buy now · opens at launch</button>${it.offer?`<button type="button" class="btn ghost" disabled>Make an offer</button>`:""}<button type="button" class="btn ghost" data-mkxw="${id}" aria-pressed="${w}">${w?"♥ Watching":"♡ Add to watchlist"}</button></div>
+  <a class="btn wa sm" href="${esc(waLink(`Hello ${brand}, please tell me when DN Marketplace opens. I'm interested in items like ${it.n}.`))}" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Notify me at launch</a>
+  ${more.length?`<div><b class="small">More from this store</b><div class="mkx-more">${more.map(m=>`<button type="button" data-mkxopen="${m.id}">${m.g} ${esc(m.n)} · ${rs(m.price)}</button>`).join("")}</div></div>`:""}
+  <p class="muted small" style="margin:0">This is a sample listing that shows how the marketplace will work. It is not a real product yet.</p></div></div>`;
+  if(!d.open){try{d.showModal()}catch(e){d.setAttribute("open","")}}try{dnTrack("market_view",{sku:id})}catch(e){}}
+function mkxSet(k,v){mkx[k]=v;renderMkx(k==="cat"||k==="q")}
+document.addEventListener("click",e=>{const t=e.target;let b;
+  if(b=t.closest("[data-mkxcat]")){mkxSet("cat",b.dataset.mkxcat);return}
+  if(b=t.closest("[data-mkxw]")){const id=b.dataset.mkxw;mkx.watch.has(id)?mkx.watch.delete(id):mkx.watch.add(id);store.set("mkwatch",[...mkx.watch]);renderMkx(false);if($("#mkxDlg").open)mkxOpen(id);return}
+  if(b=t.closest("[data-mkxopen]")){mkxOpen(b.dataset.mkxopen);return}
+  if(t.closest("[data-mkxclose]")||t===$("#mkxDlg")){$("#mkxDlg").close?.();$("#mkxDlg").removeAttribute("open");return}
+  if(b=t.closest("[data-mkxview]")){mkx.view=b.dataset.mkxview;renderMkx(false);return}
+  if(t.closest("#mkxWBtn")){mkx.watchOnly=!mkx.watchOnly;renderMkx(false);return}
+  if(t.closest("[data-mkxclear]")){Object.assign(mkx,{q:"",cat:"all",min:"",max:"",cond:[],dl:[],city:"",offer:false,stock:false,watchOnly:false});renderMkx();return}
+  if(b=t.closest("[data-mkxdrop]")){const k=b.dataset.mkxdrop,[a,v]=k.split(":");
+    if(a==="cond"||a==="dl")mkx[a]=mkx[a].filter(x=>x!==v);else if(a==="price"){mkx.min="";mkx.max=""}else if(a==="cat")mkx.cat="all";else if(a==="q")mkx.q="";else if(a==="city")mkx.city="";else mkx[a]=false;renderMkx();return}});
+document.addEventListener("change",e=>{const t=e.target;if(t.id==="mkxCat"){mkxSet("cat",t.value);return}if(t.id==="mkxSort"){mkx.sort=t.value;renderMkx(false);return}
+  const f=t.dataset&&t.dataset.mkxf;if(!f)return;
+  if(f==="cat")mkxSet("cat",t.value);else if(f==="cond"||f==="dl"){mkx[f]=t.checked?[...mkx[f],t.value]:mkx[f].filter(x=>x!==t.value);renderMkx(false)}
+  else if(f==="offer"||f==="stock"){mkx[f]=t.checked;renderMkx(false)}else if(f==="city"){mkx.city=t.value;renderMkx(false)}else if(f==="min"||f==="max"){mkx[f]=t.value===""?"":String(Math.max(0,+t.value));renderMkx(false)}});
+document.addEventListener("submit",e=>{if(e.target.id!=="mkxForm")return;e.preventDefault();mkx.q=$("#mkxQ").value.slice(0,60);mkx.cat=$("#mkxCat").value;renderMkx();try{dnTrack("market_search",{q:mkx.q,cat:mkx.cat})}catch(err){}});
+function renderMarket(){renderMkx();if(innerWidth<900){const sd=$("#mkxSide");if(sd)sd.open=false}$("#mkCats").innerHTML=MK.cats.map(([k,n])=>`<button type="button" data-mkcat="${k}" aria-pressed="${k===mkCat}">${esc(n)}</button>`).join("");
   const vs=MK.vendors.filter(v=>mkCat==="all"||v.cat===mkCat);
   $("#mkStores").innerHTML=vs.map(v=>`<button type="button" class="mk-store" data-mkv="${v.id}" aria-expanded="${mkOpen===v.id}" aria-controls="mkShelf" style="--c:${v.c}"><span class="mk-badge">Sample</span><span class="lg" aria-hidden="true">${v.g}</span><h3>${esc(v.n)}</h3><p>${esc(v.t)}</p><span class="mk-meta"><span>📍 ${esc(v.city)}</span><span>${esc(MK.dl[v.dl])}</span>${v.ch.map(c=>`<span>${esc(c)}</span>`).join("")}</span></button>`).join("");
   const v=MK.vendors.find(x=>x.id===mkOpen&&(mkCat==="all"||x.cat===mkCat)),sh=$("#mkShelf");sh.hidden=!v;if(!v)return;
@@ -6746,7 +6916,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=26";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=27";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -6853,7 +7023,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, Subscription Deals, Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "One coin everywhere: brass colour, beaded ring, ridged edge, slow 3D spin. Inspired by the Nepali 2-rupee coin, drawn in Digital Nepal's own design."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, Subscription Deals, Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
