@@ -2405,6 +2405,57 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 .dng p{margin:4px 0 0;font-size:14px;color:var(--slate,#aaa);line-height:1.45}
 .dnhl{outline:3px solid #e11d48!important;outline-offset:4px;border-radius:8px}
 .dnbadge{position:absolute;z-index:95;pointer-events:none;box-shadow:0 2px 10px #0008}
+
+/* v30 Work: job board */
+.wkx-hero .phead{padding-bottom:clamp(20px,3vw,34px)}
+.wkx-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:20px}
+.wkx-tabs button{border:0;background:none;color:var(--soft);font:600 15px Inter,sans-serif;padding:10px 14px;border-bottom:3px solid transparent;margin-bottom:-1px;cursor:pointer}
+.wkx-tabs button small{font-weight:600;color:var(--slate);margin-left:4px}
+.wkx-tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:#14a800}
+.wkx-tabs button:hover{color:var(--ink)}
+.wkx-body{display:grid;grid-template-columns:230px minmax(0,1fr) 270px;gap:22px;align-items:start}
+.wkx-lead{margin:-4px 0 12px;font-size:13.5px;color:var(--soft)}
+.wkx-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.wkx-job{position:relative;padding:18px 20px;border-top:1px solid var(--line);transition:background .15s}
+.wkx-job:first-child{border-top:0}.wkx-job:hover{background:var(--bg2)}
+.wkx-jh{display:flex;gap:10px;align-items:center;font-size:12.5px;color:var(--slate);padding-right:48px}
+.wkx-job h3{margin:6px 0 8px;font-size:18px;line-height:1.3;padding-right:48px}
+.wkx-job h3 button{all:unset;cursor:pointer;color:var(--ink)}
+.wkx-job h3 button:hover,.wkx-job h3 button:focus-visible{color:#14a800;text-decoration:underline}
+.wkx-meta{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--soft);margin-bottom:8px}
+.wkx-meta .tag{margin:0}
+.wkx-job p{margin:0 0 10px;color:var(--soft);font-size:14.5px;line-height:1.55}
+.wkx-sk{display:flex;gap:6px;flex-wrap:wrap}
+.wkx-sk button{border:0;border-radius:999px;background:var(--bg2);color:var(--ink);font:600 12.5px Inter,sans-serif;padding:5px 11px;cursor:pointer}
+.wkx-job:hover .wkx-sk button{background:var(--card)}
+.wkx-sk button:hover{background:#14a80022!important;color:#14a800}
+.wkx-ft{display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:12.5px;color:var(--slate)}
+.wkx-ft .ok{color:#14a800;font-weight:600}
+.wkx-ft .link{margin-left:auto;font-size:13.5px}
+.wkx-job .mkx-heart{top:16px;right:16px}
+.wkx-pro{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
+.wkx-pc{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:18px}
+.wkx-pc h3{margin:0 0 4px;font-size:16px}.wkx-pc p{margin:0 0 10px;font-size:13.5px;color:var(--soft)}
+.wkx-av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 20px Inter,sans-serif;color:#fff;background:linear-gradient(135deg,#14a800,#0ea5e9);margin-bottom:10px}
+.wkx-bar{height:8px;border-radius:9px;background:var(--bg2);overflow:hidden;margin:6px 0 4px}.wkx-bar i{display:block;height:100%;background:#14a800;border-radius:9px}
+.wkx-chk{list-style:none;margin:10px 0 14px;padding:0;font-size:13.5px;color:var(--soft)}
+.wkx-chk li{display:flex;gap:8px;padding:3px 0}.wkx-chk li::before{content:"○";color:var(--slate)}.wkx-chk li.done::before{content:"✓";color:#14a800;font-weight:800}
+.wkx-pc .btn{width:100%;justify-content:center}
+.wkx-pc a.link{font-size:13.5px;display:inline-flex;margin-top:4px}
+.wkx-free{font-size:12.5px;color:var(--slate);margin:10px 0 0}
+.wkx-dlg{max-width:900px}
+.wkx-dv{display:grid;grid-template-columns:minmax(0,1fr) 260px}
+.wkx-dv .bd{padding:28px;border-right:1px solid var(--line)}
+.wkx-dv .sd{padding:28px 22px;display:flex;flex-direction:column;gap:10px}
+.wkx-dv h2{margin:6px 0 10px;font-size:24px;line-height:1.25}
+.wkx-dv h4{margin:18px 0 8px;font-size:14px;color:var(--ink)}
+.wkx-dv p{color:var(--soft);line-height:1.6;margin:0 0 8px}
+.wkx-dv ol{margin:0;padding-left:20px;color:var(--soft);font-size:14px;line-height:1.7}
+.wkx-dv .sd .btn{justify-content:center}
+.wkx-dv .sd .ghost[aria-pressed=true]{color:#fff;background:var(--red);border-color:var(--red)}
+.wkx-dv .sd small{color:var(--slate);font-size:12.5px;line-height:1.5}
+@media(max-width:1180px){.wkx-body{grid-template-columns:220px minmax(0,1fr)}.wkx-pro{grid-column:1/-1;position:static;display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -3518,33 +3569,35 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 </section>
 
 <section class="page" data-page="work">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
-    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Work with us</span></div>
-      <p class="eyebrow">DIGITAL NEPAL Creators and Freelancers</p>
-      <h1 class="ptitle" style="max-width:15ch">Create. Freelance. <em>Earn from your skills.</em></h1>
-      <p class="lead">We are building a pool of Nepali creators, editors, designers, developers and tutors. Join it to be first in line when we hire, when client projects come in, and when paid tasks open.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#work" data-tgo="wk-apply">Apply now <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#work" data-tgo="wk-roles">See the roles</a><a class="btn ghost" href="#interview">Practise the interview</a></div>
-      <p class="xnote"><span><b>We never charge a joining fee.</b> Every paid task and project is paid in rupees to your eSewa or Khalti. Anyone asking you to pay to work for DIGITAL NEPAL is not us.</span></p>
-    </div>
-    <div class="xcards" style="grid-template-columns:1fr;gap:12px">
-      <div class="xcard" style="--k:#10b981"><span class="tag">Track 1</span><h3>We hire</h3><p>Part-time and project roles in content, design, video, tech, teaching and support.</p></div>
-      <div class="xcard" style="--k:#0ea5e9"><span class="tag">Track 2</span><h3>You freelance</h3><p>We pass you studio and video-ad projects that match your skills. You keep most of the fee.</p></div>
-      <div class="xcard" style="--k:#d6ab57"><span class="tag soon">Track 3 · Opening soon</span><h3>Need money? Complete tasks</h3><p>Short, real tasks like subtitles, translation and app testing, paid per approved task.</p></div>
-    </div>
+  <div class="xhero wkx-hero"><div class="phead"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Work with us</span></div>
+    <div class="mkx-hl"><h1 class="ptitle">Find work. <em>Earn from your skills.</em></h1><div class="mkx-links"><a href="#work" data-tgo="wk-apply">Apply once</a><a href="#work" data-tgo="wk-how">How it works</a><a href="#interview">Practise the interview</a></div></div>
+    <form class="mkx-search" id="wkxForm" role="search" autocomplete="off">
+      <label class="mkx-q"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="wkxQ" type="search" placeholder="Search for work, like editing, Canva or Nepali" aria-label="Search for work" maxlength="60"></label>
+      <button class="btn" type="submit">Search</button>
+      <button type="button" class="mkx-wbtn" id="wkxSBtn" aria-pressed="false"><span aria-hidden="true">♥</span> Saved <b id="wkxSn">0</b></button>
+    </form>
+    <p class="mkx-note"><b>We never charge a joining fee.</b> Every paid task and project is paid in rupees to your eSewa or Khalti. Anyone asking you to pay to work for DIGITAL NEPAL is not us.</p>
   </div></div></div>
-  <div class="band" id="wk-roles"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Roles we hire for</p><h2>Find your <em>place.</em></h2><p class="lead" style="margin:0" id="wkLead"></p></div></div>
-    <div class="xcards" id="wkRoles"></div>
+  <div class="band wkx" id="wk-roles"><div class="wrap">
+    <div class="wkx-tabs" id="wkxTabs" role="group" aria-label="Kind of work"></div>
+    <div class="wkx-body">
+      <details class="mkx-side" id="wkxSide" open><summary>Filters</summary><div id="wkxFil"></div></details>
+      <div class="wkx-main">
+        <div class="mkx-top"><b id="wkxCount" aria-live="polite"></b><div class="mkx-act" id="wkxAct"></div>
+          <label class="mkx-sort">Sort <select id="wkxSort"><option value="best">Best match</option><option value="open">Open first</option><option value="az">A to Z</option></select></label></div>
+        <p class="wkx-lead" id="wkLead"></p>
+        <div class="wkx-list" id="wkxList"></div>
+      </div>
+      <aside class="wkx-pro" id="wkxPro" aria-label="Your work profile"></aside>
+    </div>
   </div></div>
-  <div class="band alt"><div class="wrap">
-    <div class="head"><div><p class="eyebrow">Earn with tasks · Opening soon</p><h2>Small tasks, <em>real pay.</em></h2><p class="lead" style="margin:0">Honest work only. We will never pay for fake reviews, fake followers, likes or views.</p></div></div>
-    <div class="xcards" id="wkTasks"></div>
-  </div></div>
-  <div class="band"><div class="wrap">
+  <dialog class="mkx-dlg wkx-dlg" id="wkxDlg" aria-label="Work details"></dialog>
+  <div class="band alt" id="wk-how"><div class="wrap">
     <div class="head"><div><p class="eyebrow">How it works</p><h2>From application <em>to first payment.</em></h2></div></div>
     <ol class="xsteps"><li><b>Apply</b><span>Tell us your skills and send a few samples. Two minutes.</span></li><li><b>Skill check</b><span>A short chat or a small test so we match you well.</span></li><li><b>Paid trial</b><span>Your first real task, paid at the agreed rate.</span></li><li><b>Regular work</b><span>More projects as they come, paid to eSewa or Khalti.</span></li></ol>
   </div></div>
-  <div class="band alt" id="wk-apply"><div class="wrap two">
+  <div class="band" id="wk-apply"><div class="wrap two">
     <div><p class="eyebrow">Apply</p><h2>Join the <em>talent pool.</em></h2><p class="lead">We save your application and reply on WhatsApp when there's a match. Nothing to pay, ever.</p><p class="muted small">We use your details only to contact you about work with DIGITAL NEPAL, and delete them if you ask.</p></div>
     <form class="formcard xform" id="wkForm" novalidate>
       <div class="field"><select id="wkTrack"><option value="hire">Track 1: I want a role with you</option><option value="freelance">Track 2: Send me freelance projects</option><option value="tasks">Track 3: I want paid tasks</option></select><label for="wkTrack" class="up">What are you looking for?</label></div>
@@ -6349,18 +6402,107 @@ document.addEventListener("click",e=>{const r=e.target.closest("#refCopy");if(!r
     c.w[ymd()][cur.id]=1;store.set("coins",c);const n=coins.add(COINS.watch,"video watched",$("#wpS"));$("#wpS").textContent=n?`+${n} coins added. Nice!`:"Daily limit reached. Come back tomorrow.";if(route.page==="earn")renderEarn();renderHomeWatch()})})();
 
 /* ---- WORK ---- */
+/* v30 Work board. Status: open = hiring now, pool = talent pool, soon = opening soon, sample = example of a freelance project. */
+const WKX_META={creator:["Video and content",["TikTok","Reels","Scripting","Nepali","On camera"],"Part-time"],
+  editor:["Video and content",["CapCut","Premiere Pro","Captions","Colour"],"Part-time or project"],
+  designer:["Design",["Canva","Figma","Photoshop","Brand kits"],"Part-time or project"],
+  developer:["Tech",["HTML and CSS","JavaScript","Apps Script","WordPress"],"Project"],
+  tutor:["Teaching",["IELTS","Languages","Live classes","Zoom"],"Part-time"],
+  support:["Support",["WhatsApp","Nepali","English","Shifts"],"Shifts"]};
+const WKX_TASKS=[["Language",["Nepali","English","Captions"]],["Tech",["Testing","Bug reports"]],["Video and content",["Reels","Honest reviews"]],
+  ["Research",["Data checks","Attention to detail"]],["Sales",["Referrals","Local business"]],["Research",["Feedback","Calls"]]];
+const WKX_SAMPLES=[
+  {t:"Sample project: 30-second video ad for a momo shop",d:"Shoot or edit a short vertical ad from the client's clips, with Nepali captions and music.",cat:"Video and content",sk:["CapCut","Captions","Reels"],role:"editor",c:"#0ea5e9"},
+  {t:"Sample project: logo and social kit for a café",d:"A simple logo, colours and five post templates the owner can reuse in Canva.",cat:"Design",sk:["Canva","Brand kits","Logos"],role:"designer",c:"#a855f7"},
+  {t:"Sample project: one-page website for a clinic",d:"A fast page with services, opening hours, a map and a WhatsApp booking button.",cat:"Tech",sk:["HTML and CSS","WordPress","Maps"],role:"developer",c:"#10b981"},
+  {t:"Sample project: Nepali subtitles for a short course",d:"Turn the English captions of ten short lessons into clear Nepali subtitles.",cat:"Language",sk:["Nepali","English","Captions"],role:"tutor",c:"#3b82f6"}];
+const WKX_ST={open:["Hiring now","live"],pool:["Talent pool",""],soon:["Opening soon","soon"],sample:["Sample project",""]};
+const WKX_TR={hire:"We hire",freelance:"Freelance projects",tasks:"Paid tasks"};
+function wkxAll(){if(wkxAll.L)return wkxAll.L;
+  const L=WORK.roles.map(r=>{const m=WKX_META[r.k]||["Other",[],"Part-time"];return{id:"r-"+r.k,tr:"hire",t:r.n,d:r.d,cat:m[0],sk:m[1],type:m[2],st:r.open?"open":"pool",role:r.k,c:r.c}});
+  WKX_SAMPLES.forEach((p,i)=>L.push({id:"p-"+(i+1),tr:"freelance",t:p.t,d:p.d,cat:p.cat,sk:p.sk,type:"Project",st:"sample",role:p.role,c:p.c}));
+  WORK.tasks.forEach(([n,d,c],i)=>{const m=WKX_TASKS[i]||["Other",[]];L.push({id:"t-"+(i+1),tr:"tasks",t:n,d,cat:m[0],sk:m[1],type:"Per task",st:"soon",role:"other",c})});
+  return wkxAll.L=L}
+const wkx={q:"",tr:"all",cat:[],st:[],sort:"best",savedOnly:false,saved:new Set(store.get("wksave")||[])};
+function wkxFilter(){const q=wkx.q.trim().toLowerCase(),ord={open:0,pool:1,sample:2,soon:3};
+  let L=wkxAll().filter(j=>(wkx.tr==="all"||j.tr===wkx.tr)&&(!wkx.cat.length||wkx.cat.includes(j.cat))&&(!wkx.st.length||wkx.st.includes(j.st))&&(!wkx.savedOnly||wkx.saved.has(j.id))&&
+    (!q||(j.t+" "+j.d+" "+j.cat+" "+j.sk.join(" ")+" "+WKX_TR[j.tr]).toLowerCase().includes(q)));
+  if(wkx.sort==="open")L=L.slice().sort((a,b)=>ord[a.st]-ord[b.st]);
+  if(wkx.sort==="az")L=L.slice().sort((a,b)=>a.t.replace(/^Sample project: /,"").localeCompare(b.t.replace(/^Sample project: /,"")));
+  return L}
+function wkxJob(j){const[sl,sc]=WKX_ST[j.st],sv=wkx.saved.has(j.id);
+  return`<article class="wkx-job" style="--k:${j.c}"><div class="wkx-jh"><span>${esc(WKX_TR[j.tr])}</span><span aria-hidden="true">·</span><span>${esc(j.type)}</span><span aria-hidden="true">·</span><span>Remote, Nepal</span></div>
+  <button type="button" class="mkx-heart" data-wkxsave="${j.id}" aria-pressed="${sv}" aria-label="${sv?"Remove from saved":"Save"}: ${esc(j.t)}">♥</button>
+  <h3><button type="button" data-wkxopen="${j.id}">${esc(j.t)}</button></h3>
+  <div class="wkx-meta"><span class="tag${sc?" "+sc:""}">${sl}</span><span>${esc(j.cat)}</span><span>Paid in rupees</span></div>
+  <p>${esc(j.d)}</p><div class="wkx-sk">${j.sk.map(k=>`<button type="button" data-wkxsk="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+  <div class="wkx-ft"><span class="ok">✓ No joining fee</span><span>Paid to eSewa or Khalti</span><a class="link" href="#work" data-tgo="wk-apply" data-wkxapply="${j.id}">${j.st==="soon"?"Join the waitlist":"Apply"} <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div></article>`}
+function renderWkx(){if(!$("#wkxList"))return;const all=wkxAll(),cnt=t=>all.filter(j=>t==="all"||j.tr===t).length;
+  $("#wkxTabs").innerHTML=[["all","All work"],["hire","We hire"],["freelance","Freelance projects"],["tasks","Paid tasks"]].map(([k,n])=>`<button type="button" data-wkxtab="${k}" aria-pressed="${!wkx.savedOnly&&wkx.tr===k}">${n} <small>${cnt(k)}</small></button>`).join("")+
+    `<button type="button" data-wkxtab="saved" aria-pressed="${wkx.savedOnly}">Saved <small>${wkx.saved.size}</small></button>`;
+  const base=all.filter(j=>wkx.tr==="all"||j.tr===wkx.tr),cats=[...new Set(all.map(j=>j.cat))];
+  const grp=(h,key,items)=>`<div class="mkx-fg"><h3>${h}</h3>${items.map(([v,l])=>`<label><input type="checkbox" data-wkxf="${key}" value="${esc(v)}"${wkx[key].includes(v)?" checked":""}> ${esc(l)} <small>${base.filter(j=>j[key==="cat"?"cat":"st"]===v).length}</small></label>`).join("")}</div>`;
+  $("#wkxFil").innerHTML=grp("Status","st",[["open","Hiring now"],["pool","Talent pool"],["sample","Sample project"],["soon","Opening soon"]])+grp("Category","cat",cats.map(c=>[c,c]))+
+    `<div class="mkx-fg"><h3>Location</h3><label><input type="checkbox" checked disabled> Remote, anywhere in Nepal</label></div>`;
+  const L=wkxFilter(),q=wkx.q.trim();
+  $("#wkxCount").textContent=q?`${L.length} result${L.length===1?"":"s"} for "${q}"`:`${L.length} listing${L.length===1?"":"s"}`;
+  const chips=[];if(q)chips.push(["q",`"${q}"`]);wkx.cat.forEach(c=>chips.push(["cat:"+c,c]));wkx.st.forEach(c=>chips.push(["st:"+c,WKX_ST[c][0]]));if(wkx.savedOnly)chips.push(["saved","Saved only"]);
+  $("#wkxAct").innerHTML=chips.map(([k,l])=>`<button type="button" data-wkxdrop="${esc(k)}">${esc(l)} ✕</button>`).join("")+(chips.length?`<button type="button" class="mkx-clear" data-wkxclear>Clear all</button>`:"");
+  $("#wkxList").innerHTML=L.length?L.map(wkxJob).join(""):`<div class="mkx-empty" style="padding:28px"><b>${wkx.savedOnly&&!wkx.saved.size?"You haven't saved anything yet.":"Nothing matches."}</b><br>${wkx.savedOnly&&!wkx.saved.size?"Tap the heart on any listing to keep it here.":"Try fewer filters or another word."} <button type="button" class="mkx-clear" data-wkxclear>Clear all filters</button></div>`;
+  $("#wkxSn").textContent=wkx.saved.size;$("#wkxSBtn").setAttribute("aria-pressed",wkx.savedOnly);
+  const ap=store.get("wkapplied"),done=ap?1:0;
+  $("#wkxPro").innerHTML=`<div class="wkx-pc"><div class="wkx-av" aria-hidden="true">${ap?"✓":"DN"}</div><h3>Your work profile</h3>
+    <p>${ap?`Application sent for ${esc(ap)}. We reply on WhatsApp when there's a match.`:"Apply once and we match you to every listing here."}</p>
+    <div class="wkx-bar" aria-hidden="true"><i style="width:${ap?25:5}%"></i></div><small class="muted">${ap?"Step 1 of 4 done":"Not started"}</small>
+    <ul class="wkx-chk"><li${done?' class="done"':""}>Apply in two minutes</li><li>Skill check</li><li>Paid trial</li><li>Regular work</li></ul>
+    <a class="btn" href="#work" data-tgo="wk-apply">${ap?"Update my application":"Apply now"}</a>
+    <p class="wkx-free">Applying is always free. No credits, no fees.</p></div>
+    <div class="wkx-pc"><h3>Get ready</h3><p>Practise a short interview with the free guided assistant before your skill check.</p><a class="link" href="#interview">Practise the interview <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div>`}
+function wkxSave(id){wkx.saved.has(id)?wkx.saved.delete(id):wkx.saved.add(id);store.set("wksave",[...wkx.saved]);renderWkx();
+  const d=$("#wkxDlg");if(d&&d.open)wkxOpen(id)}
+function wkxOpen(id){const j=wkxAll().find(x=>x.id===id),d=$("#wkxDlg");if(!j||!d)return;const[sl,sc]=WKX_ST[j.st],sv=wkx.saved.has(id);
+  const why={open:"This role is open now. Apply and we reply on WhatsApp.",pool:"No vacancy is open for this role today. Apply to the talent pool and we contact you first when it opens.",
+    sample:"This is a sample that shows what freelance projects will look like. It is not a real client yet. Join the pool for projects like this.",soon:"Paid tasks are opening soon. Join the waitlist and we tell you when the first tasks go live."}[j.st];
+  d.innerHTML=`<button type="button" class="mkx-x" data-wkxclose aria-label="Close">✕</button><div class="wkx-dv"><div class="bd">
+    <div class="wkx-meta"><span class="tag${sc?" "+sc:""}">${sl}</span><span>${esc(WKX_TR[j.tr])}</span><span>${esc(j.type)}</span><span>Remote, Nepal</span></div>
+    <h2>${esc(j.t)}</h2><p>${esc(j.d)}</p><p>${why}</p>
+    <h4>Skills</h4><div class="wkx-sk">${j.sk.map(k=>`<button type="button" data-wkxsk="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+    <h4>How it works</h4><ol><li>Apply with a few samples. Two minutes.</li><li>A short chat or small test so we match you well.</li><li>Your first real task, paid at the rate agreed before you start.</li><li>More work as it comes, paid to eSewa or Khalti.</li></ol></div>
+    <div class="sd"><a class="btn" href="#work" data-tgo="wk-apply" data-wkxapply="${j.id}">${j.st==="soon"?"Join the waitlist":"Apply for this"}</a>
+    <button type="button" class="btn ghost" data-wkxsave="${j.id}" aria-pressed="${sv}">♥ ${sv?"Saved":"Save for later"}</button>
+    <small><b>No joining fee, ever.</b> The fee or rate is agreed with you in writing before any work starts.</small>
+    <small>Anyone asking you to pay to work for DIGITAL NEPAL is not us.</small></div></div>`;
+  if(!d.open){try{d.showModal()}catch(e){d.setAttribute("open","")}}try{dnTrack("work_view",{id})}catch(e){}}
+function wkxClose(){const d=$("#wkxDlg");if(d&&d.open){try{d.close()}catch(e){d.removeAttribute("open")}}}
+function wkxApply(id){const j=wkxAll().find(x=>x.id===id);if(!j)return;wkxClose();
+  const t=$("#wkTrack"),r=$("#wkRole"),n=$("#wkNote");if(t)t.value=j.tr;if(r)r.value=j.role;if(n&&!n.value.trim())n.value=`Interested in: ${j.t}`;
+  try{dnTrack("work_apply_click",{id})}catch(e){}}
+document.addEventListener("click",e=>{const t=e.target;let b;if(!t.closest)return;
+  if(b=t.closest("[data-wkxopen]")){wkxOpen(b.dataset.wkxopen);return}
+  if(b=t.closest("[data-wkxsave]")){wkxSave(b.dataset.wkxsave);return}
+  if(b=t.closest("[data-wkxapply]")){wkxApply(b.dataset.wkxapply);return}
+  if(b=t.closest("[data-wkxclose]")){wkxClose();return}
+  if(b=t.closest("[data-wkxsk]")){wkxClose();wkx.q=b.dataset.wkxsk;const q=$("#wkxQ");if(q)q.value=wkx.q;renderWkx();return}
+  if(b=t.closest("[data-wkxtab]")){const k=b.dataset.wkxtab;if(k==="saved")wkx.savedOnly=true;else{wkx.savedOnly=false;wkx.tr=k}renderWkx();return}
+  if(b=t.closest("[data-wkxdrop]")){const k=b.dataset.wkxdrop;if(k==="q"){wkx.q="";const q=$("#wkxQ");if(q)q.value=""}else if(k==="saved")wkx.savedOnly=false;else{const[g,v]=[k.slice(0,k.indexOf(":")),k.slice(k.indexOf(":")+1)];wkx[g]=wkx[g].filter(x=>x!==v)}renderWkx();return}
+  if(b=t.closest("[data-wkxclear]")){Object.assign(wkx,{q:"",tr:"all",cat:[],st:[],savedOnly:false});const q=$("#wkxQ");if(q)q.value="";renderWkx();return}
+  if(t.closest("#wkxSBtn")){wkx.savedOnly=!wkx.savedOnly;renderWkx();return}
+  if(t.id==="wkxDlg")wkxClose()});
+document.addEventListener("change",e=>{const t=e.target;if(t.dataset&&t.dataset.wkxf){const k=t.dataset.wkxf;wkx[k]=t.checked?[...wkx[k],t.value]:wkx[k].filter(x=>x!==t.value);renderWkx()}
+  else if(t.id==="wkxSort"){wkx.sort=t.value;renderWkx()}});
+(function(){const f=$("#wkxForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();wkx.q=$("#wkxQ").value;wkx.savedOnly=false;renderWkx();
+  if(wkx.q.trim())try{dnTrack("work_search",{q:wkx.q.trim()})}catch(e){}})})();
 function renderWork(){const open=WORK.roles.filter(r=>r.open).length;
   $("#wkLead").textContent=open?`${open} role${open>1?"s":""} open now. Others take applications for our talent pool.`:"No vacancies are open today. Apply to the talent pool and we contact you first when a role opens.";
-  $("#wkRoles").innerHTML=WORK.roles.map(r=>`<div class="xcard" style="--k:${r.c}"><span class="ic" aria-hidden="true" style="font:700 18px Inter,sans-serif">${esc(r.ic)}</span><span class="tag${r.open?" live":""}">${r.open?"Hiring now":"Talent pool"}</span><h3>${esc(r.n)}</h3><p>${esc(r.d)}</p><a class="link" href="#work" data-tgo="wk-apply" data-wkrole="${r.k}" style="margin-top:auto">Apply for this <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div>`).join("");
-  $("#wkTasks").innerHTML=WORK.tasks.map(([n,d,c])=>`<div class="xcard" style="--k:${c}"><span class="tag soon">Opening soon</span><h3>${esc(n)}</h3><p>${esc(d)}</p></div>`).join("");
-  const s=$("#wkRole");if(!s.options.length)s.innerHTML=WORK.roles.map(r=>`<option value="${r.k}">${esc(r.n)}</option>`).join("")+`<option value="other">Something else</option>`}
+  const s=$("#wkRole");if(!s.options.length)s.innerHTML=WORK.roles.map(r=>`<option value="${r.k}">${esc(r.n)}</option>`).join("")+`<option value="other">Something else</option>`;
+  renderWkx()}
 document.addEventListener("click",e=>{const a=e.target.closest("[data-wkrole]");if(a){const s=$("#wkRole");if(s)s.value=a.dataset.wkrole}});
 (function(){const f=$("#wkForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#wkMsg");if($("#wkHp").value)return;
   if(!formCheck([["#wkName",need,"Please type your name."],["#wkPhone",phoneOk,"Please type a valid WhatsApp number."]],m))return;
   if(!$("#wkOk").checked){m.textContent="Please tick the box so we can contact you.";m.className="xmsg bad";return}
   const tr=$("#wkTrack").selectedOptions[0].text,ro=$("#wkRole").selectedOptions[0].text,d={name:$("#wkName").value.trim(),phone:$("#wkPhone").value.trim(),email:$("#wkEmail").value.trim(),city:$("#wkCity").value.trim(),track:tr,role:ro,link:$("#wkLink").value.trim(),hours:$("#wkHours").value,note:$("#wkNote").value.trim()};
   sendLead("work",d,`Hello ${brand}, I'd like to work with you.\nTrack: ${tr}\nSkill: ${ro}\nName: ${d.name}\nCity: ${d.city||"-"}\nTime: ${d.hours}${d.link?`\nSamples: ${d.link}`:""}${d.note?`\nAbout me: ${d.note}`:""}`);
-  m.textContent="Application ready. WhatsApp has opened with your details: press send so we can reply.";m.className="xmsg ok";f.reset()})})();
+  m.textContent="Application ready. WhatsApp has opened with your details: press send so we can reply.";m.className="xmsg ok";store.set("wkapplied",ro);f.reset();try{renderWkx()}catch(e){}})})();
 
 /* ---- RIDER ---- */
 (function(){const f=$("#rdForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#rdMsg");if($("#rdHp").value)return;
@@ -6885,6 +7027,10 @@ const I18N_RX=[
   [/^(\d+) sections?$/,"$1 खण्ड"],[/^(\d+) orders?$/,"$1 अर्डर"],[/^(\d+) videos?$/,"$1 भिडियो"],[/^(\d+) weeks?$/,"$1 हप्ता"],[/^(\d+) days?$/,"$1 दिन"],[/^(\d+) months?$/,"$1 महिना"],[/^(\d+) min$/,"$1 मिनेट"],
   [/^Worth Rs ([\d,]+) on games and subscriptions$/,"खेल र सब्स्क्रिप्सनमा Rs $1 बराबर"],[/^Readings for (.+)\. Your choice is remembered on this device\.$/,"$1 को राशिफल। तपाईंको छनोट यही उपकरणमा सम्झिइन्छ।"],
   [/^Photo: (.+) \/ Unsplash$/,"फोटो: $1 / Unsplash"],
+  [/^(\d+) listings?$/,"$1 काम"],[/^(\d+) results? for "(.+)"$/,"\"$2\" का लागि $1 नतिजा"],
+  [/^Sample project: (.+)$/,(m,x)=>"नमुना प्रोजेक्ट: "+i18nWord(x)],[/^(Save|Remove from saved): (.+)$/,(m,a,x)=>i18nWord(a)+": "+i18nWord(x)],
+  [/^Application sent for (.+)\. We reply on WhatsApp when there's a match\.$/,(m,x)=>i18nWord(x)+" का लागि आवेदन पठाइयो। मिल्ने काम आउँदा हामी WhatsApp मा जवाफ दिन्छौं।"],
+  [/^♥ (Saved|Save for later)$/,(m,x)=>"♥ "+i18nWord(x)],
   [/^Because you viewed (.+)$/,(m,x)=>{const D=i18n.D||{},c=x.charAt(0).toUpperCase()+x.slice(1);return"तपाईंले "+(D[x]||D[c]||NE[c]||x)+" हेर्नुभएकाले"}],
   [/^(.+), extra (\d+)% off\. Ends in (.+)$/,(m,t,p,d)=>i18nWord(t)+", थप "+p+"% छुट। "+i18nDur(d)+"मा सकिन्छ"],
   [/^(.+), (\d+)% off, price already adjusted\. (.+)$/,(m,t,p,r)=>i18nWord(t)+", "+p+"% छुट, मूल्य पहिल्यै मिलाइएको। "+(i18nTr(r)||r)],
@@ -6920,7 +7066,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=29";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=30";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7027,7 +7173,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
