@@ -2460,6 +2460,117 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 
 /* v31 Studio: service marketplace */
+/* v36 MEGA Deals, premium */
+[data-page=deals]{--lux:#c9a45c;--lux2:#e8cf96}
+html[data-theme=light] [data-page=deals]{--lux:#9a7330;--lux2:#b8904a}
+.mdx-ph{padding-bottom:0}
+.mdx-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(22px,3vw,44px);align-items:center;margin:10px 0 26px;padding:clamp(22px,3.4vw,44px);border-radius:30px;overflow:hidden;color:#f5efe6;
+  background:radial-gradient(55% 90% at 0% 0%,#d0142f40,transparent 60%),radial-gradient(55% 80% at 100% 100%,#c9a45c33,transparent 60%),linear-gradient(160deg,#18121a,#0c0a0f 70%);box-shadow:0 40px 90px -50px #000c,inset 0 0 0 1px #ffffff14}
+.mdx-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 72px);mask:linear-gradient(180deg,#000,transparent)}
+.mdx-hero>*{position:relative}
+.mdx-eye{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#e8cf96;margin:0 0 14px}
+.mdx-copy .ptitle{font-family:Instrument Serif,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;font-size:clamp(40px,5vw,64px);margin-bottom:14px;color:#fff}
+.mdx-copy .ptitle em{font-style:italic;background:linear-gradient(100deg,#e8cf96,#c9a45c 60%,#f3e2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mdx-lead{color:#e9e2d8c7;font-size:16.5px;line-height:1.55;max-width:520px;margin:0 0 22px}
+.mdx-cta{display:flex;flex-wrap:wrap;gap:10px}
+.mdx .btn:not(.ghost):not(.wa),html[data-vibe] .mdx .btn:not(.ghost):not(.wa){background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700;box-shadow:inset 0 1px 0 #ffffff60,0 3px 0 #7a5a1e}
+.mdx-hero .btn.ghost{color:#f5efe6;border-color:#ffffff40;background:#ffffff0a}
+.mdx-stats{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid #ffffff1c;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 34px}
+.mdx-stats li{display:flex;flex-direction:column}.mdx-stats b{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:34px;line-height:1;color:#e8cf96}.mdx-stats span{font-size:12.5px;color:#ffffff99;margin-top:4px}
+.mdx-fc{position:relative;padding:26px;border-radius:24px;background:linear-gradient(160deg,#ffffff14,#ffffff05);border:1px solid #e8cf9645;box-shadow:0 30px 60px -30px #000,inset 0 1px 0 #ffffff1f;backdrop-filter:blur(10px)}
+.mdx-fc h3{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:30px;line-height:1.1;margin:8px 0 8px;color:#fff}.mdx-fc p{color:#ffffffb3;font-size:14.5px;margin:0 0 16px}
+.mdx-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1b1408;background:#e8cf96;padding:5px 10px;border-radius:99px}
+.mdx-pct{position:absolute;top:20px;right:22px;text-align:right}.mdx-pct b{display:block;font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:56px;line-height:.9;color:#e8cf96}.mdx-pct span{font-size:12px;color:#ffffffa8}
+.mdx-cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}
+.mdx-cd span{display:flex;flex-direction:column;align-items:center;padding:10px 4px;border-radius:14px;background:#0008;border:1px solid #ffffff1a}
+.mdx-cd b{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:34px;line-height:1;color:#fff;font-variant-numeric:tabular-nums}.mdx-cd small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#e8cf96;margin-top:4px}
+.mdx-fn{display:block;margin-top:12px;font-size:12px;color:#ffffff80}
+.mdx-jump{position:sticky;top:var(--hdr,64px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mdx-jump .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.mdx-jump a{flex:none;padding:8px 16px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:600;color:inherit;text-decoration:none;background:var(--card)}
+.mdx-jump a:hover{border-color:var(--lux);color:var(--lux)}
+.mdx .eyebrow{color:var(--lux)}.mdx .head h2 em{color:var(--lux)}
+.mdx .sales{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.mdx .sale{border-radius:22px;border:1px solid var(--line);background:var(--card);box-shadow:0 20px 44px -34px #0007}
+.mdx .sale.mega{color:#f5efe6;background:radial-gradient(80% 80% at 100% 0%,#c9a45c38,transparent 60%),linear-gradient(160deg,#1b1620,#0e0b11);border-color:#e8cf9640}
+.mdx .sale.mega h3{color:#fff;font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:28px}.mdx .sale.mega p,.mdx .sale.mega .src{color:#ffffffad}
+.mdx .sale.mega .mi{background:linear-gradient(160deg,#f3e2b8,#c9a45c);color:#1b1408}
+.mdx .sale.mega .pr{color:#e8cf96}.mdx .sale.mega .cd{color:#fff}.mdx .sale.mega .cd b{color:#e8cf96;font-variant-numeric:tabular-nums}
+.mdx .bundles{gap:18px}.mdx .bundle{border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 44px -34px #0007;overflow:hidden}
+.mdx .bundle .bh{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,#16121a),#0e0b11);color:#f5efe6}.mdx .bundle .bh h3{color:#fff;font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:26px}.mdx .bundle .bh p{color:#ffffffad}
+.mdx .bundle .bsave{background:#e8cf96;color:#1b1408}
+.mdx .lensave .ls{border-radius:22px}.mdx .lensave .ls.hot{border-color:var(--lux);background:linear-gradient(160deg,#c9a45c1f,transparent 70%),var(--card)}.mdx .lensave .ls.hot span{color:var(--lux)}
+.mdx-al{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:clamp(22px,3vw,36px);border-radius:26px;border:1px solid #c9a45c55;background:linear-gradient(120deg,#c9a45c1c,transparent 60%),var(--card)}
+.mdx-al h2 em{color:var(--lux)}.mdx-al-b{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:980px){.mdx-hero{grid-template-columns:1fr}}
+@media (max-width:600px){.mdx-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.mdx-stats b{font-size:28px}.mdx-cd b{font-size:26px}.mdx-pct b{font-size:42px}.mdx .sales{grid-template-columns:1fr}}
+/* v35 Watch & Earn, premium */
+[data-page=earn]{--lux:#c9a45c;--lux2:#e8cf96}
+html[data-theme=light] [data-page=earn]{--lux:#9a7330;--lux2:#b8904a}
+.erx-ph{padding-bottom:0}
+.erx-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,3vw,44px);align-items:center;margin:10px 0 40px;padding:clamp(22px,3.4vw,44px);border-radius:30px;overflow:hidden;color:#f5efe6;
+  background:radial-gradient(60% 90% at 0% 0%,#c9a45c33,transparent 60%),radial-gradient(50% 70% at 100% 100%,#f59e0b1f,transparent 60%),linear-gradient(160deg,#17131b,#0c0a0f 70%);box-shadow:0 40px 90px -50px #000c,inset 0 0 0 1px #ffffff14}
+.erx-hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 72px);mask:linear-gradient(180deg,#000,transparent)}
+.erx-hero>*{position:relative}
+.erx-eye{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#e8cf96;margin:0 0 14px}.erx-eye:before{content:"";width:28px;height:1px;background:#e8cf96}
+.erx-copy .ptitle{font-family:Instrument Serif,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;font-size:clamp(40px,5vw,64px);margin-bottom:10px;color:#fff;max-width:none}
+.erx-copy .ptitle em{font-style:italic;background:linear-gradient(100deg,#e8cf96,#c9a45c 60%,#f3e2b8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.erx-np{color:#e8cf96cc!important;font-size:17px;margin:0 0 14px}
+.erx-lead{color:#e9e2d8c7;font-size:16.5px;line-height:1.55;max-width:520px;margin:0 0 22px}
+.erx-cta{display:flex;flex-wrap:wrap;gap:10px}
+.erx-cta .btn:not(.ghost){background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700;box-shadow:inset 0 1px 0 #ffffff60,0 3px 0 #7a5a1e}
+.erx-cta .btn.ghost{color:#f5efe6;border-color:#ffffff40;background:#ffffff0a}
+.erx-trust{list-style:none;margin:22px 0 0;padding:20px 0 0;border-top:1px solid #ffffff1c;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 30px}
+.erx-trust li{display:flex;flex-direction:column}.erx-trust b{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:30px;line-height:1;color:#e8cf96}.erx-trust span{font-size:12.5px;color:#ffffff99;margin-top:4px}
+.erx-wal.wallet{background:linear-gradient(160deg,#ffffff14,#ffffff06);border:1px solid #e8cf9640;border-radius:24px;color:#f5efe6;box-shadow:0 30px 60px -30px #000,inset 0 1px 0 #ffffff1f;backdrop-filter:blur(10px)}
+.erx-wal.wallet small,.erx-wal .row,.erx-wal .dw-rs,.erx-wal .pilot{color:#ffffffa8}
+.erx-wal .bal{color:#fff;font-family:Instrument Serif,Georgia,serif;font-weight:400}.erx-wal .bal span{color:#e8cf96}
+.erx-wal .meter{background:#ffffff1a}.erx-wal .meter i{background:linear-gradient(90deg,#c9a45c,#e8cf96)}
+.erx-wal .pilot a{color:#e8cf96}
+.erx-wal .acts .btn:not(.ghost),html[data-vibe] .erx-wal .acts .btn:not(.ghost):not(.wa){background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;box-shadow:inset 0 1px 0 #ffffff60,0 3px 0 #7a5a1e}
+.erx-wal .acts .btn.ghost{color:#f5efe6;border-color:#ffffff40}
+.erx .head h2 em,.erx .head h2 em{color:var(--lux)}
+.erx .eyebrow{color:var(--lux)}
+.erx-today .head{align-items:flex-end}
+.erx-day{display:flex;align-items:center;gap:12px}.erx-day b{display:block;font-size:18px}.erx-day small{color:var(--slate);font-size:12.5px}
+.erx-ring{--p:0;width:54px;height:54px;border-radius:50%;background:conic-gradient(var(--lux) calc(var(--p)*1%),var(--line) 0);mask:radial-gradient(farthest-side,transparent 70%,#000 71%)}
+.erx-goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.erx-g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 14px;padding:20px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -32px #0006;transition:border-color .2s,transform .2s}
+.erx-g:hover{border-color:var(--lux);transform:translateY(-2px)}
+.erx-gi{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:20px;font-weight:700;color:#1b1408;background:linear-gradient(160deg,#f3e2b8,#c9a45c)}
+.erx-gb b{display:block;font-size:16px}.erx-gb small{display:block;color:var(--slate);font-size:13px;margin:2px 0 10px}
+.erx-bar{display:block;height:6px;border-radius:9px;background:var(--line);overflow:hidden}.erx-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#c9a45c,#e8cf96);transition:width .5s}
+.erx-ga{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.erx-ga em{font-style:normal;font-weight:700;color:var(--lux)}
+.erx-ga .btn:not(.ghost),html[data-vibe] .erx-ga .btn:not(.ghost):not(.wa){background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;box-shadow:inset 0 1px 0 #ffffff60,0 3px 0 #7a5a1e}
+.erx-ok{font-size:13px;font-weight:700;color:#16a34a}.erx-g.done{border-color:#16a34a66}.erx-g.done .erx-gi{background:linear-gradient(160deg,#bbf7d0,#16a34a);color:#052e16}
+.erx-wv .wvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.erx-wv .wv{border-radius:22px;overflow:hidden;background:#0f0c12;border:1px solid #ffffff14;color:#f5efe6;box-shadow:0 26px 50px -34px #000c;text-align:left}
+.erx-wv .wv:first-child{grid-column:span 2;grid-row:span 2}
+.erx-wv .wv .th{position:relative}.erx-wv .wv:first-child .th img{aspect-ratio:16/10}
+.erx-wv .wv .bd{padding:14px 16px 16px}.erx-wv .wv .bd b{color:#fff}.erx-wv .wv .bd small{color:#ffffff99}
+.erx-wv .wv:first-child .bd b{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:28px;line-height:1.1}
+.erx-wv .wv .cb{background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;font-weight:700}
+.erx-wv .wv.done .cb{background:#16a34a;color:#fff}
+.erx-wv .wv .pl i{background:#e8cf96e6;color:#1b1408}.erx-wv .wv .pl i path{fill:#1b1408}
+.erx-wv .wv .disc{color:#ffffff80}
+.erx-ways .waytbl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;border:0;background:none}
+.erx-ways .way{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 12px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);align-items:start}
+.erx-ways .way .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#c9a45c1f;color:var(--lux);font-size:18px}
+.erx-ways .way .amt{grid-column:1;font-family:Instrument Serif,Georgia,serif;font-size:26px;line-height:1;color:var(--lux)}
+.erx-ways .way .st{grid-column:2;justify-self:end;align-self:center}
+.erx-inv{border-radius:22px;border-color:#c9a45c55;background:linear-gradient(160deg,#c9a45c14,transparent 60%),var(--card)}
+.erx-dw .dw-box{border-radius:22px}
+.erx-rw .rwds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.erx-rw .rwd{position:relative;padding:22px;border-radius:22px;color:#f5efe6;background:radial-gradient(80% 80% at 100% 0%,#c9a45c33,transparent 60%),linear-gradient(160deg,#1b1620,#0e0b11);border:1px solid #e8cf9633;box-shadow:0 26px 50px -34px #000c}
+.erx-rw .rwd small{color:#e8cf96;letter-spacing:.12em;text-transform:uppercase;font-size:11.5px;font-weight:600}
+.erx-rw .rwd b{display:block;font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:38px;line-height:1.05;margin:8px 0 6px;color:#fff}
+.erx-rw .rwd span{color:#ffffffa8;font-size:13px}
+.erx-rp{display:block;height:5px;border-radius:9px;background:#ffffff1a;margin:16px 0 8px;overflow:hidden}.erx-rp i{display:block;height:100%;background:linear-gradient(90deg,#c9a45c,#e8cf96)}
+.erx-rh{font-style:normal;font-size:12.5px;color:#ffffffb3}.erx-rw .rwd.got{border-color:#e8cf96}.erx-rw .rwd.got .erx-rh{color:#e8cf96;font-weight:700}
+.erx-rules .xrules li::marker{color:var(--lux)}
+@media (max-width:980px){.erx-hero{grid-template-columns:1fr}.erx-goals{grid-template-columns:1fr}.erx-wv .wvg{grid-template-columns:repeat(2,minmax(0,1fr))}.erx-rw .rwds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.erx-wv .wvg{grid-template-columns:1fr}.erx-wv .wv:first-child{grid-column:auto;grid-row:auto}.erx-trust{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.erx-trust b{font-size:24px}.erx-rw .rwds{grid-template-columns:1fr}}
 /* v34 DLEP, premium */
 [data-page=courses]{--lux:#c9a45c;--lux2:#e8cf96}
 html[data-theme=light] [data-page=courses]{--lux:#9a7330;--lux2:#b8904a}
@@ -3237,22 +3348,35 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
     </form>
   </div></div>
 </section>
-<section class="page" data-page="deals">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>MEGA Deals</span></div>
-    <h1 class="ptitle"><i class="livedot"></i>MEGA Deals</h1><p class="lead">Our own mega deals and packs, plus official sales announced by the providers. Every price is in rupees, and we confirm it before you pay.</p></div></div>
-  <div class="band" style="padding-top:28px"><div class="wrap">
+<section class="page mdx" data-page="deals">
+  <div class="phead mdx-ph"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>MEGA Deals</span></div>
+    <div class="mdx-hero">
+      <div class="mdx-copy">
+        <p class="mdx-eye"><i class="livedot"></i>MEGA Deals</p>
+        <h1 class="ptitle">Big savings, <em>for a limited time.</em></h1>
+        <p class="mdx-lead">Our own mega deals and packs, plus official sales announced by the providers. Every price is in rupees, and we confirm it before you pay.</p>
+        <div class="mdx-cta"><a class="btn" href="#deals" data-tgo="dl-mega">See today's deals <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#deals" data-tgo="dl-packs">Packs</a></div>
+        <ul class="mdx-stats" id="mdxStats"></ul>
+      </div>
+      <div class="mdx-feat" id="mdxFeat" aria-live="off"></div>
+    </div>
+  </div></div>
+  <nav class="mdx-jump" aria-label="Deal sections"><div class="wrap"><a href="#deals" data-tgo="dl-mega">Mega deals</a><a href="#deals" data-tgo="dl-packs">Packs</a><a href="#deals" data-tgo="dl-len">Pay for longer</a><a href="#deals" data-tgo="dl-sales">Official sales</a></div></nav>
+  <div class="band" id="dl-mega"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Mega deals</p><h2>Limited time, <em>from us.</em></h2></div></div>
     <div class="sales" id="dealsMega"></div></div></div>
-  <div class="band alt"><div class="wrap">
+  <div class="band alt" id="dl-packs"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Packs</p><h2>Better together, <em>for less.</em></h2><p class="lead" style="margin:0">Popular plans in one order, at one lower price. Each one is set up on your own account.</p></div></div>
     <div class="bundles" id="dealsBundles"></div></div></div>
-  <div class="band"><div class="wrap">
+  <div class="band" id="dl-len"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Pay for longer</p><h2>Save on <em>3 and 12 months.</em></h2><p class="lead" style="margin:0">For monthly plans with a price on the site. The saving is already in the price when you choose the length.</p></div></div>
     <div class="lensave" id="dealsLen"></div></div></div>
-  <div class="band alt"><div class="wrap">
+  <div class="band alt" id="dl-sales"><div class="wrap">
     <div class="head"><div><p class="eyebrow"><i class="livedot"></i>Official sales</p><h2>Announced by <em>the providers.</em></h2><p class="lead" style="margin:0">When an official sale lowers a price, our price on the site drops with it automatically, and goes back when the sale ends. Each offer shows its source.</p></div></div>
     <div class="sales" id="dealsAll"></div>
     <p class="muted small" style="margin-top:22px;max-width:70ch">Provider offers can have their own rules, such as new members only or certain countries. We check that an offer works for your account before you pay. If it doesn't, we tell you the normal price and you decide.</p></div></div>
+  <div class="band mdx-alert"><div class="wrap"><div class="mdx-al"><div><p class="eyebrow">Never miss one</p><h2>Hear about the next deal <em>first.</em></h2><p class="lead" style="margin:0">Join the offers email at the bottom of this page, or follow us. About two emails a month.</p></div><div class="mdx-al-b"><a class="btn" href="#deals" data-tgo="subscribe">Get deal alerts</a><a class="btn ghost" href="#shop">Shop all products</a></div></div></div></div>
 </section>
 
 <section class="page" data-page="studio">
@@ -3847,40 +3971,47 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
   </div></div>
 </section>
 
-<section class="page" data-page="earn">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
-    <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Earn coins</span></div>
-      <p class="eyebrow">DN Coins · Pilot</p>
-      <h1 class="ptitle" style="max-width:14ch">Hernus, <em>coin kamaunus.</em></h1>
-      <p class="np" lang="ne" style="color:var(--slate);font-size:18px;margin:-2px 0 14px">हेर्नुस्, सिक्नुस्, कोइन कमाउनुस्</p>
-      <p class="lead">Collect DN Coins for the time you spend with us: watch our short videos to the end, check in each day and invite friends. Spend them as a discount on game top-ups and subscriptions at checkout.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#earn" data-tgo="wv-sec">Watch and earn <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#earn" data-tgo="coin-rules">How coins work</a></div>
-      <p class="xnote"><span><b>This is a pilot.</b> Coins are saved in your DN Wallet in this browser. Use them at checkout on games and subscriptions, up to 5% of the order. We confirm every coin discount on WhatsApp. Coins have no cash value.</span></p>
+<section class="page erx" data-page="earn">
+  <div class="phead erx-ph"><div class="wrap">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Watch &amp; Earn</span></div>
+    <div class="erx-hero">
+      <div class="erx-copy">
+        <p class="erx-eye">DN Coins · Pilot</p>
+        <h1 class="ptitle">Watch, learn, <em>earn DN Coins.</em></h1>
+        <p class="np erx-np" lang="ne">हेर्नुस्, सिक्नुस्, कोइन कमाउनुस्</p>
+        <p class="erx-lead">Watch our short videos to the end, check in each day and clear skill games. Spend your coins as a discount on game top-ups and subscriptions.</p>
+        <div class="erx-cta"><a class="btn" href="#earn" data-tgo="wv-sec">Watch and earn <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#earn" data-tgo="coin-rules">How coins work</a></div>
+        <ul class="erx-trust" id="erxTrust"></ul>
+      </div>
+      <div class="wallet erx-wal" id="cwal" aria-live="polite"></div>
     </div>
-    <div class="wallet" id="cwal" aria-live="polite"></div>
-  </div></div></div>
-  <div class="band" id="wv-sec"><div class="wrap">
+  </div></div>
+  <div class="band erx-today" id="erx-today"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Today</p><h2>Today's <em>coin goals.</em></h2><p class="lead" style="margin:0">New goals every day at midnight, Nepal time.</p></div><div class="erx-day" id="erxDay" aria-live="polite"></div></div>
+    <div class="erx-goals" id="erxGoals"></div>
+  </div></div>
+  <div class="band alt erx-wv" id="wv-sec"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Hernus · Watch</p><h2>Watch to the end, <em>earn coins.</em></h2><p class="lead" style="margin:0" id="wvLead"></p></div></div>
     <div class="wvg" id="wvg"></div>
   </div></div>
-  <div class="band alt"><div class="wrap">
+<div class="band erx-ways"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Ways to earn</p><h2>More ways to <em>collect coins.</em></h2><p class="lead" style="margin:0">Some work on this device today. The rest are added by us from real orders once member accounts launch.</p></div></div>
     <div class="waytbl" id="ways"></div>
-    <div class="formcard" style="margin-top:18px"><h3>Your invite link</h3><p class="muted small" style="margin:6px 0 0">Share it with friends. When a friend's first order is delivered, we note your code on that order. Invite coins are added when accounts launch.</p>
+    <div class="formcard erx-inv" style="margin-top:18px"><h3>Your invite link</h3><p class="muted small" style="margin:6px 0 0">Share it with friends. When a friend's first order is delivered, we note your code on that order. Invite coins are added when accounts launch.</p>
       <div class="refbox"><code id="refLink"></code><button class="btn sm" type="button" id="refCopy">Copy link</button><a class="btn wa sm" id="refWa" href="#" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#wa"/></svg>Share on WhatsApp</a></div></div>
   </div></div>
-  <div class="band" id="dn-wallet"><div class="wrap">
+  <div class="band alt erx-dw" id="dn-wallet"><div class="wrap">
     <div class="head"><div><p class="eyebrow">DN Wallet · Pilot</p><h2>Your coins, <em>stored for your next game or subscription.</em></h2><p class="lead" style="margin:0" id="dwLead"></p></div><a class="btn sm" href="#shop">Shop with coins</a></div>
     <div class="dw-panel">
       <div class="dw-box"><h3>Where coins work</h3><p class="muted small" style="margin:0">Tick "Use DN Coins" at checkout. The discount shows in your total and in the WhatsApp order, and we confirm it before you pay.</p><div class="dw-spend" id="dwSpend"></div></div>
       <div class="dw-box"><h3>Wallet history</h3><p class="muted small" style="margin:0">Coins earned and used on this device.</p><div id="dwHolds"></div><ul class="dw-log" id="dwLog"></ul></div>
     </div>
   </div></div>
-  <div class="band alt"><div class="wrap">
+  <div class="band erx-rw"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Coin values · Pilot rates</p><h2>What your coins <em>are worth.</em></h2><p class="lead" style="margin:0">Examples at today's pilot rate. We give 30 days' notice before any rate changes.</p></div></div>
     <div class="rwds" id="rwds"></div>
   </div></div>
-  <div class="band alt" id="coin-rules"><div class="wrap">
+  <div class="band alt erx-rules" id="coin-rules"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Fair play</p><h2>Simple rules, <em>no tricks.</em></h2></div></div>
     <ul class="xrules">
       <li>Coins are a loyalty reward. They have no cash value and can't be sold, swapped or withdrawn.</li>
@@ -5887,7 +6018,7 @@ function saleNoteHtml(p){if(!p||p.status==="check")return"";const out=[];
     if(parts.length)out.push(["deal","✓",ds.length?"Deals on this product":"Save when you pay for longer",esc(parts.join(" "))+" Already taken off the prices below.",""])}
   return out.length?`<div class="snotes">${out.map(([k,i,t,d,src])=>`<div class="snote ${k}"><span class="si" aria-hidden="true">${i}</span><div><b>${t}</b><p>${d}${src?" "+src:""}</p></div></div>`).join("")}</div>`:""}
 /* deals page and home */
-function dealCard(d){const en=Date.parse(d.ends);return `<article class="sale mega" style="--c:#d6ab57"><div class="top"><span class="mi" aria-hidden="true">${d.pct}%</span><div><span class="st mega">Mega deal</span><h3>${esc(d.title)}</h3></div></div><p>${esc(d.what)}</p><div class="pr">Extra ${d.pct}% off</div><span class="cd">Ends in ${dur(en-Date.now())}, on ${fmtD(en)}</span><span class="src">Our own offer. Prices never go below our minimum, so a few low-priced plans save a little less.</span><a class="btn sm" href="${esc(d.link||"#shop")}">${esc(d.cta||"Shop now")}</a></article>`}
+function dealCard(d){const en=Date.parse(d.ends);return `<article class="sale mega" style="--c:#d6ab57"><div class="top"><span class="mi" aria-hidden="true">${d.pct}%</span><div><span class="st mega">Mega deal</span><h3>${esc(d.title)}</h3></div></div><p>${esc(d.what)}</p><div class="pr">Extra ${d.pct}% off</div><span class="cd">Ends in <b data-cdt="${en}">${dur(en-Date.now())}</b>, on ${fmtD(en)}</span><span class="src">Our own offer. Prices never go below our minimum, so a few low-priced plans save a little less.</span><a class="btn sm" href="${esc(d.link||"#shop")}">${esc(d.cta||"Shop now")}</a></article>`}
 function bundleQ(b){const len=b.len||"1 month",rows=b.items.map(([id,k])=>{const p=PRODUCTS.find(x=>x.id===id),x=p&&p.plans&&p.plans[k];return{p,x,q:x?quote(x,len):null}});
   if(rows.some(r=>!r.q||r.q.kind!=="exact"||r.q.o==null))return null;
   const sum=rows.reduce((a,r)=>a+r.q.v,0),o=rows.reduce((a,r)=>a+r.q.o,0),v=Math.min(sum,Math.max(rnd(sum*(1-b.pct/100)),ceilR(o*(1+(PRICING.floorPct||0)/100))));
@@ -5904,7 +6035,21 @@ function renderDeals(){const n=Date.now(),md=DEALS.filter(saleLive);
   $("#dealsMega").innerHTML=md.length?md.map(dealCard).join(""):`<div class="empty"><h3>No mega deal right now</h3><p>Follow us to hear about the next one first.</p></div>`;
   const b=BUNDLES.map(bundleCard).filter(Boolean).join("");$("#dealsBundles").innerHTML=b;$("#homeBundles").innerHTML=b;$$("[data-dealsec]").forEach(e=>e.hidden=!b);
   $("#dealsLen").innerHTML=lenSaveHtml();
+  mdxHero(md);
   const y=md[0];$("#homeDealLead").textContent=y?`${y.title}: extra ${y.pct}% off${y.minMonths?` ${y.minMonths}-month plans`:""}, until ${fmtD(Date.parse(y.ends))}. Plus packs that cost less together.`:"Popular plans that cost less together, each on your own account."}
+/* v36 MEGA Deals hero: featured deal with a live countdown */
+function mdxHero(md){const F=$("#mdxFeat");if(!F)return;md=md||DEALS.filter(saleLive);const sl=SALES.filter(x=>saleState(x)).length,bn=BUNDLES.filter(bundleQ).length,top=md.slice().sort((x,y)=>Date.parse(x.ends)-Date.parse(y.ends))[0];
+  const st=$("#mdxStats");if(st)st.innerHTML=`<li><b>${md.length}</b><span>mega deals live</span></li><li><b>${bn}</b><span>packs for less</span></li><li><b>${sl}</b><span>official sales</span></li>`;
+  if(!top){F.innerHTML=`<div class="mdx-fc"><span class="mdx-tag">Next deal</span><h3>No mega deal right now</h3><p>Join the offers email to hear about the next one first.</p><a class="btn" href="#deals" data-tgo="subscribe">Get deal alerts</a></div>`;return}
+  const en=Date.parse(top.ends);
+  F.innerHTML=`<div class="mdx-fc"><span class="mdx-tag">Ends soonest</span><div class="mdx-pct"><b>${top.pct}%</b><span>extra off</span></div><h3>${esc(top.title)}</h3><p>${esc(top.what)}</p>
+    <div class="mdx-cd" data-cd="${en}" role="timer" aria-label="Time left">${["days","hours","min","sec"].map(u=>`<span><b data-u="${u}">00</b><small>${u}</small></span>`).join("")}</div>
+    <a class="btn" href="${esc(top.link||"#shop")}">${esc(top.cta||"Shop now")} <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><small class="mdx-fn">Ends ${fmtD(en)}. Our own offer, confirmed before you pay.</small></div>`;mdxTick()}
+function mdxTick(){const n=Date.now(),z=v=>String(v).padStart(2,"0");
+  $$("[data-cd]").forEach(el=>{const ms=Math.max(0,+el.dataset.cd-n),v={days:Math.floor(ms/864e5),hours:Math.floor(ms%864e5/36e5),min:Math.floor(ms%36e5/6e4),sec:Math.floor(ms%6e4/1e3)};
+    el.querySelectorAll("[data-u]").forEach(b=>b.textContent=z(v[b.dataset.u]))});
+  $$("[data-cdt]").forEach(el=>{const ms=+el.dataset.cdt-n;if(ms>0)el.textContent=dur(ms)})}
+setInterval(()=>{if(route.page==="deals"&&!document.hidden)mdxTick()},1000);
 /* announcement bar */
 let annI=0,annHold=false;
 const annSig=()=>SALES.filter(s=>saleState(s)).map(s=>s.title).concat(DEALS.filter(saleLive).map(d=>d.id)).join("|");
@@ -6492,7 +6637,7 @@ function renderWallet(){const el=$("#cwal");if(!el)return;const c=coins.get(),ci
     <div class="acts"><button class="btn sm" type="button" id="ckIn" ${ci?'aria-disabled="true"':""}>${ci?"Checked in today ✓":`Check in · +${COINS.checkin}`}</button><a class="btn ghost sm" href="#earn" data-tgo="dn-wallet">My wallet</a></div>
     <p class="pilot">Pilot · saved in this browser only · no cash value</p>`;
   const b=$("#ckIn");if(b&&!ci)b.addEventListener("click",()=>{if(store.get("checkin")===ymd())return;if(coins.add(COINS.checkin,"daily check-in",b))store.set("checkin",ymd());renderWallet()});
-  $$("[data-coinbal]").forEach(x=>x.textContent=c.bal.toLocaleString("en-IN"));renderDW()}
+  $$("[data-coinbal]").forEach(x=>x.textContent=c.bal.toLocaleString("en-IN"));renderDW();erxGoals()}
 function renderEarn(){const c=coins.get(),today=(c.w[ymd()]||{});
   $("#wvLead").textContent=`Each video pays ${COINS.watch} coins when it plays to the end, once a day. Skipping ahead doesn't count.`;
   $("#wvg").innerHTML=VIDEOS.map(wvCard).join("");
@@ -6500,7 +6645,16 @@ function renderEarn(){const c=coins.get(),today=(c.w[ymd()]||{});
   $("#rwds").innerHTML=COINS.rewards.map(([n,t,d])=>`<div class="rwd"><small>${n.toLocaleString("en-IN")} coins</small><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join("");
   const link=`https://digitalnepal.store/?ref=${myRef()}`;$("#refLink").textContent=link;
   $("#refWa").href=`https://wa.me/?text=${encodeURIComponent(`I buy digital subscriptions, courses and more from ${brand}, paid in rupees. Take a look: ${link}`)}`;
+  const T=$("#erxTrust");if(T)T.innerHTML=`<li><b>${COINS.wallet.perRs}</b><span>coins = Rs 1 off</span></li><li><b>${COINS.dailyCap}</b><span>coins a day at most</span></li><li><b>0</b><span>cash value, discount only</span></li>`;
   renderWallet()}
+/* v35 Watch & Earn: today's goals, built from what this browser already stores */
+function erxGoals(){const g=$("#erxGoals");if(!g)return;const c=coins.get(),ci=store.get("checkin")===ymd(),w=c.w[ymd()]||{},seen=VIDEOS.filter(v=>w[v.id]).length,tot=VIDEOS.length,cap=COINS.dailyCap,full=c.day.n>=cap;
+  const card=(k,ic,t,d,amt,pct,done,act)=>`<article class="erx-g${done?" done":""}" data-erxg="${k}"><span class="erx-gi" aria-hidden="true">${ic}</span><div class="erx-gb"><b>${t}</b><small>${d}</small><span class="erx-bar" aria-hidden="true"><i style="width:${pct}%"></i></span></div><div class="erx-ga"><em>${amt}</em>${act}</div></article>`;
+  g.innerHTML=card("ck","✓","Daily check-in","Tap once a day",`+${COINS.checkin}`,ci?100:0,ci,ci?`<span class="erx-ok">Done</span>`:`<button class="btn sm" type="button" data-erxck>Check in</button>`)+
+    card("wv","▶","Watch every video",`${seen} of ${tot} watched today`,`+${COINS.watch} each`,Math.round(seen/Math.max(1,tot)*100),seen>=tot,seen>=tot?`<span class="erx-ok">Done</span>`:`<a class="btn sm" href="#earn" data-tgo="wv-sec">Watch</a>`)+
+    card("sk","⌨","Clear a skill game","Python Quest and App Builder levels",`+5 each`,0,false,`<a class="btn ghost sm" href="#arena">Play</a>`);
+  const d=$("#erxDay");if(d)d.innerHTML=`<span class="erx-ring" style="--p:${Math.round(c.day.n/cap*100)}" aria-hidden="true"></span><span><b>${c.day.n} of ${cap}</b><small>${full?"Daily limit reached":"coins earned today"}</small></span>`}
+document.addEventListener("click",e=>{if(!e.target.closest("[data-erxck]"))return;const b=$("#ckIn");if(b)b.click();setTimeout(erxGoals,80)});
 function myRef(){let r=store.get("myRef");if(!r){r="DN"+Math.random().toString(36).slice(2,7).toUpperCase();store.set("myRef",r)}return r}
 /* ---- DN WALLET (pilot): coins stay in this browser and are spent as a discount on games and subscriptions.
    perRs: coins per rupee. step: coins are spent in blocks of this size. maxPct / maxRs: limit per order.
@@ -6543,7 +6697,7 @@ function renderDW(){const W=COINS.wallet,c=coins.get(),fm=n=>n.toLocaleString("e
   if($("#dwSpend"))$("#dwSpend").innerHTML=W.spend.map(([i,n,d,s,col])=>`<div style="--c:${col}"><i aria-hidden="true">${esc(i)}</i><span><b>${esc(n)}</b><small>${esc(d)}</small></span><span class="st${s==="live"?" live":""}">${s==="live"?"Works now":"Coming soon"}</span></div>`).join("");
   if($("#dwHolds"))$("#dwHolds").innerHTML=c.held.map(h=>`<div class="dw-hold"><span><b>${fm(h.n)} coins</b> on hold for order ${esc(h.ref)} (${rs(h.off)} off)</span><button type="button" data-dwrel="${esc(h.ref)}">Order didn't go ahead</button></div>`).join("");
   if($("#dwLog"))$("#dwLog").innerHTML=c.log.length?c.log.map(l=>`<li><span>${esc(l.why)}<br><small class="muted">${new Date(l.t).toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</small></span><b class="${l.n<0?"neg":""}">${l.n>0?"+":""}${fm(l.n)}</b></li>`).join(""):`<li><span>No coins yet. Watch a video or play a skill game to start.</span></li>`;
-  if($("#rwds"))$("#rwds").innerHTML=W.tiers.map(n=>{const off=dw.rs(n);return `<div class="rwd"><small>${fm(n)} coins</small><b>${rs(off)} off</b><span>a game or subscription order of ${rs(Math.max(W.minOrder,Math.ceil(off*100/W.maxPct)))} or more</span></div>`}).join("")}
+  if($("#rwds"))$("#rwds").innerHTML=W.tiers.map(n=>{const off=dw.rs(n);const pc=Math.min(100,Math.round(c.bal/n*100));return `<div class="rwd${pc>=100?" got":""}"><small>${fm(n)} coins</small><b>${rs(off)} off</b><span>a game or subscription order of ${rs(Math.max(W.minOrder,Math.ceil(off*100/W.maxPct)))} or more</span><i class="erx-rp" aria-hidden="true"><i style="width:${pc}%"></i></i><em class="erx-rh">${pc>=100?"You have enough":`You have ${fm(Math.min(c.bal,n))} of ${fm(n)}`}</em></div>`}).join("")}
 /* ---- DN MARKETPLACE (preview). MK holds SAMPLE stores and products: examples only, not real sellers.
    The same sample data drives the marketplace shelves and the Seller insights dashboard. ---- */
 const MK={cats:[["all","All"],["digital","Digital goods"],["fashion","Fashion"],["food","Food"],["electronics","Electronics"],["wellness","Wellness"],["books","Books and study"]],
@@ -7715,7 +7869,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=35";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=36";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7822,7 +7976,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["courses", "#dlxFeat", "New", "Distance Learning, Coursera-style", "The courses page opens with a dark, gold-accented header, a course search and three featured courses with photos. Below are five Explore by goal photo tiles (the fifth opens Skill Arena), then every course as a card with a topic photo, level, length and fee, with goal chips, search and sort. A new My learning panel, marked Preview, lets a student add the course they take, tick each week of the syllabus and see a progress bar. At 100% it shows a sample certificate marked Preview only. Certificates come from the brief, so please confirm you will issue them before this goes live. Ticks are saved only on that device. No ratings or student numbers are shown, because there are none yet."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["courses", "#dlxFeat", "New", "Distance Learning, Coursera-style", "The courses page opens with a dark, gold-accented header, a course search and three featured courses with photos. Below are five Explore by goal photo tiles (the fifth opens Skill Arena), then every course as a card with a topic photo, level, length and fee, with goal chips, search and sort. A new My learning panel, marked Preview, lets a student add the course they take, tick each week of the syllabus and see a progress bar. At 100% it shows a sample certificate marked Preview only. Certificates come from the brief, so please confirm you will issue them before this goes live. Ticks are saved only on that device. No ratings or student numbers are shown, because there are none yet."], ["earn", "#erxGoals", "New", "Watch & Earn, rewards-style", "The page opens with a dark, gold-accented header and the wallet beside it, with three facts: 20 coins = Rs 1 off, 60 coins a day at most, and no cash value. A new Today's coin goals row shows check-in, videos watched today and skill games, with a ring for coins earned today. The first video is shown large. Ways to earn are cards, and each coin value tier shows how close the visitor is. Coin rules and rates are unchanged and coins still have no cash value."], ["deals", "#mdxFeat", "New", "MEGA Deals, sale-event style", "A dark, gold and red header shows the deal that ends soonest with a live countdown in days, hours, minutes and seconds, plus counts of live deals, packs and official sales. A bar of section links stays at the top as you scroll. Deal cards count down too. A new box at the end sends visitors to the offers email. Deals, packs and prices are unchanged."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
