@@ -2306,6 +2306,23 @@ nav.main a{font-size:14px}
 .dnm .msg.bad{color:var(--red2,#e11d48)}
 .dnpv{position:fixed;left:0;right:0;bottom:0;z-index:80;background:#111;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:6px 12px}
 .dnpv b{color:var(--gold,#d6ab57)}
+
+/* preview guide (only on preview hosts) */
+.dnpv button{margin-left:10px;font:600 13px system-ui,sans-serif;background:var(--gold,#d6ab57);color:#111;border:0;border-radius:999px;padding:4px 12px;min-height:28px;cursor:pointer}
+.dng{position:fixed;top:0;right:0;bottom:0;width:min(380px,100%);z-index:90;background:var(--card,#16161a);color:var(--ink,#fff);border-left:1px solid var(--line,#333);box-shadow:-12px 0 40px #0006;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column}
+.dng.on{transform:none}
+.dng header{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line,#333)}
+.dng header b{font:600 18px Bricolage Grotesque,sans-serif}
+.dng header button{background:none;border:0;color:inherit;font-size:26px;min-width:44px;min-height:44px;cursor:pointer}
+.dng ol{list-style:none;margin:0;padding:8px 12px 80px;overflow:auto}
+.dng li button{display:flex;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line,#333);color:inherit;padding:12px 6px;cursor:pointer;font:inherit}
+.dng li button:hover{background:#ffffff0d}
+.dng .num,.dnbadge{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#e11d48;color:#fff;font:700 13px/26px system-ui,sans-serif;text-align:center}
+.dng small{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:6px;background:#2563eb;color:#fff;vertical-align:1px}
+.dng small.Changed{background:#7c3aed}.dng small.Waiting{background:#d6ab57;color:#111}
+.dng p{margin:4px 0 0;font-size:14px;color:var(--slate,#aaa);line-height:1.45}
+.dnhl{outline:3px solid #e11d48!important;outline-offset:4px;border-radius:8px}
+.dnbadge{position:absolute;z-index:95;pointer-events:none;box-shadow:0 2px 10px #0008}
 </style>
 </head>
 <body>
@@ -6833,6 +6850,24 @@ document.addEventListener("click",e=>{const a=e.target.closest("nav.main a,.draw
 document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&&i.value.trim())dnTrack("search",{where:i.id,q:i.value.trim().slice(0,40)})});
 {const _sh=dnShare;dnShare=function(t,x,u){dnTrack("share",{title:String(t||"").slice(0,40)});return _sh(t,x,u)}}
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
+
+/* ===== preview guide: numbered notes on what changed ===== */
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, Subscription Deals, Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a phone or a screen under 1560px wide, they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "One coin everywhere: brass colour, beaded ring, ridged edge, slow 3D spin. Inspired by the Nepali 2-rupee coin, drawn in Digital Nepal's own design."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
+  const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
+  const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
+  g.innerHTML=`<header><b>What's new · phase 1</b><button type="button" aria-label="Close">&times;</button></header><ol>${DN_NOTES.map(([p,s,st,t,d],i)=>`<li><button type="button" data-dnn="${i}"><span class="num">${i+1}</span><span><b>${esc(t)}</b><small class="${esc(st.split(" ")[0])}">${esc(st)}</small><p>${esc(d)}</p></span></button></li>`).join("")}</ol>`;
+  document.body.appendChild(g);
+  const clear=()=>{$$(".dnhl").forEach(x=>x.classList.remove("dnhl"));$$(".dnbadge").forEach(x=>x.remove())};
+  const mark=(el,n)=>{el.classList.add("dnhl");const r=el.getBoundingClientRect(),b=document.createElement("span");b.className="dnbadge";b.textContent=n;
+    b.style.left=Math.max(4,r.left+scrollX-12)+"px";b.style.top=Math.max(4,r.top+scrollY-12)+"px";document.body.appendChild(b)};
+  const show=i=>{const [p,s]=DN_NOTES[i];clear();if(innerWidth<760)g.classList.remove("on");
+    if(route.page!==p)location.hash="#"+p;setTimeout(()=>{if(!s)return;const sec=$(`.page[data-page="${p}"]`);let el=(sec&&sec.querySelector(s))||$(s);
+      if(el&&!el.getClientRects().length&&s==="nav.main")el=$("#menuBtn");if(!el)return;el.scrollIntoView({block:"center",behavior:"smooth"});setTimeout(()=>mark(el,i+1),450)},250)};
+  btn.addEventListener("click",()=>{g.classList.toggle("on")});
+  g.querySelector("header button").addEventListener("click",()=>{g.classList.remove("on");clear()});
+  g.addEventListener("click",e=>{const b=e.target.closest("[data-dnn]");if(b)show(+b.dataset.dnn)});
+  if(/[?&]notes=1/.test(location.search))g.classList.add("on")})()}
 renderStatic();renderFaq();renderCartBadge();renderAcctBtn();go();renderMember();dnTrack("page_view");dnm.load();
 
 
