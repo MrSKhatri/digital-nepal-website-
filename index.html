@@ -2460,6 +2460,25 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 
 /* v31 Studio: service marketplace */
+/* v38 Smaller pages, premium */
+.pmh{position:relative;isolation:isolate;overflow:hidden;width:calc(100% - 2*max(2.4vw,10px));max-width:1320px;margin:12px auto 10px!important;border-radius:30px;border:0!important;color:#f5efe6;
+  background:radial-gradient(60% 90% at 0% 0%,#c9a45c30,transparent 60%),radial-gradient(50% 70% at 100% 100%,#d0142f22,transparent 60%),linear-gradient(160deg,#17131b,#0c0a0f 70%)!important;box-shadow:0 40px 90px -50px #000c,inset 0 0 0 1px #ffffff14}
+.pmh:before,.pmh::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 72px)!important;mask:linear-gradient(180deg,#000,transparent);-webkit-mask:linear-gradient(180deg,#000,transparent)}
+.pmh>.phead{padding-inline:clamp(20px,4vw,56px)!important}
+.phead.pmh{padding:clamp(28px,4vw,52px) clamp(20px,4vw,56px)!important}
+.pmh .ptitle{font-family:Instrument Serif,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.04;font-size:clamp(40px,4.8vw,64px);color:#fff}
+.pmh .ptitle em{font-family:Instrument Serif,Georgia,serif;font-style:italic;font-weight:400;background:linear-gradient(100deg,#e8cf96 20%,#fff3d0 45%,#c9a45c 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pmh .eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#e8cf96!important}
+.pmh .eyebrow:before{content:"";width:28px;height:1px;background:#e8cf96;flex:none}
+.pmh .lead,.pmh .updated{color:#e9e2d8c7}
+.pmh .crumbs,.pmh .crumbs a{color:#ffffff8c}
+.pmh .crumbs>span:last-child{color:#e8cf96}
+.pmh .btn:not(.ghost):not(.wa),html[data-vibe] .pmh .btn:not(.ghost):not(.wa){background:linear-gradient(180deg,#e8cf96,#c9a45c);color:#1b1408;border:0;font-weight:700;box-shadow:inset 0 1px 0 #ffffff60,0 3px 0 #7a5a1e}
+.pmh .btn.ghost{color:#f5efe6;border-color:#ffffff40;background:#ffffff0a;box-shadow:none}
+.pmh .toc a{color:#f5efe6;border-color:#ffffff30;background:#ffffff0a}
+.pmh .hstats b{font-family:Instrument Serif,Georgia,serif;font-weight:400;font-size:28px;color:#e8cf96}
+.pmh .hstats small{color:#ffffff99}
+@media(max-width:600px){.pmh{border-radius:22px;width:calc(100% - 20px)}}
 /* v37 Home, premium */
 .hmx .heroband{padding-top:clamp(8px,1.4vw,20px)!important}
 .hmx .heroband .hero{position:relative;margin-block:12px 8px;padding:clamp(20px,3.2vw,44px);border-radius:30px;overflow:hidden;color:#f5efe6;
@@ -3278,7 +3297,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="videos">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Videos</span></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Videos</span></div>
     <h1 class="ptitle">Videos</h1><p class="lead">Fifteen seconds each. Tap one to watch with sound.</p></div></div>
   <div class="band"><div class="wrap"><div class="vgrid" id="vgrid"></div></div></div>
 </section>
@@ -3289,7 +3308,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </div></div>
 
 <section class="page" data-page="reviews">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Reviews</span></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Reviews</span></div>
     <h1 class="ptitle">Reviews</h1><p class="lead">Only real customers, word for word. We never write, buy or edit reviews.</p></div></div>
   <div class="band" style="padding-top:10px"><div class="wrap rvgrid">
     <div><div id="gbox"></div><div id="rvList" style="margin-top:18px"></div></div>
@@ -3309,7 +3328,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="how">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>How it works</span></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>How it works</span></div>
     <h1 class="ptitle">How ordering works</h1><p class="lead">No account to create. Everything happens on WhatsApp, with proof at each step.</p></div></div>
   <div class="band"><div class="wrap"><div data-motto></div>
     <div class="split" style="margin-top:64px">
@@ -3351,7 +3370,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="help">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Help</span></div><h1 class="ptitle">Help and refunds</h1></div></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Help</span></div><h1 class="ptitle">Help and refunds</h1></div></div>
   <div class="band" style="padding-top:28px"><div class="wrap two">
     <div><h2 style="font-size:28px">Questions</h2>
       <div class="fsearch" style="margin-top:14px"><svg width="20" height="20" aria-hidden="true"><use href="#srch"/></svg><input id="hq" type="search" placeholder="Search: Netflix, eSewa, refund, PUBG ID…" aria-label="Search questions"></div>
@@ -3370,7 +3389,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="contact">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Contact</span></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Contact</span></div>
     <h1 class="ptitle">Talk to us</h1><p class="lead">Open 24 hours. Fastest on WhatsApp.</p></div></div>
   <div class="band" style="padding-block:28px 0"><div class="wrap"><div class="cgrid" data-connect></div><h3 style="margin:34px 0 0;font-size:20px">Follow DIGITAL NEPAL</h3><div class="follow" data-follow></div></div></div>
   <div class="band" style="padding-top:28px"><div class="wrap two">
@@ -3556,7 +3575,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 <section class="page" data-page="hub"><div id="hub"></div></section>
 <section class="page" data-page="creators">
-  <div class="crhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap crgrid">
+  <div class="crhero pmh"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap crgrid">
     <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Video ads</span></div>
       <p class="eyebrow">DIGITAL NEPAL Creators</p>
       <h1 class="ptitle" style="max-width:14ch">Ready-to-post video ads. <em>You just press post.</em></h1>
@@ -3669,7 +3688,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="sell">
-  <div class="xhero mk-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero mk-hero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#market">Marketplace</a><span>/</span><span>Become a vendor</span></div>
     <p class="eyebrow">Sell with DIGITAL NEPAL</p>
     <h1 class="ptitle" style="max-width:17ch">You make it. <em>We bring buyers, payments and delivery.</em></h1>
@@ -3704,7 +3723,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="insights">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#market">Marketplace</a><span>/</span><span>Seller insights</span></div>
     <p class="eyebrow">Seller insights · DIGITAL NEPAL control room</p>
     <h1 class="ptitle" style="max-width:20ch">Every shop, every buyer, <em>one screen.</em></h1>
@@ -3738,7 +3757,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="global">
-  <div class="xhero mk-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero mk-hero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Global</span></div>
     <p class="eyebrow">DN Global · International vendors and collabs</p>
     <h1 class="ptitle" style="max-width:18ch">Bring your idea to Nepal. <em>We open the door.</em></h1>
@@ -3771,7 +3790,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="artists">
-  <div class="xhero" style="background:radial-gradient(70% 100% at 100% 0,#ec489926,transparent 60%)"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero pmh" style="background:radial-gradient(70% 100% at 100% 0,#ec489926,transparent 60%)"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Artists</span></div>
     <p class="eyebrow">DN Artists · Opening soon</p>
     <h1 class="ptitle" style="max-width:17ch">Your talent, <em>seen by Nepal.</em></h1>
@@ -3804,7 +3823,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="club">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Tech Club</span></div>
     <p class="eyebrow">DN Tech Club · For readers and builders</p>
     <h1 class="ptitle" style="max-width:18ch">Read it. Discuss it. <em>Build it.</em></h1>
@@ -3831,7 +3850,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="horoscope">
-  <div class="xhero" style="background:radial-gradient(70% 100% at 100% 0,#d6ab5730,transparent 60%)"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
+  <div class="xhero pmh" style="background:radial-gradient(70% 100% at 100% 0,#d6ab5730,transparent 60%)"><div class="phead" style="padding-bottom:clamp(24px,3vw,40px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>DN Horoscope</span></div>
     <p class="eyebrow">DN Horoscope · DN Patro</p>
     <h1 class="ptitle" style="max-width:18ch">Today's date, <em>today's rashifal.</em></h1>
@@ -3852,7 +3871,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="boost">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#sectors">Sectors</a><span>/</span><span>Business Boost</span></div>
     <p class="eyebrow">Business Boost · For owners who count</p>
     <h1 class="ptitle" style="max-width:16ch">Be found. Be trusted. <em>Grow by the numbers.</em></h1>
@@ -3891,7 +3910,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="sectors">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Sectors</span></div>
     <p class="eyebrow">DIGITAL NEPAL · Sector map</p>
     <h1 class="ptitle" style="max-width:15ch">Eight portals. <em>One bold brand.</em></h1>
@@ -3901,7 +3920,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="arena">
-  <div class="xhero ar-hero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero ar-hero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Skill Arena</span></div>
     <p class="eyebrow">Skill Arena · Play and learn</p>
     <h1 class="ptitle" style="max-width:18ch">Play the game. <em>Prove the skill.</em></h1>
@@ -3944,7 +3963,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="interview">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">
     <div class="crumbs"><a href="#home">Home</a><span>/</span><span>Interview room</span></div>
     <p class="eyebrow">Interview room · Beta</p>
     <h1 class="ptitle" style="max-width:18ch">Practise with Aasha, <em>our 3D interviewer.</em></h1>
@@ -4111,7 +4130,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="rider">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
     <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Rider app</span></div>
       <p class="eyebrow"><i class="livedot"></i>Coming soon · DIGITAL NEPAL Rider</p>
       <h1 class="ptitle" style="max-width:14ch">Your own rider app. <em>Ready to launch.</em></h1>
@@ -4164,7 +4183,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
   </div></div>
 </section>
 <section class="page" data-page="founder">
-  <div class="fhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap fg">
+  <div class="fhero pmh"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap fg">
     <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Founder</span></div>
       <p class="eyebrow" style="color:#d6ab57">Founder and CEO · DIGITAL NEPAL</p>
       <h1 class="ptitle" style="max-width:13ch"><span data-fname></span>. <em>Golf by day, code by night.</em></h1>
@@ -4254,7 +4273,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
 </section>
 
 <section class="page" data-page="security">
-  <div class="xhero"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
+  <div class="xhero pmh"><div class="phead" style="padding-bottom:clamp(36px,5vw,64px)"><div class="wrap xg">
     <div><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Security and privacy</span></div>
       <p class="eyebrow">Security and privacy</p>
       <h1 class="ptitle" style="max-width:14ch">Your data, <em>kept safe.</em></h1>
@@ -4294,7 +4313,7 @@ html[data-theme=light] [data-page=shop]{--lux:#9a7330;--lux2:#b8904a}
   </div></div>
 </section>
 <section class="page" data-page="terms">
-  <div class="phead"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscription terms</span></div>
+  <div class="phead pmh"><div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><span>Subscription terms</span></div>
     <h1 class="ptitle">Subscription terms</h1><p class="lead">The agreement between you and us when you order a subscription, top-up or other digital product. Plain words, no tricks.</p>
     <p class="updated">Last updated 10 December 2026</p>
     <nav class="toc" aria-label="Sections"><a href="#terms" data-tgo="t1">What we do</a><a href="#terms" data-tgo="t2">Your account</a><a href="#terms" data-tgo="t3">Prices and payment</a><a href="#terms" data-tgo="t4">Delivery</a><a href="#terms" data-tgo="t5">Renewal and cancelling</a><a href="#terms" data-tgo="t6">Refunds</a><a href="#terms" data-tgo="t7">What we won't do</a><a href="#terms" data-tgo="t8">Provider changes</a><a href="#terms" data-tgo="t9">Your information</a><a href="#terms" data-tgo="t10">Liability and law</a></nav></div></div>
@@ -6464,7 +6483,7 @@ function renderHub(id){const c=COURSES.find(x=>x.id===id);if(!c){location.replac
   document.title=`${c.n} course | ${brand}`;if(hubRendered===id)return;hubRendered=id;hubTab=0;hubV="ac";
   const P=PLANS[id]||[],X=EXAMS[id],tools=hubTools(id),el=$("#hub");el.style.setProperty("--c",c.c);
   const nav=[X&&["hb-format","Exam format"],P.length&&["hb-plan","Syllabus"],["hb-live","Live classes"],["hb-batch","Weekly batches"],["hb-pack","Packages"],tools&&["hb-tools","Practice tools"],["hb-join","Join"]].filter(Boolean);
-  el.innerHTML=`<div class="hubhero"><div class="phead" style="padding-bottom:clamp(30px,4vw,56px)"><div class="wrap hgrid">
+  el.innerHTML=`<div class="hubhero pmh"><div class="phead" style="padding-bottom:clamp(30px,4vw,56px)"><div class="wrap hgrid">
       <div><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#courses">Online courses</a><span>/</span><span>${esc(c.n)}</span></div>
         <p class="eyebrow">${esc({test:"English test",lang:"Language",career:"Career",biz:"Business and mind"}[c.g])} · DIGITAL NEPAL Courses</p>
         <h1 class="ptitle" style="max-width:15ch">${esc(c.n)}. <em>${esc(c.id==="ielts"?"Your band, step by step.":c.id==="pte"?"Every task, timed and practised.":"Live, with a real teacher.")}</em></h1>
@@ -7908,7 +7927,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=37";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=38";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -8015,7 +8034,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["courses", "#dlxFeat", "New", "Distance Learning, Coursera-style", "The courses page opens with a dark, gold-accented header, a course search and three featured courses with photos. Below are five Explore by goal photo tiles (the fifth opens Skill Arena), then every course as a card with a topic photo, level, length and fee, with goal chips, search and sort. A new My learning panel, marked Preview, lets a student add the course they take, tick each week of the syllabus and see a progress bar. At 100% it shows a sample certificate marked Preview only. Certificates come from the brief, so please confirm you will issue them before this goes live. Ticks are saved only on that device. No ratings or student numbers are shown, because there are none yet."], ["earn", "#erxGoals", "New", "Watch & Earn, rewards-style", "The page opens with a dark, gold-accented header and the wallet beside it, with three facts: 20 coins = Rs 1 off, 60 coins a day at most, and no cash value. A new Today's coin goals row shows check-in, videos watched today and skill games, with a ring for coins earned today. The first video is shown large. Ways to earn are cards, and each coin value tier shows how close the visitor is. Coin rules and rates are unchanged and coins still have no cash value."], ["deals", "#mdxFeat", "New", "MEGA Deals, sale-event style", "A dark, gold and red header shows the deal that ends soonest with a live countdown in days, hours, minutes and seconds, plus counts of live deals, packs and official sales. A bar of section links stays at the top as you scroll. Deal cards count down too. A new box at the end sends visitors to the offers email. Deals, packs and prices are unchanged."], ["home", ".hmx-eye", "New", "Home, premium", "The home header is now a dark, gold-accented panel like the other pages: a serif headline, gold buttons, glass search and page pills, and gold facts. The 3D service wheel sits inside it. The coin card below is dark and gold, and section headings use the same serif. The coin line now says coins work as a discount on games and subscriptions, which matches the Watch & Earn page. Products, prices and links are unchanged."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["shop", "#shxSpot", "New", "Subscriptions Shop, storefront-style", "The shop opens like a modern store: a headline with a search box and three promises, a rotating spotlight (AI tools, Entertainment, Gaming) with real photos and app icons, ten category photo tiles, and three shelves you can swipe: Top picks, Game top-ups, and For study and work. Products, shelves and categories are ordered by reported users worldwide, biggest first (YouTube, ChatGPT, Spotify, Netflix, Free Fire...), using approximate public figures; change the order in USER_RANK. The full product grid with search, tabs and filters is still below under All products. Every category now has its own photo, which also changes the category tiles on the home page. The page has a darker, gold-accented look with serif headings. About 60 apps that had only a letter now show their real brand image from their own website; if a site gives no clear image, the letter stays."], ["courses", "#dlxFeat", "New", "Distance Learning, Coursera-style", "The courses page opens with a dark, gold-accented header, a course search and three featured courses with photos. Below are five Explore by goal photo tiles (the fifth opens Skill Arena), then every course as a card with a topic photo, level, length and fee, with goal chips, search and sort. A new My learning panel, marked Preview, lets a student add the course they take, tick each week of the syllabus and see a progress bar. At 100% it shows a sample certificate marked Preview only. Certificates come from the brief, so please confirm you will issue them before this goes live. Ticks are saved only on that device. No ratings or student numbers are shown, because there are none yet."], ["earn", "#erxGoals", "New", "Watch & Earn, rewards-style", "The page opens with a dark, gold-accented header and the wallet beside it, with three facts: 20 coins = Rs 1 off, 60 coins a day at most, and no cash value. A new Today's coin goals row shows check-in, videos watched today and skill games, with a ring for coins earned today. The first video is shown large. Ways to earn are cards, and each coin value tier shows how close the visitor is. Coin rules and rates are unchanged and coins still have no cash value."], ["deals", "#mdxFeat", "New", "MEGA Deals, sale-event style", "A dark, gold and red header shows the deal that ends soonest with a live countdown in days, hours, minutes and seconds, plus counts of live deals, packs and official sales. A bar of section links stays at the top as you scroll. Deal cards count down too. A new box at the end sends visitors to the offers email. Deals, packs and prices are unchanged."], ["home", ".hmx-eye", "New", "Home, premium", "The home header is now a dark, gold-accented panel like the other pages: a serif headline, gold buttons, glass search and page pills, and gold facts. The 3D service wheel sits inside it. The coin card below is dark and gold, and section headings use the same serif. The coin line now says coins work as a discount on games and subscriptions, which matches the Watch & Earn page. Products, prices and links are unchanged."], ["arena", ".pmh", "New", "Smaller pages, premium", "Skill Arena, Founder, Video ads, Become a vendor, Seller insights, DN Global, Business Boost, Sectors, Rider, DN Artists, DN Tech Club, DN Horoscope, Interview room, Security, Help, Terms, Contact, How it works, Videos, Reviews and the IELTS and PTE course pages now open with the same dark, gold-accented header: a serif headline, gold buttons and gold breadcrumbs. The words, prices and links on these pages are unchanged."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
