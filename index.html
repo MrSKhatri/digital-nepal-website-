@@ -2423,7 +2423,8 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 .wkx-job h3 button{all:unset;cursor:pointer;color:var(--ink)}
 .wkx-job h3 button:hover,.wkx-job h3 button:focus-visible{color:#14a800;text-decoration:underline}
 .wkx-meta{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--soft);margin-bottom:8px}
-.wkx-meta .tag{margin:0}
+.wkx-meta .tag{margin:0;position:static;display:inline-flex;align-items:center;padding:3px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line2);font:700 12px Inter,sans-serif;color:var(--ink)}.wkx-meta .tag.live{background:#14a80018;border-color:#14a80055;color:#14a800}.wkx-meta .tag.soon{background:#d6ab5722;border-color:#d6ab5766;color:#8a6a1f}.wkx-meta .tag.smp{border-style:dashed}
+.band.wkx{padding-top:clamp(14px,2vw,22px)}
 .wkx-job p{margin:0 0 10px;color:var(--soft);font-size:14.5px;line-height:1.55}
 .wkx-sk{display:flex;gap:6px;flex-wrap:wrap}
 .wkx-sk button{border:0;border-radius:999px;background:var(--bg2);color:var(--ink);font:600 12.5px Inter,sans-serif;padding:5px 11px;cursor:pointer}
@@ -6416,7 +6417,7 @@ const WKX_SAMPLES=[
   {t:"Sample project: logo and social kit for a café",d:"A simple logo, colours and five post templates the owner can reuse in Canva.",cat:"Design",sk:["Canva","Brand kits","Logos"],role:"designer",c:"#a855f7"},
   {t:"Sample project: one-page website for a clinic",d:"A fast page with services, opening hours, a map and a WhatsApp booking button.",cat:"Tech",sk:["HTML and CSS","WordPress","Maps"],role:"developer",c:"#10b981"},
   {t:"Sample project: Nepali subtitles for a short course",d:"Turn the English captions of ten short lessons into clear Nepali subtitles.",cat:"Language",sk:["Nepali","English","Captions"],role:"tutor",c:"#3b82f6"}];
-const WKX_ST={open:["Hiring now","live"],pool:["Talent pool",""],soon:["Opening soon","soon"],sample:["Sample project",""]};
+const WKX_ST={open:["Hiring now","live"],pool:["Talent pool",""],soon:["Opening soon","soon"],sample:["Sample project","smp"]};
 const WKX_TR={hire:"We hire",freelance:"Freelance projects",tasks:"Paid tasks"};
 function wkxAll(){if(wkxAll.L)return wkxAll.L;
   const L=WORK.roles.map(r=>{const m=WKX_META[r.k]||["Other",[],"Part-time"];return{id:"r-"+r.k,tr:"hire",t:r.n,d:r.d,cat:m[0],sk:m[1],type:m[2],st:r.open?"open":"pool",role:r.k,c:r.c}});
