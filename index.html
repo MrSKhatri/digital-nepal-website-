@@ -2459,6 +2459,37 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
 @media(max-width:860px){.wkx-body{grid-template-columns:1fr}.wkx-pro{grid-template-columns:1fr}.wkx-dv{grid-template-columns:1fr}.wkx-dv .bd{border-right:0;border-bottom:1px solid var(--line)}.wkx-tabs{flex-wrap:nowrap;overflow-x:auto}.wkx-tabs button{white-space:nowrap}}
 
 /* v31 Studio: service marketplace */
+/* v32 consult booking */
+.cs-book{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 70px -40px #0008;align-self:center}
+.cs-bph{height:150px;background:linear-gradient(135deg,#0ea5e9,#0b1020);position:relative;overflow:hidden}.cs-bph .pimg,.cs-dph .pimg,.cs-sph .pimg,.cs-dhd .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cs-bbd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px}.cs-bbd h3{font-size:21px;margin:0}.cs-bbd p{margin:0;color:var(--soft);font-size:14.5px}
+.cs-free{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:99px;background:#16a34a1f;color:#16a34a}
+.cs-bl{color:var(--slate);font-size:12.5px;margin-top:4px}.cs-next{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:4px}
+.cs-nt,.cs-day{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 6px;border-radius:14px;border:1px solid var(--line2);background:transparent;color:var(--ink);cursor:pointer;font:inherit;font-size:12.5px}
+.cs-nt b,.cs-day b{font-size:13px}.cs-nt span:last-child{font-weight:700;color:var(--red,#d0142f)}.cs-nt:hover,.cs-day:hover,.cs-slot:hover{border-color:var(--red,#d0142f)}
+.cs-fine{font-size:12.5px;color:var(--slate);margin:0}
+.cs-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.cs-chip{padding:8px 14px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.cs-chip[aria-pressed=true]{background:var(--ink);color:var(--bg,#fff);border-color:var(--ink)}
+.cs-desks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cs-desk{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.cs-desk:hover{transform:translateY(-3px);box-shadow:0 24px 50px -30px #0007}
+.cs-dph{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--k),color-mix(in srgb,var(--k) 40%,#0b1020));overflow:hidden}
+.cs-dtag{position:absolute;left:12px;top:12px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:#fffffff0;color:#0b1020;padding:4px 9px;border-radius:99px}
+.cs-dbd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}.cs-dbd h3{font-size:19px;margin:0}.cs-dbd p{margin:0;color:var(--soft);font-size:14.5px}
+.cs-dtop{display:flex;flex-wrap:wrap;gap:6px}.cs-dtop span{font-size:12.5px;padding:4px 9px;border-radius:99px;background:color-mix(in srgb,var(--k) 13%,transparent);color:color-mix(in srgb,var(--k) 75%,var(--ink))}
+.cs-dmeta{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:4px;font-size:13px}.cs-dmeta li{display:flex;gap:8px}.cs-dmeta b{min-width:78px;color:var(--slate);font-weight:600}
+.cs-dact{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.cs-dfee{display:flex;flex-direction:column;font-size:12.5px;color:var(--slate)}.cs-dfee b{font-size:16px;color:#16a34a}
+.cs-svc .cs-sph{position:relative;margin:-24px -24px 10px;height:140px;border-radius:21px 21px 0 0;overflow:hidden;background:linear-gradient(135deg,var(--k),color-mix(in srgb,var(--k) 40%,#0b1020))}
+.cs-sact{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}.cs-sb{border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:99px;padding:7px 13px;font:inherit;font-size:13.5px;cursor:pointer}.cs-sb:hover{border-color:var(--k)}
+.cs-dlg{max-width:640px}.cs-dv{padding:22px 22px 24px;max-height:88vh;overflow:auto}.cs-dv h4{margin:18px 0 8px;font-size:15px}
+.cs-dhd{display:flex;gap:14px;align-items:center;padding-right:40px}.cs-dhd>.pimg{position:relative;inset:auto;width:92px;height:70px;border-radius:14px;flex:none}.cs-dhd small{color:var(--slate);font-size:12px}.cs-dhd h2{font-size:22px;margin:2px 0}.cs-dhd p{margin:0;font-size:13px;color:var(--soft)}
+.cs-types{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cs-type{position:relative;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1.5px solid var(--line2);border-radius:16px;cursor:pointer;font-size:13px}
+.cs-type input{position:absolute;opacity:0}.cs-type:has(input:checked){border-color:var(--red,#d0142f);background:color-mix(in srgb,var(--red,#d0142f) 6%,transparent)}.cs-type b{font-size:15px}.cs-type .cs-tp{font-weight:700;color:#16a34a}.cs-type small{color:var(--soft)}
+.cs-days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}.cs-day{min-width:72px}.cs-day[aria-pressed=true],.cs-slot[aria-pressed=true]{background:var(--ink);color:var(--bg,#fff);border-color:var(--ink)}
+.cs-slots{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.cs-slot{padding:9px 14px;border-radius:12px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.cs-sum{margin:14px 0 10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--ink) 5%,transparent);font-size:14px}
+@media (max-width:900px){.cs-desks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.cs-desks,.cs-types{grid-template-columns:1fr}.cs-next{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){.cs-desk:hover{transform:none}}
 /* v31 real product photos */
 .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .mkx-ph,.mkx-deal .ph,.mkx-qv .ph{position:relative;overflow:hidden}
@@ -3792,23 +3823,33 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
       <p class="eyebrow">DIGITAL NEPAL e-Consult</p>
       <h1 class="ptitle" style="max-width:15ch">You upload. We automate. <em>You pay for the service only.</em></h1>
       <p class="lead">Send us the work that eats your time: messy spreadsheets, paper records, invoices, reports, social pages. We turn it into a clean, automatic system for a small fixed fee, agreed before we start.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="#consult" data-tgo="cs-brief">Send your brief <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a><a class="btn ghost" href="#consult" data-tgo="cs-svc">See services</a></div>
+      <div class="cta" style="margin-top:22px"><button class="btn" type="button" data-csbook="">Book a free call <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button><a class="btn ghost" href="#consult" data-tgo="cs-desks">Find an expert desk</a><a class="btn ghost" href="#consult" data-tgo="cs-brief">Send your brief</a></div>
       <div class="hstats" style="margin-top:26px"><div><b>No retainer</b><small>Pay per service</small></div><div><b>Fixed quote</b><small>Before any work</small></div><div><b>Online</b><small>Anywhere in Nepal</small></div></div>
     </div>
-    <div class="liaison" aria-hidden="true">
-      <div class="lsc"><div class="lring r1"></div><div class="lring r2"></div><div class="lring r3"></div><div class="head3"><span class="eye e1"></span><span class="eye e2"></span><span class="mouth"></span></div></div>
-      <div class="lcap"><small>Coming next</small><b>Your AI 3D liaison</b><span>A 3D assistant that greets you, reads your brief and keeps you updated. Today, a real person on our team does this.</span></div>
-    </div>
+    <aside class="cs-book" aria-label="Book a free call">
+      <div class="cs-bph" id="csHeroPh"></div>
+      <div class="cs-bbd"><span class="cs-free">Free</span><h3>15-minute quote call</h3><p>Tell us the job on a call. We send a fixed quote after it.</p>
+        <small class="cs-bl">Earliest times you can request (Nepal time)</small><div class="cs-next" id="csNext"></div>
+        <button class="btn" type="button" data-csbook="" style="width:100%">Book a free call</button>
+        <p class="cs-fine">A request, not a confirmed booking. We confirm the time on WhatsApp.</p></div>
+    </aside>
   </div></div></div>
-  <div class="band"><div class="wrap">
+  <div class="band" id="cs-desks"><div class="wrap">
+    <div class="head"><div><p class="eyebrow">Expert desks</p><h2>Book the right desk <em>for your job.</em></h2><p class="lead" style="margin:0">Each desk is a part of the DIGITAL NEPAL team. Pick one, choose a time and tell us the job.</p></div>
+      <button class="btn ghost" type="button" data-agent-open><img src="logo-icon.png" alt="" width="20" height="20" style="border-radius:6px">Not sure? Ask DN Assistant, free</button></div>
+    <div class="cs-chips" id="csChips" role="group" aria-label="Filter by topic"></div>
+    <div class="cs-desks" id="csDesks"></div>
+    <p class="cs-fine" style="margin-top:14px">Photos are for illustration. No ratings are shown, because there are none yet.</p>
+  </div></div>
+  <div class="band alt"><div class="wrap">
     <div class="head"><div><p class="eyebrow">How it works</p><h2>Four steps, <em>one small fee.</em></h2></div></div>
     <ol class="xsteps"><li><b>Upload</b><span>Share your files by Drive link, WhatsApp or email, with a short note on what you need.</span></li><li><b>Fixed quote</b><span>We review it and send a fixed price and delivery date. Nothing to pay yet.</span></li><li><b>We automate</b><span>We clean, build and test the system, then show you the result.</span></li><li><b>Pay for the service</b><span>You pay only the agreed fee, by eSewa or Khalti. No subscription, no hidden costs.</span></li></ol>
   </div></div>
-  <div class="band alt" id="cs-svc"><div class="wrap">
+  <div class="band" id="cs-svc"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Services</p><h2>What we can <em>take off your plate.</em></h2><p class="lead" style="margin:0">Every service is quoted at a nominal fixed fee based on the size of the job.</p></div></div>
     <div class="xcards" id="csSvc"></div>
   </div></div>
-  <div class="band"><div class="wrap">
+  <div class="band alt"><div class="wrap">
     <div class="head"><div><p class="eyebrow">Roadmap</p><h2>From people today <em>to an AI liaison tomorrow.</em></h2></div></div>
     <div class="xcards">
       <div class="xcard" style="--k:#16a34a"><span class="tag live">Now</span><h3>Real consultants</h3><p>A person reads every brief, quotes and delivers. The Digital Nepal Agent answers quick questions any time.</p></div>
@@ -3816,7 +3857,7 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
       <div class="xcard" style="--k:#ec4899"><span class="tag soon">Planned</span><h3>AI 3D liaison</h3><p>A 3D assistant that talks you through your brief, explains the quote and gives live progress updates, with our team behind it.</p></div>
     </div>
   </div></div>
-  <div class="band alt" id="cs-brief"><div class="wrap two">
+  <div class="band" id="cs-brief"><div class="wrap two">
     <div><p class="eyebrow">Send your brief</p><h2>Tell us what <em>to automate.</em></h2><p class="lead">We reply on WhatsApp with a fixed quote, usually within one working day.</p>
       <p class="xnote"><span><b>Keep files private.</b> Share a Google Drive link set to "anyone with the link can view", or send files to us on WhatsApp. Please don't upload passwords or bank PINs. We delete your files within 30 days of delivery unless you ask us to keep them. <a href="#security">Our privacy promise</a>.</span></p></div>
     <form class="formcard xform" id="csForm" novalidate>
@@ -3830,6 +3871,7 @@ nav.main a,.drawer nav a:not(.btn),footer a{min-height:var(--tap);display:inline
       <p class="xmsg" id="csMsg" role="status" aria-live="polite"></p>
     </form>
   </div></div>
+  <dialog class="mkx-dlg cs-dlg" id="csDlg" aria-label="Book a call"></dialog>
 </section>
 
 <section class="page" data-page="security">
@@ -3966,6 +4008,10 @@ const SITE={
 };
 /* Unsplash photos, hotlinked as Unsplash asks and credited in the footer */
 const PHOTO={
+  csxls:{id:"photo-1783115259399-3a5a3e0e4592",by:"Gorilla ROI Data Connector",u:"gorillaroi"},
+  cspaper:{id:"photo-1583521214690-73421a1829a9",by:"Wesley Tingey",u:"wesleyphotography"},
+  csinv:{id:"photo-1554224154-26032ffc0d07",by:"Kelly Sikkema",u:"kellysikkema"},
+  cscal:{id:"photo-1683921055230-c3ba01e70131",by:"Fiona Murray-deGraaff",u:"fionamurrayphoto"},
   gaming:{id:"photo-1639656333010-b6a054423b63",by:"Pandhuya Niking",u:"dispandu"},
   phone:{id:"photo-1564049489314-60d154ff107d",by:"I'M ZION",u:"ziontech"},
   steam:{id:"photo-1696710257827-75e2e5954059",by:"sdl sanjaya",u:"sdlsanjaya"},
@@ -6100,14 +6146,15 @@ const WORK={roles:[
     ["Refer a business","Introduce a business that needs a website. A referral fee is agreed in writing first.","#a855f7"],["Survey and feedback calls","Join short paid calls to help us design new services.","#3b82f6"]]};
 /* e-Consultancy services. fee: null shows "Fixed quote". Put a number (rupees) to show "From Rs ...". */
 const CONSULT=[
-  {n:"Spreadsheet clean-up and automation",d:"Messy Excel or Google Sheets turned into clean, formula-driven sheets that update themselves.",fee:null,c:"#16a34a"},
-  {n:"Paper records to digital",d:"Registers, forms and receipts typed or scanned into searchable Sheets and PDFs.",fee:null,c:"#0ea5e9"},
-  {n:"Invoices and receipts",d:"Branded invoice templates that fill, number and email themselves.",fee:null,c:"#d6ab57"},
-  {n:"Reports and dashboards",d:"Your sales, stock or student data as a one-screen dashboard.",fee:null,c:"#a855f7"},
-  {n:"Social and WhatsApp Business setup",d:"Pages, profiles, catalogues, quick replies and a posting plan, set up for you.",fee:null,c:"#ec4899"},
-  {n:"Workflow automation",d:"Forms, orders and bookings that flow into a Sheet and alert you automatically.",fee:null,c:"#d0142f"},
-  {n:"Documents and CVs",d:"Professional CVs, cover letters, proposals and company profiles, formatted and print-ready.",fee:null,c:"#3b82f6"},
-  {n:"Something else",d:"Tell us the task. If we can automate it, we'll quote it.",fee:null,c:"#64748b"}];
+  {n:"Spreadsheet clean-up and automation",d:"Messy Excel or Google Sheets turned into clean, formula-driven sheets that update themselves.",fee:null,c:"#16a34a",ph:"csxls",desk:"data"},
+  {n:"Paper records to digital",d:"Registers, forms and receipts typed or scanned into searchable Sheets and PDFs.",fee:null,c:"#0ea5e9",ph:"cspaper",desk:"docs"},
+  {n:"Invoices and receipts",d:"Branded invoice templates that fill, number and email themselves.",fee:null,c:"#d6ab57",ph:"csinv",desk:"biz"},
+  {n:"Reports and dashboards",d:"Your sales, stock or student data as a one-screen dashboard.",fee:null,c:"#a855f7",ph:"stdash",desk:"data"},
+  {n:"Social and WhatsApp Business setup",d:"Pages, profiles, catalogues, quick replies and a posting plan, set up for you.",fee:null,c:"#ec4899",ph:"pxsocial",desk:"biz"},
+  {n:"Workflow automation",d:"Forms, orders and bookings that flow into a Sheet and alert you automatically.",fee:null,c:"#d0142f",ph:"storders",desk:"auto"},
+  {n:"Documents and CVs",d:"Professional CVs, cover letters, proposals and company profiles, formatted and print-ready.",fee:null,c:"#3b82f6",ph:"pxresume",desk:"docs"},
+  {n:"AI assistants and agents",d:"A helper that answers common questions, sorts messages and drafts replies, built on tools you already use.",fee:null,c:"#d0142f",ph:"ai",desk:"ai"},
+  {n:"Something else",d:"Tell us the task. If we can automate it, we'll quote it.",fee:null,c:"#64748b",ph:"cscal",desk:""}];
 
 /* eco tile spotlight */
 document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest(".ecot");if(!t)return;const r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px")},{passive:true});
@@ -6724,8 +6771,79 @@ document.addEventListener("click",e=>{const a=e.target.closest("[data-wkrole]");
   m.textContent="You're nearly on the list. WhatsApp has opened: press send to confirm.";m.className="xmsg ok";f.reset()})})();
 
 /* ---- CONSULT ---- */
-function renderConsult(){$("#csSvc").innerHTML=CONSULT.map(s=>`<div class="xcard" style="--k:${s.c}"><span class="tag">${s.fee?"From "+rs(s.fee):"Fixed quote"}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p><a class="link" href="#consult" data-tgo="cs-brief" data-cssvc="${esc(s.n)}" style="margin-top:auto">Get a quote <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a></div>`).join("");
-  const s=$("#csSvcSel");if(!s.options.length)s.innerHTML=CONSULT.map(x=>`<option>${esc(x.n)}</option>`).join("")}
+/* v32: expert desks are team roles, not named people. Times are requests in Nepal time; Saturday closed. */
+const CS_DESK=[
+  {k:"auto",n:"Automation desk",d:"Repeat work turned into flows that run by themselves: forms, orders, reminders and sheets that update each other.",top:["Workflow automation","Google Sheets","Forms and alerts"],tags:["Automation","Spreadsheets"],ph:"csxls",c:"#16a34a",svc:"Workflow automation"},
+  {k:"data",n:"Data and dashboards desk",d:"Your sales, stock or student numbers cleaned into one sheet and a dashboard you can read in a minute.",top:["Reports","Dashboards","Spreadsheet clean-up"],tags:["Reports","Spreadsheets"],ph:"stdash",c:"#a855f7",svc:"Reports and dashboards"},
+  {k:"ai",n:"AI agents desk",d:"Agentic helpers that answer common questions, sort messages and draft replies, set up and tested with you.",top:["AI assistants","Auto-replies","Message sorting"],tags:["AI","Automation"],ph:"ai",c:"#d0142f",svc:"AI assistants and agents"},
+  {k:"biz",n:"Business setup desk",d:"Social pages, WhatsApp Business, invoices and receipts set up properly, so customers can find and pay you.",top:["Social pages","WhatsApp Business","Invoices"],tags:["Social"],ph:"pxsocial",c:"#ec4899",svc:"Social and WhatsApp Business setup"},
+  {k:"docs",n:"Documents desk",d:"Paper registers and forms typed or scanned into searchable files, plus CVs, proposals and company profiles.",top:["Paper to digital","CVs","Company profiles"],tags:["Documents"],ph:"cspaper",c:"#0ea5e9",svc:"Paper records to digital"}];
+const CS_TOPS=["All","Automation","AI","Spreadsheets","Reports","Social","Documents"];
+const CS_TYPES={quote:["Free quote call","15 minutes","Free","Tell us the job. We send a fixed quote after the call."],work:["Working session","60 minutes","Fixed quote","We work on your files with you. The price is agreed in writing before the call."]};
+const CS_SLOTS=["10:00","11:00","13:00","14:00","15:00","16:00"],CS_FRI=["10:00","11:00","13:00"],CS_DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],CS_MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const cs={top:"All",desk:"",day:0,slot:"",type:"quote"};
+const csT=t=>{const h=+t.slice(0,2);return (h%12||12)+" "+(h<12?"AM":"PM")};
+function csDays(){const now=new Date(Date.now()+345*6e4),out=[];
+  for(let i=0;out.length<7&&i<10;i++){const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+i)),w=d.getUTCDay();if(w===6)continue;
+    let sl=w===5?CS_FRI:CS_SLOTS;if(i===0)sl=sl.filter(t=>+t.slice(0,2)>now.getUTCHours()+1);if(!sl.length)continue;
+    out.push({iso:d.toISOString().slice(0,10),w:i===0?"Today":i===1?"Tomorrow":CS_DN[w],dm:d.getUTCDate()+" "+CS_MN[d.getUTCMonth()],slots:sl})}return out}
+function renderConsult(){
+  $("#csSvc").innerHTML=CONSULT.map(s=>`<div class="xcard cs-svc" style="--k:${s.c}"><div class="cs-sph">${pimg(s.ph,520,s.n)}</div><span class="tag">${s.fee?"From "+rs(s.fee):"Fixed quote"}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p><div class="cs-sact"><a class="link" href="#consult" data-tgo="cs-brief" data-cssvc="${esc(s.n)}">Get a quote <svg width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a><button class="cs-sb" type="button" data-csbook="${s.desk||""}">Book a call</button></div></div>`).join("");
+  const sel=$("#csSvcSel");if(sel&&sel.options.length!==CONSULT.length)sel.innerHTML=CONSULT.map(x=>`<option>${esc(x.n)}</option>`).join("");
+  const hp=$("#csHeroPh");if(hp&&!hp.firstChild)hp.innerHTML=pimg("cscal",700,"A laptop, notebook and calendar on a desk");
+  const days=csDays(),nx=[];days.forEach((d,i)=>d.slots.forEach(t=>nx.push([i,t,d])));
+  $("#csNext").innerHTML=nx.slice(0,3).map(([i,t,d])=>`<button type="button" class="cs-nt" data-csbook="" data-csat="${i}|${t}"><b>${esc(d.w)}</b><span>${esc(d.dm)}</span><span>${csT(t)}</span></button>`).join("");
+  $("#csChips").innerHTML=CS_TOPS.map(t=>`<button type="button" class="cs-chip" data-cstop="${t}" aria-pressed="${cs.top===t}">${t}</button>`).join("");
+  const ds=CS_DESK.filter(d=>cs.top==="All"||d.tags.includes(cs.top));
+  $("#csDesks").innerHTML=ds.map(d=>`<article class="cs-desk" style="--k:${d.c}"><div class="cs-dph">${pimg(d.ph,640,"")}<span class="cs-dtag">DIGITAL NEPAL team</span></div>
+    <div class="cs-dbd"><h3>${esc(d.n)}</h3><p>${esc(d.d)}</p><div class="cs-dtop">${d.top.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
+    <ul class="cs-dmeta"><li><b>Languages</b><span>Nepali, English</span></li><li><b>Hours</b><span>Sunday to Friday, 10 AM to 5 PM</span></li><li><b>Reply</b><span>Within 1 working day</span></li></ul>
+    <div class="cs-dact"><span class="cs-dfee"><b>Free</b><span>15-minute quote call</span></span><button class="btn" type="button" data-csbook="${d.k}">Book</button></div></div></article>`).join("")}
+function csDaysHtml(days){return days.map((d,i)=>`<button type="button" class="cs-day" data-csday="${i}" aria-pressed="${cs.day===i}"><b>${esc(d.w)}</b><span>${esc(d.dm)}</span></button>`).join("")}
+function csSlotsHtml(days){const d=days[cs.day]||days[0];return d?d.slots.map(t=>`<button type="button" class="cs-slot" data-csslot="${t}" aria-pressed="${cs.slot===t}">${csT(t)}</button>`).join(""):""}
+function csSum(){const days=csDays(),d=days[cs.day],ty=CS_TYPES[cs.type],el=$("#csSum");if(!el)return;
+  el.innerHTML=cs.slot&&d?`<b>${esc(ty[0])}</b> <span>${esc(d.w)}</span> <span>${esc(d.dm)}</span> <span>${csT(cs.slot)}</span>`:`<span>Pick a day and a time above.</span>`}
+function csPaint(){const days=csDays();$("#csDays").innerHTML=csDaysHtml(days);$("#csSlots").innerHTML=csSlotsHtml(days);csSum()}
+function csOpen(key,at){const d=$("#csDlg");if(!d)return;const dk=CS_DESK.find(x=>x.k===key);cs.desk=dk?dk.k:"";cs.day=0;cs.slot="";cs.type="quote";
+  if(at){const[i,t]=at.split("|");cs.day=+i||0;cs.slot=t||""}
+  d.innerHTML=`<button type="button" class="mkx-x" data-csclose aria-label="Close">✕</button><div class="cs-dv">
+    <div class="cs-dhd">${pimg(dk?dk.ph:"cscal",360,"")}<div><small>DIGITAL NEPAL e-Consult</small><h2>${dk?esc(dk.n):"Book a free call"}</h2><p>Times are Nepal time. We are closed on Saturday.</p></div></div>
+    <form id="csBkForm" novalidate>
+    <h4>1. Choose a session</h4>
+    <div class="cs-types">${Object.entries(CS_TYPES).map(([k,t])=>`<label class="cs-type"><input type="radio" name="cstype" value="${k}"${k===cs.type?" checked":""}><b>${t[0]}</b><span>${t[1]}</span><span class="cs-tp">${t[2]}</span><small>${t[3]}</small></label>`).join("")}</div>
+    <div class="field" style="margin-top:12px"><select id="csBkDesk"><option value="">Not sure yet</option>${CS_DESK.map(x=>`<option value="${x.k}"${x.k===cs.desk?" selected":""}>${esc(x.n)}</option>`).join("")}</select><label for="csBkDesk" class="up">Desk</label></div>
+    <h4>2. Pick a day and time</h4>
+    <div class="cs-days" id="csDays"></div><div class="cs-slots" id="csSlots"></div>
+    <h4>3. Your details</h4>
+    <div class="xrow"><div class="field"><input id="csBkName" placeholder=" " maxlength="60" autocomplete="name" required><label for="csBkName">Your name</label></div><div class="field"><input id="csBkPhone" type="tel" inputmode="tel" placeholder=" " maxlength="16" autocomplete="tel" required><label for="csBkPhone">WhatsApp number</label></div></div>
+    <div class="field"><select id="csBkHow"><option>WhatsApp call</option><option>Google Meet video call</option><option>Phone call</option></select><label for="csBkHow" class="up">How should we call?</label></div>
+    <div class="field"><textarea id="csBkNote" placeholder=" " maxlength="500" style="min-height:84px" required></textarea><label for="csBkNote">What is the call about?</label></div>
+    <div class="field"><input id="csBkLink" type="url" placeholder=" " maxlength="300"><label for="csBkLink">Google Drive or file link (optional)</label></div>
+    <input id="csBkHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <p class="cs-sum" id="csSum"></p>
+    <button class="btn" type="submit" style="width:100%">Request this time <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button>
+    <p class="xmsg" id="csBkMsg" role="status" aria-live="polite"></p>
+    <p class="cs-fine">This is a request. We confirm the time on WhatsApp, usually within one working day. A quote call costs nothing.</p>
+    </form></div>`;
+  csPaint();if(!d.open){try{d.showModal()}catch(e){d.setAttribute("open","")}}
+  try{dnTrack("consult_book_open",{desk:cs.desk||"any"})}catch(e){}}
+function csClose(){const d=$("#csDlg");if(d&&d.open){try{d.close()}catch(e){d.removeAttribute("open")}}}
+document.addEventListener("click",e=>{const t=e.target;
+  const b=t.closest("[data-csbook]");if(b){e.preventDefault();csOpen(b.dataset.csbook,b.dataset.csat);return}
+  const tp=t.closest("[data-cstop]");if(tp){cs.top=tp.dataset.cstop;renderConsult();return}
+  const dy=t.closest("[data-csday]");if(dy){cs.day=+dy.dataset.csday;cs.slot="";csPaint();return}
+  const sl=t.closest("[data-csslot]");if(sl){cs.slot=sl.dataset.csslot;csPaint();return}
+  if(t.closest("[data-csclose]")||t.id==="csDlg")csClose()});
+document.addEventListener("change",e=>{if(e.target.name==="cstype"){cs.type=e.target.value;csSum()}if(e.target.id==="csBkDesk")cs.desk=e.target.value});
+document.addEventListener("submit",e=>{if(e.target.id!=="csBkForm")return;e.preventDefault();const m=$("#csBkMsg");if($("#csBkHp").value)return;
+  const days=csDays(),d=days[cs.day];
+  if(!cs.slot||!d){m.textContent="Please pick a day and a time.";m.className="xmsg bad";return}
+  if(!formCheck([["#csBkName",need,"Please type your name."],["#csBkPhone",phoneOk,"Please type a valid WhatsApp number."],["#csBkNote",v=>v.length>=10,"Please say in a sentence what the call is about."]],m))return;
+  const l=$("#csBkLink").value.trim();if(l&&!/^https:\/\//i.test(l)){$("#csBkLink").setAttribute("aria-invalid","true");m.textContent="File links should start with https://";m.className="xmsg bad";return}
+  const dk=CS_DESK.find(x=>x.k===cs.desk),ty=CS_TYPES[cs.type];
+  const data={desk:dk?dk.n:"Not sure yet",session:ty[0],date:d.iso,time:cs.slot,how:$("#csBkHow").value,name:$("#csBkName").value.trim(),phone:$("#csBkPhone").value.trim(),note:$("#csBkNote").value.trim(),link:l};
+  sendLead("consult_booking",data,`Hello ${brand}, I'd like to book a ${ty[0].toLowerCase()} (${ty[1]}) with e-Consult.\nDesk: ${data.desk}\nTime I'd like: ${d.w==="Today"||d.w==="Tomorrow"?d.w+", ":""}${d.dm}, ${csT(cs.slot)} Nepal time\nCall by: ${data.how}\nAbout: ${data.note}${l?`\nFiles: ${l}`:""}\nName: ${data.name}`);
+  m.textContent="Request ready. WhatsApp has opened: press send and we'll confirm your time.";m.className="xmsg ok"});
 document.addEventListener("click",e=>{const a=e.target.closest("[data-cssvc]");if(a){const s=$("#csSvcSel");if(s)s.value=a.dataset.cssvc}});
 (function(){const f=$("#csForm");if(!f)return;f.addEventListener("submit",e=>{e.preventDefault();const m=$("#csMsg");if($("#csHp").value)return;
   if(!formCheck([["#csNote",v=>v.length>=10,"Please describe the job in a sentence or two."],["#csName",need,"Please type your name."],["#csPhone",phoneOk,"Please type a valid WhatsApp number."]],m))return;
@@ -7215,6 +7333,8 @@ function i18nBuild(){const D=i18n.D,T=new Map();Object.keys(D).forEach(k=>{if(/\
   if(ks.length!==vs.length||ks.some((s,i)=>i18nSlot(s)!==i18nSlot(vs[i])))return;const pat=k.replace(I18N_KS,"\u0001");if(T.has(pat))return;
   const parts=[],dev=[];let last=0;v.replace(I18N_VS,(m,off)=>{parts.push(v.slice(last,off));dev.push(/[०-९]/.test(m));last=off+m.length;return m});parts.push(v.slice(last));T.set(pat,{parts,dev})});i18n.T=T}
 const I18N_RX=[
+  [/^(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)$/,(m,d,mo)=>d+" "+({Jan:"जनवरी",Feb:"फेब्रुअरी",Mar:"मार्च",Apr:"अप्रिल",May:"मे",Jun:"जुन",Jul:"जुलाई",Aug:"अगस्ट",Sep:"सेप्टेम्बर",Oct:"अक्टोबर",Nov:"नोभेम्बर",Dec:"डिसेम्बर"})[mo]],
+  [/^(\d{1,2}) (AM|PM)$/,(m,h,p)=>(p==="AM"?"बिहान ":+h===12||+h<4?"दिउँसो ":"बेलुका ")+h+" बजे"],
   [/^From Rs ([\d,]+)\/mo$/,"Rs $1/महिनादेखि"],[/^From Rs ([\d,]+)\/yr$/,"Rs $1/वर्षदेखि"],[/^From Rs ([\d,]+)$/,"Rs $1 देखि"],
   [/^Rs ([\d,]+)\/mo$/,"Rs $1/महिना"],[/^Rs ([\d,]+)\/yr$/,"Rs $1/वर्ष"],[/^Official Rs ([\d,]+)\/mo$/,"आधिकारिक Rs $1/महिना"],[/^Official Rs ([\d,]+)\/yr$/,"आधिकारिक Rs $1/वर्ष"],[/^Official Rs ([\d,]+)$/,"आधिकारिक Rs $1"],
   [/^Save (\d+)%$/,"$1% बचत"],[/^(\d+) of (\d+) services$/,"$2 मध्ये $1 सेवा"],[/^(\d+) services?$/,"$1 सेवा"],[/^Show (-?\d+) more$/,"थप $1 देखाउनुस्"],
@@ -7281,7 +7401,7 @@ function i18nWalk(root,ne){if(!root)return;if(root.nodeType===3){i18nNode(root,n
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))i18nNode(n,ne);
   i18nEl(root,ne);root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e=>i18nEl(e,ne))}
 function i18nLoad(){if(i18n.D)return Promise.resolve();if(i18n.loading)return i18n.loading;
-  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=32";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
+  i18n.loading=new Promise(res=>{const s=document.createElement("script");s.src="i18n/ne.js?v=33";s.async=true;s.onload=()=>{i18n.D=window.DN_NE||{};try{i18nBuild()}catch(e){}res()};s.onerror=()=>{i18n.D={};res()};document.head.appendChild(s)});return i18n.loading}
 function i18nObserve(on){if(on&&!i18n.mo){i18n.mo=new MutationObserver(recs=>{if(i18n.lang!=="ne")return;recs.forEach(r=>{if(r.type==="characterData")i18nNode(r.target,true);else if(r.type==="attributes")i18nEl(r.target,true);else r.addedNodes.forEach(x=>i18nWalk(x,true))})});
     i18n.mo.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:I18N_ATTRS})}
   else if(!on&&i18n.mo){i18n.mo.disconnect();i18n.mo=null}}
@@ -7388,7 +7508,7 @@ document.addEventListener("change",e=>{const i=e.target;if(i&&i.type==="search"&
 window.addEventListener("hashchange",()=>{if(route.page==="account")renderMember()});
 
 /* ===== preview guide: numbered notes on what changed ===== */
-const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
+const DN_NOTES=[["home", "nav.main", "Changed", "New menu order and names", "Home, Studio, Work, Market, Subscriptions Shop, MEGA Deals (was Subscription Deals), Distance Learning (DLEP), Expert Agentic Consultant, Watch & Earn. On a computer they have their own row under the logo, so every name shows in full. On a phone or a small screen they sit in the menu button."], ["home", "#menuBtn", "Changed", "Phone menu in the same order", "The phone menu opens with the same nine pages, then My account, then everything else. Duplicates were removed."], ["home", ".hwbal .coin3d", "New", "The DN Coin", "Styled after the Nepali 2-rupee coin: brass, beaded ring and the map of Nepal. Ours says DN COIN and डिजिटल नेपाल on the front and DN on the back, so it never reads as real money. It spins slowly to show both sides."], ["earn", "#cwal", "Changed", "Wallet: 200 coins = Rs 10", "The wallet keeps working as before. When members sign in, coins they earn are also saved to their account and the balance shows here."], ["account", "#dnMember", "New", "Member account", "Sign in with email and a 6-digit code, no password. Shows the coin balance, Rupee value and history. Says Opening soon until you set up the Members API."], ["courses", ".crumbs", "Changed", "Distance Learning (DLEP)", "The courses page has its new name in the menu, footer, page title and Nepali. Old links like #courses and #learn still open it, and #dlep works too."], ["consult", ".crumbs", "Changed", "Expert Agentic Consultant", "The consult page has its new name everywhere. #consult still works, and #agentic works too."], ["home", "footer .fgrid > div:nth-child(2)", "Changed", "Footer Explore column", "The footer lists the nine main pages in the new order."], ["home", "#langBtn", "Changed", "Nepali for every new label", "Tap the language button to see the new names and the member card in Nepali."], ["home", ".dnpv", "New", "Preview safety", "This bar only shows here. On the preview, orders and forms are not sent and search engines are told not to list the page."], ["home", null, "New", "Visit tracking (behind the scenes)", "Page views, menu taps, searches, shares, sign-ins and coins earned go to the Events tab of your Sheet, once the Members API is set up. No outside trackers."], ["market", "#mk-shop", "New", "Market, eBay-style", "Big search with a category picker, category circles, Today's deals, a filter sidebar (price, condition, delivery, location, offers, stock), sort, grid or list view, a watchlist with hearts, and a quick view for each item. Every listing is marked Sample and Buy now stays off until launch."], ["work", "#wk-roles", "New", "Work, Upwork-style", "A job board: search, tabs for We hire, Freelance projects and Paid tasks, filters for status and category, skill chips you can tap, hearts to save listings, a details panel with Apply, and a profile card on the right. Apply pre-fills the form below. No pay rates are shown; freelance listings are marked Sample project."], ["studio", "#st-web", "New", "Studio, Fiverr-style", "A service marketplace: search with popular picks, tabs for Websites, Apps and Dashboards, budget and delivery filters, service cards with a picture and a From price, hearts to save, and a details panel with Basic, Standard and Premium. Those three prices are the low end, middle and high end of each existing price range; change them in STX_META. Continue fills in the Project brief below. No ratings or reviews are shown, because there are none yet."], ["consult", "#cs-desks", "New", "Expert Agentic Consultant, booking-style", "Book a free 15-minute quote call or a working session with one of five expert desks: Automation, Data and dashboards, AI agents, Business setup and Documents. Each desk is a team role with a topic photo, not a named person. Topic chips filter the desks. Book opens a panel with a 7-day date strip (Saturday closed), times in Nepal time, and a short form that sends the request on WhatsApp. Services now have photos and a Book a call button. The free quote call is my assumption, since quotes were already free: change it in CS_TYPES."], ["home", null, "Waiting on you", "Next steps", "1. Set up the Members API with the guide and send its link. 2. Look through this preview. 3. Say GO LIVE for phase 1 when you're happy."]];
 if(DN_PREVIEW){(function(){const bar=$(".dnpv");if(!bar)return;
   const btn=document.createElement("button");btn.type="button";btn.textContent=`What's new (${DN_NOTES.length})`;bar.appendChild(btn);
   const g=document.createElement("aside");g.className="dng";g.setAttribute("aria-label","What's new in this preview");
