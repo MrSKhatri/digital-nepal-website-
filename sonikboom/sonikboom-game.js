@@ -109,7 +109,7 @@
     if(state!=="run"||S.pcool>0)return;
     S.punch=.28;S.pcool=.45;ring(px()+pw()+18,S.y-ph()*.55,"#ea2844");
   }
-  function start(){reset();state="run";over.classList.remove("on");over.innerHTML="";lastT=0;cancelAnimationFrame(raf);raf=requestAnimationFrame(loop);
+  function start(){if(window.SonikBoom&&SonikBoom.stop)SonikBoom.stop();reset();state="run";over.classList.remove("on");over.innerHTML="";lastT=0;cancelAnimationFrame(raf);raf=requestAnimationFrame(loop);
     if(!im.src)im.src=FIG;try{box.scrollIntoView({block:"nearest",behavior:RM.matches?"auto":"smooth"})}catch(e){}}
   function pause(on){if(state==="run"&&on){state="paused";showOver("paused")}else if(state==="paused"&&!on){state="run";over.classList.remove("on");lastT=0;raf=requestAnimationFrame(loop)}}
 

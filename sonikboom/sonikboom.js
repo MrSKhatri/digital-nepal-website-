@@ -20,6 +20,7 @@
   /* what SonikBoom says: a hello first, then short tips that point to the site's own pages (tap a tip to go there) */
   var SAY_EN=[["Namaste! I'm SonikBoom 🙏"],["Need a website? Studio builds from Rs 15,000 →","#studio"],["Play SonikBoom Dash with me 🎮 →","#play"],["Netflix, ChatGPT, Canva on your own account →","#shop"],["Live IELTS and language classes in DLEP →","#courses"],["Send your spreadsheets, we automate them →","#consult"],["Hire Nepali talent, or find work →","#work"],["Get found on Google and TikTok →","#boost"],["Watch our videos, collect DN Coins 🪙 →","#earn"],["Code help or research sources? Ask me!"],["See this week's MEGA Deals 🔥 →","#deals"]];
   var SAY_NE=[["नमस्ते! म SonikBoom 🙏"],["वेबसाइट चाहियो? Studio मा रु १५,००० देखि →","#studio"],["मसँग SonikBoom Dash खेल्नुस् 🎮 →","#play"],["Netflix, ChatGPT, Canva आफ्नै खातामा →","#shop"],["IELTS र भाषा कक्षा DLEP मा →","#courses"],["स्प्रेडसिट पठाउनुस्, हामी अटोमेट गर्छौँ →","#consult"],["नेपाली प्रतिभा खोज्नुस्, वा काम पाउनुस् →","#work"],["Google र TikTok मा भेटिनुस् →","#boost"],["भिडियो हेर्नुस्, DN Coin जम्मा गर्नुस् 🪙 →","#earn"],["कोड वा रिसर्चमा मद्दत? सोध्नुस्!"],["यो हप्ताका MEGA Deals 🔥 →","#deals"]];
+  var sayN=0,curTl=null;
   var stage,run,body,shadow,say,ghosts=[],lines=[],busy=false,last=0,P,hist=[];
 
   /* several values in a row: turn [a,b,c,...] into anime.js keyframes spread over the step */
@@ -109,7 +110,7 @@
     var ltr=Math.random()<.7,y=Math.round(Math.max(110,H*(.3+Math.random()*.35))),mid=Math.round(W*(.3+Math.random()*.3)),
         start=ltr?-w-60:W+60,end=ltr?W+60:-w-60,lean=ltr?16:-16,dir=ltr?1:-1,c={mid:mid,w:w,h:h,dir:dir,lean:lean};
     P={x:start,y:y,hop:0,lean:0,sx:1,sy:1,flip:1};hist=[];
-    var tl=A.timeline({targets:P,update:draw,complete:function(){busy=false;ghosts.forEach(function(g){g.style.opacity=0});rest()}});
+    var tl=curTl=A.timeline({targets:P,update:draw,complete:function(){busy=false;curTl=null;ghosts.forEach(function(g){g.style.opacity=0});rest()}});
     tl.add({x:mid,lean:[0,lean],duration:620,easing:"easeOutExpo",begin:function(){streaks(start,mid,y,h)}})
       .add({lean:[lean,0],sx:[1.14,1],sy:[.84,1],duration:360,easing:"easeOutElastic(1,.5)",begin:function(){if(want!=="namaste")hello(mid,y,w)}});
     pick(want&&MOVES[want]?1:2,want&&MOVES[want]?want:null).forEach(function(k){MOVES[k](tl,c)});
@@ -186,6 +187,8 @@
     setInterval(function(){dash()},IDLE);
     document.addEventListener("visibilitychange",function(){if(document.hidden&&stage&&!busy)stage.style.display="none"});
   }
-  window.SonikBoom={dash:function(){dash(true)},move:function(k){var n=0;(function tryIt(){if(!busy||n++>12)return dash(true,k);setTimeout(tryIt,400)})()},moves:NAMES,intro:function(){return intro(true)},boom:function(x,y){boom(x,y,true)},isOff:isOff,figure:{small:FIG,hi:HI,big:BIG}};
+  /* stop the page dancer at once (the game calls this when a run starts) */
+  function stop(){if(curTl){try{curTl.pause()}catch(e){}curTl=null}busy=false;if(stage){stage.style.display="none";if(say)say.style.opacity=0}}
+  window.SonikBoom={dash:function(){dash(true)},stop:stop,move:function(k){var n=0;(function tryIt(){if(!busy||n++>12)return dash(true,k);setTimeout(tryIt,400)})()},moves:NAMES,intro:function(){return intro(true)},boom:function(x,y){boom(x,y,true)},isOff:isOff,figure:{small:FIG,hi:HI,big:BIG}};
   if(document.readyState==="complete")start();else window.addEventListener("load",start);
 })();
