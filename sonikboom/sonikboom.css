@@ -26,3 +26,24 @@
 .sbmotion:hover{color:#e8cf96}
 html.sb-off .agfab .agav{animation:none}
 @media (prefers-reduced-motion:reduce){.sbstage{display:none}.sbav.sbjig,.agfab .agav.sbjig,.agfab .agav{animation:none}}
+/* tips in the bubble can be tapped to open that page */
+.sbsay{text-decoration:none}
+.sbsay.go{pointer-events:auto;cursor:pointer}
+.sbsay.go:hover{box-shadow:0 10px 26px #0005,0 0 0 2px #d6ab57;color:#7a0a1b}
+/* the intro: the site's dark stage, Bricolage Grotesque name, Instrument Serif tagline in gold */
+.sbintro{position:fixed;inset:0;z-index:150;display:grid;place-items:center;align-content:center;gap:6px;text-align:center;cursor:pointer;overflow:hidden;
+  background:radial-gradient(60% 55% at 50% 42%,#3a0a14 0,#160b10 55%,#09090a 100%);color:#f5f1ec;opacity:0}
+.sbi-glow{position:absolute;left:50%;top:40%;width:70vmin;height:70vmin;margin:-35vmin 0 0 -35vmin;border-radius:50%;background:radial-gradient(#d6ab5740,transparent 65%);pointer-events:none}
+.sbi-ring{position:absolute;left:50%;top:44%;width:80px;height:80px;margin:-40px 0 0 -40px;border-radius:50%;border:3px solid #efcf8b;box-shadow:0 0 24px #efcf8baa;opacity:0;pointer-events:none}
+.sbi-ring.b{border-color:#ea2844;box-shadow:0 0 24px #ea2844aa}
+.sbi-fig{position:relative;height:min(42vh,340px);width:auto;filter:drop-shadow(0 18px 24px #000a) drop-shadow(0 0 30px #efcf8b55);transform-origin:50% 100%}
+.sbi-copy{position:relative}
+.sbi-eye{margin:14px 0 4px;font:600 13px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#d6ab57;opacity:0}
+.sbi-name{margin:0;font:800 clamp(52px,11vw,120px)/.95 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.045em;color:#fff}
+.sbi-name span{display:inline-block;opacity:0}
+.sbi-name .g{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:#efcf8b;padding-right:.02em}
+.sbi-tag{margin:10px 0 0;font:italic 400 clamp(20px,3.4vw,30px)/1.2 "Instrument Serif",Georgia,serif;color:#efcf8b;opacity:0}
+html[lang=ne] .sbi-tag,html[lang=ne] .sbi-eye{font-family:Mukta,sans-serif;font-style:normal;letter-spacing:.04em}
+.sbi-skip{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;min-height:40px;padding:0 16px;border-radius:12px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+.sbi-skip:hover,.sbi-skip:focus-visible{background:#ffffff26;outline:2px solid #efcf8b}
+@media (prefers-reduced-motion:reduce){.sbintro{display:none}}
