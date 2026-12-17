@@ -1,6 +1,7 @@
 # DIGITAL NEPAL - Hostinger (LiteSpeed/Apache) settings
 Options -Indexes
 DirectoryIndex index.html
+AddType application/manifest+json .webmanifest
 ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
