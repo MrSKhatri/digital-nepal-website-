@@ -1,0 +1,19 @@
+{
+  "name": "DIGITAL NEPAL",
+  "short_name": "Digital Nepal",
+  "description": "Subscriptions, game top-ups and digital services in Nepal, paid in rupees by eSewa or Khalti QR.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090a",
+  "theme_color": "#09090a",
+  "lang": "en",
+  "categories": ["shopping", "business", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
